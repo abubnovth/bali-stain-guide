@@ -110,5 +110,10 @@ export const UI = {
   },
 };
 
-export const MAINTAINER = { before: 'Maintained by ', name: 'TRAST Laundry, Bali', url: 'https://trastlaundry.com/' };
+export const MAINTAINER = {
+  name: 'TRAST Laundry, Bali',
+  url: 'https://trastlaundry.com/',
+  before: { en: 'Maintained by ', ru: 'Проект ведёт ', id: 'Dikelola oleh ' },
+  after: { en: ', a commercial laundry', ru: ', коммерческая прачечная', id: ', usaha laundry' },
+};
 export const AUTHOR = 'TRAST Laundry, Bali';

@@ -79,7 +79,7 @@ function layout({ lang, path, title, description, type = 'website', data, body, 
   const t = UI[lang];
   const up = absolute ? basePath : relative(join('/', prefix(lang), path), '/') ? `${relative(join('/', prefix(lang), path), '/')}/` : './';
   const url = (l) => `${base}${prefix(l)}${path}`;
-  const maintained = `${MAINTAINER.before}<a href="${MAINTAINER.url}">${MAINTAINER.name}</a>`;
+  const maintained = `${MAINTAINER.before[lang]}<a href="${MAINTAINER.url}">${MAINTAINER.name}</a>${MAINTAINER.after[lang]}`;
   return `<!doctype html>
 <html lang="${lang}">
 <head>
@@ -170,7 +170,7 @@ add('', lastChecked(sources.map((s) => s.id)), (lang) => {
     title: t.homeTitle(stains.length),
     description: t.homeDescription,
     script: HOME,
-    data: homeData({ lang, url: `${base}${prefix(lang)}`, base, repoUrl: config.repoUrl, count: stains.length, modified: lastChecked(sources.map((s) => s.id)) }),
+    data: homeData({ lang, url: `${base}${prefix(lang)}`, base, repoUrl: config.repoUrl, count: stains.length, modified: lastChecked(sources.map((s) => s.id)), maintainer: MAINTAINER }),
     body: (up) => `<section class="intro">
 <h1>${t.homeH1}</h1>
 <p class="lead">${t.lead}</p>
@@ -273,7 +273,7 @@ if (choosing) {
       body: () => `<article class="text">
 <a class="back" href="../">${UI[lang].back}</a>
 <h1>${esc(choosing[lang].heading)}</h1>
-<p class="byline">${UI[lang].author}: ${AUTHOR}</p>
+<p class="byline">${UI[lang].author}: ${AUTHOR}${MAINTAINER.after[lang]}</p>
 ${choosing[lang].html}</article>`,
     }),
   );

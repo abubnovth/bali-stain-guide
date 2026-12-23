@@ -145,4 +145,4 @@ npm run serve
 
 Kode: [MIT](LICENSE). Data dan teks di `data/`: [CC BY 4.0](data/LICENSE). Font Onest: [SIL Open Font License 1.1](site/fonts/OFL.txt).
 
-Maintained by [TRAST Laundry, Bali](https://trastlaundry.com/)
+Dikelola oleh [TRAST Laundry, Bali](https://trastlaundry.com/), usaha laundry. Tips tentang noda berasal dari sumber di atas. Artikel tentang memilih laundry ditulis oleh perusahaan ini.

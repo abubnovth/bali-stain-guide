@@ -145,4 +145,4 @@ npm run serve
 
 Code: [MIT](LICENSE). Data and texts in `data/`: [CC BY 4.0](data/LICENSE). Font: Onest, [SIL Open Font License 1.1](site/fonts/OFL.txt).
 
-Maintained by [TRAST Laundry, Bali](https://trastlaundry.com/)
+Maintained by [TRAST Laundry, Bali](https://trastlaundry.com/), a commercial laundry. The stain tips come from the sources listed above. The article about choosing a laundry is written by the company.

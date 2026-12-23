@@ -10,7 +10,7 @@ const breadcrumbs = (items) => ({
   itemListElement: items.map(([name, item], i) => ({ '@type': 'ListItem', position: i + 1, name, item })),
 });
 
-export function homeData({ lang, url, base, repoUrl, count, modified }) {
+export function homeData({ lang, url, base, repoUrl, count, modified, maintainer }) {
   const t = UI[lang];
   const file = (path, encodingFormat) => ({ '@type': 'DataDownload', contentUrl: `${base}data/${path}`, encodingFormat });
   return context([
@@ -25,6 +25,7 @@ export function homeData({ lang, url, base, repoUrl, count, modified }) {
       isAccessibleForFree: true,
       inLanguage: ['en', 'ru', 'id'],
       dateModified: modified,
+      maintainer: { '@type': 'Organization', name: maintainer.name, url: maintainer.url },
       distribution: [file('stains.json', 'application/json'), file('sources.json', 'application/json'), file('safety.json', 'application/json'), file('csv/advice.csv', 'text/csv')],
     },
   ]);

@@ -98,12 +98,16 @@ test('the laundry guide appears only when its text is ready', () => {
   assert.equal(pagesOf(full).length - pagesOf(dir).length, 3);
   for (const f of pagesOf(dir)) assert.ok(!read(dir, f).includes('choosing-a-laundry'), f);
   for (const f of pagesOf(full)) assert.ok(read(full, f).includes('choosing-a-laundry-in-bali/'), f);
-  assert.match(read(full, 'ru/choosing-a-laundry-in-bali/index.html'), /<h1>Sample heading ru<\/h1>\s*<p class="byline">Автор: TRAST Laundry, Bali<\/p>/);
+  assert.match(read(full, 'ru/choosing-a-laundry-in-bali/index.html'), /<h1>Sample heading ru<\/h1>\s*<p class="byline">Автор: TRAST Laundry, Bali, коммерческая прачечная<\/p>/);
   assert.match(read(full, 'ru/choosing-a-laundry-in-bali/index.html'), /<td data-label="A">1<\/td>\s*<td data-label="B">2<\/td>/);
 });
 
 test('the maintainer is one line in the footer', () => {
-  for (const f of [...pagesOf(dir), '404.html']) assert.equal(read(dir, f).split('TRAST').length - 1, 1, f);
+  for (const f of [...pagesOf(dir), '404.html']) {
+    const page = read(dir, f).replace(/<script type="application\/ld\+json">.+?<\/script>/, '');
+    assert.equal(page.split('TRAST').length - 1, 1, f);
+  }
+  assert.match(read(dir, 'index.html'), /Maintained by <a href="https:\/\/trastlaundry\.com\/">TRAST Laundry, Bali<\/a>, a commercial laundry</);
 });
 
 test('the service worker lists files that exist', () => {

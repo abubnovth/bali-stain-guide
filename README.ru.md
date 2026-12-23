@@ -145,4 +145,4 @@ npm run serve
 
 Код: [MIT](LICENSE). Данные и тексты в `data/`: [CC BY 4.0](data/LICENSE). Шрифт Onest: [SIL Open Font License 1.1](site/fonts/OFL.txt).
 
-Maintained by [TRAST Laundry, Bali](https://trastlaundry.com/)
+Проект ведёт [TRAST Laundry, Bali](https://trastlaundry.com/), коммерческая прачечная. Советы по пятнам взяты из источников, перечисленных выше. Статью о выборе прачечной написала сама компания.
