@@ -1,0 +1,242 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Stains",
+  "description": "What to do with a stain, by fabric. Every item points to at least one entry in sources.json.",
+  "type": "array",
+  "minItems": 1,
+  "items": {
+    "$ref": "#/$defs/stain"
+  },
+  "$defs": {
+    "text": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "localized": {
+      "type": "object",
+      "properties": {
+        "en": {
+          "$ref": "#/$defs/text"
+        },
+        "ru": {
+          "$ref": "#/$defs/text"
+        },
+        "id": {
+          "$ref": "#/$defs/text"
+        }
+      },
+      "required": [
+        "en",
+        "ru",
+        "id"
+      ],
+      "additionalProperties": false
+    },
+    "sourceIds": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "confidence": {
+      "enum": [
+        "documented",
+        "conflict"
+      ],
+      "description": "conflict: reliable sources disagree and the text shows both views"
+    },
+    "slug": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+    },
+    "item": {
+      "type": "object",
+      "properties": {
+        "text": {
+          "$ref": "#/$defs/localized"
+        },
+        "sources": {
+          "$ref": "#/$defs/sourceIds"
+        },
+        "confidence": {
+          "$ref": "#/$defs/confidence"
+        }
+      },
+      "required": [
+        "text",
+        "sources",
+        "confidence"
+      ],
+      "additionalProperties": false
+    },
+    "aliases": {
+      "type": "object",
+      "properties": {
+        "en": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/text"
+          }
+        },
+        "ru": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/text"
+          }
+        },
+        "id": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/text"
+          }
+        }
+      },
+      "required": [
+        "en",
+        "ru",
+        "id"
+      ],
+      "additionalProperties": false
+    },
+    "fabric": {
+      "type": "object",
+      "minProperties": 1,
+      "properties": {
+        "first_aid": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/item"
+          }
+        },
+        "wash": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/item"
+          }
+        },
+        "never": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/item"
+          }
+        },
+        "pro_when": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/item"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "stain": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/slug"
+        },
+        "name": {
+          "$ref": "#/$defs/localized"
+        },
+        "aliases": {
+          "$ref": "#/$defs/aliases",
+          "description": "What people type into search"
+        },
+        "group": {
+          "enum": [
+            "protein",
+            "oil",
+            "tannin",
+            "dye",
+            "combination",
+            "mineral",
+            "mold",
+            "other"
+          ]
+        },
+        "question": {
+          "$ref": "#/$defs/localized"
+        },
+        "answer": {
+          "$ref": "#/$defs/localized",
+          "description": "Short answer to the question"
+        },
+        "why": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/item"
+          }
+        },
+        "safety": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "string"
+          },
+          "description": "Ids from safety.json"
+        },
+        "fabrics": {
+          "type": "object",
+          "minProperties": 1,
+          "properties": {
+            "general": {
+              "$ref": "#/$defs/fabric"
+            },
+            "cotton_linen": {
+              "$ref": "#/$defs/fabric"
+            },
+            "synthetic": {
+              "$ref": "#/$defs/fabric"
+            },
+            "silk_wool": {
+              "$ref": "#/$defs/fabric"
+            },
+            "denim": {
+              "$ref": "#/$defs/fabric"
+            },
+            "white": {
+              "$ref": "#/$defs/fabric"
+            },
+            "colored": {
+              "$ref": "#/$defs/fabric"
+            }
+          },
+          "additionalProperties": false,
+          "description": "general: the source speaks about any washable fabric. A fabric without its own source has no key."
+        },
+        "reviewed_by_master": {
+          "anyOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "string",
+              "format": "date"
+            }
+          ]
+        }
+      },
+      "required": [
+        "id",
+        "name",
+        "aliases",
+        "group",
+        "question",
+        "answer",
+        "fabrics",
+        "reviewed_by_master"
+      ],
+      "additionalProperties": false
+    }
+  }
+}

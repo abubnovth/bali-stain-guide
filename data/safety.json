@@ -1,0 +1,116 @@
+[
+  {
+    "id": "bleach-ammonia-acid",
+    "text": {
+      "en": "Never mix chlorine bleach with ammonia or acids. Bleach and ammonia make toxic chloramine gases; bleach and an acid give off chlorine gas. Acids include vinegar and rust removers.",
+      "ru": "Никогда не смешивайте хлорный отбеливатель с аммиаком или кислотами. Отбеливатель с аммиаком даёт ядовитые хлорамины, с кислотой выделяет хлор. К кислотам относятся уксус и средства от ржавчины.",
+      "id": "Jangan pernah mencampur pemutih klorin dengan amonia atau asam. Pemutih dan amonia menghasilkan gas kloramin beracun; pemutih dan asam melepaskan gas klorin. Asam termasuk cuka dan penghilang karat."
+    },
+    "sources": [
+      "s38",
+      "s39",
+      "s40",
+      "s41"
+    ],
+    "confidence": "documented"
+  },
+  {
+    "id": "bleach-silk-wool",
+    "text": {
+      "en": "Do not bleach silk, wool, mohair, leather, spandex or non-colourfast colours: the bleach manufacturer does not recommend it.",
+      "ru": "Не отбеливайте шёлк, шерсть, мохер, кожу, спандекс и цвета без гарантии цветостойкости: производитель отбеливателя не рекомендует.",
+      "id": "Jangan memutihkan sutra, wol, mohair, kulit, spandeks, atau warna yang tidak tahan luntur: produsen pemutih tidak menganjurkannya."
+    },
+    "sources": [
+      "s37"
+    ],
+    "confidence": "documented"
+  },
+  {
+    "id": "ammonia-silk-wool",
+    "text": {
+      "en": "Ammonia damages silk and wool. If it must be used on these fibres, dilute it with equal parts water and use sparingly.",
+      "ru": "Аммиак повреждает шёлк и шерсть. Если без него не обойтись, разведите водой поровну и используйте понемногу.",
+      "id": "Amonia merusak sutra dan wol. Jika harus dipakai pada serat ini, encerkan dengan air sama banyak dan pakai secukupnya."
+    },
+    "sources": [
+      "s45"
+    ],
+    "confidence": "documented"
+  },
+  {
+    "id": "hot-water-protein",
+    "text": {
+      "en": "Do not use hot water or heat on protein stains such as blood or egg: they set the stain.",
+      "ru": "Не используйте горячую воду и тепло на белковых пятнах, например крови или яйце: они закрепляют пятно.",
+      "id": "Jangan pakai air panas atau panas pada noda protein seperti darah atau telur: panas mengunci noda."
+    },
+    "sources": [
+      "s14",
+      "s42"
+    ],
+    "confidence": "documented"
+  },
+  {
+    "id": "dryer-before-gone",
+    "text": {
+      "en": "Do not put the item in the dryer until you are sure the stain is gone: heat from the dryer can set a stain.",
+      "ru": "Не кладите вещь в сушилку, пока не убедились, что пятно ушло: тепло сушилки может закрепить пятно.",
+      "id": "Jangan masukkan ke mesin pengering sebelum yakin noda hilang: panas pengering bisa mengunci noda."
+    },
+    "sources": [
+      "s8",
+      "s9"
+    ],
+    "confidence": "documented"
+  },
+  {
+    "id": "flammable-solvents",
+    "text": {
+      "en": "When using caustic, toxic or flammable cleaning solutions, ventilate the room, keep open flame away and wear rubber gloves.",
+      "ru": "Работая с едкими, токсичными или горючими растворами, проветривайте помещение, держите их вдали от открытого огня и надевайте резиновые перчатки.",
+      "id": "Saat memakai larutan pembersih yang korosif, beracun, atau mudah terbakar, pastikan ruangan berventilasi, jauhkan dari api, dan pakai sarung tangan karet."
+    },
+    "sources": [
+      "s44",
+      "s43"
+    ],
+    "confidence": "documented"
+  },
+  {
+    "id": "care-label",
+    "text": {
+      "en": "Always read the care label before trying any stain removal method.",
+      "ru": "Перед любым способом выведения пятна прочитайте ярлык по уходу.",
+      "id": "Selalu baca label perawatan sebelum mencoba cara apa pun untuk menghilangkan noda."
+    },
+    "sources": [
+      "s12"
+    ],
+    "confidence": "documented"
+  },
+  {
+    "id": "pretest",
+    "text": {
+      "en": "Pretest each cleaning agent on an inconspicuous area first to check colourfastness.",
+      "ru": "Сначала проверьте каждое средство на незаметном участке, чтобы убедиться, что цвет не линяет.",
+      "id": "Uji setiap bahan pembersih lebih dulu di bagian tersembunyi untuk memeriksa ketahanan warna."
+    },
+    "sources": [
+      "s13"
+    ],
+    "confidence": "documented"
+  },
+  {
+    "id": "dry-clean-only",
+    "text": {
+      "en": "These procedures apply only to washable items, not to garments labelled dry clean only.",
+      "ru": "Эти способы подходят только для стираемых вещей, а не для вещей с пометкой «только химчистка».",
+      "id": "Cara-cara ini hanya untuk pakaian yang boleh dicuci, bukan pakaian berlabel dry clean only."
+    },
+    "sources": [
+      "s11"
+    ],
+    "confidence": "documented"
+  }
+]

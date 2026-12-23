@@ -1,0 +1,35 @@
+{
+  "name": "bali-stain-guide",
+  "version": "1.0.0",
+  "private": true,
+  "description": "What to do about a stain on clothes: first aid, washing, what never to do. Every tip has a source. English, Russian, Indonesian.",
+  "keywords": ["stain", "stain-removal", "laundry", "fabric", "dataset", "open-data", "cli"],
+  "homepage": "https://abubnovth.github.io/bali-stain-guide/",
+  "repository": { "type": "git", "url": "git+https://github.com/abubnovth/bali-stain-guide.git" },
+  "license": "MIT AND CC-BY-4.0",
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "bin": { "stain": "bin/stain.mjs" },
+  "exports": {
+    ".": { "types": "./lib/index.d.ts", "default": "./lib/index.mjs" },
+    "./data/*": "./data/*"
+  },
+  "files": ["bin", "lib", "data"],
+  "scripts": {
+    "build": "node scripts/csv.mjs && node scripts/icons.mjs && node scripts/readme.mjs && node scripts/build.mjs",
+    "serve": "node scripts/serve.mjs",
+    "media": "node scripts/media.mjs && node scripts/build.mjs && node scripts/demo.mjs",
+    "validate": "node scripts/validate.mjs",
+    "test": "node --test test/*.test.mjs",
+    "test:browser": "node --test test/browser/*.test.mjs"
+  },
+  "devDependencies": {
+    "@fontsource/onest": "^5.3.2",
+    "ajv": "^8.20.0",
+    "ajv-formats": "^3.0.1",
+    "marked": "^18.4.4",
+    "opentype.js": "^2.0.2",
+    "playwright": "^1.66.1",
+    "sharp": "^0.35.6"
+  }
+}

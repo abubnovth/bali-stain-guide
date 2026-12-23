@@ -1,0 +1,3721 @@
+[
+  {
+    "id": "sunscreen",
+    "name": {
+      "en": "Sunscreen",
+      "ru": "Солнцезащитный крем",
+      "id": "Tabir surya"
+    },
+    "aliases": {
+      "en": [
+        "sunscreen stain on clothes",
+        "sunblock stain",
+        "orange stain from sunscreen",
+        "yellow sunscreen stain on white shirt"
+      ],
+      "ru": [
+        "пятно от солнцезащитного крема",
+        "пятно от санскрина",
+        "оранжевое пятно от крема от загара"
+      ],
+      "id": [
+        "noda tabir surya di baju",
+        "noda sunscreen",
+        "noda kuning tabir surya"
+      ]
+    },
+    "group": "combination",
+    "question": {
+      "en": "How do you remove sunscreen stains from clothes?",
+      "ru": "Как вывести пятно от солнцезащитного крема с одежды?",
+      "id": "Bagaimana cara menghilangkan noda tabir surya di baju?"
+    },
+    "answer": {
+      "en": "Blot off the excess cream without rubbing, then pretreat the stain with a prewash stain remover, or soak the item for 15 minutes in warm water with a little dish detergent and white vinegar. Wash in the hottest water the fabric allows. Check that the stain is gone before drying, because dryer heat can set it.",
+      "ru": "Сначала промокните лишний крем, не растирая. Затем обработайте пятно средством для предварительной стирки или замочите вещь на 15 минут в тёплой воде с каплей средства для посуды и белым уксусом. Стирайте в самой горячей воде, которую допускает ткань. Перед сушкой убедитесь, что пятна нет: тепло сушилки закрепляет его.",
+      "id": "Serap kelebihan krim tanpa digosok, lalu beri pra-perawatan dengan penghilang noda sebelum cuci, atau rendam 15 menit dalam air hangat dengan sedikit sabun cuci piring dan cuka putih. Cuci dengan air terpanas yang masih aman untuk kainnya. Pastikan noda hilang sebelum dijemur di mesin pengering, karena panas bisa mengunci noda."
+    },
+    "why": [
+      {
+        "text": {
+          "en": "Chemical sunscreen ingredients can turn yellow or rust-coloured when they react with minerals in the water, especially hard water.",
+          "ru": "Компоненты солнцезащитных средств могут окрашиваться в жёлтый или ржаво-оранжевый, вступая в реакцию с минералами в воде, особенно жёсткой.",
+          "id": "Bahan tabir surya bisa berubah kuning atau oranye karat saat bereaksi dengan mineral dalam air, terutama air sadah."
+        },
+        "sources": [
+          "s5"
+        ],
+        "confidence": "documented"
+      }
+    ],
+    "safety": [
+      "dryer-before-gone",
+      "bleach-ammonia-acid",
+      "care-label",
+      "pretest",
+      "dry-clean-only"
+    ],
+    "fabrics": {
+      "general": {
+        "first_aid": [
+          {
+            "text": {
+              "en": "Blot the stain to remove excess cream, lotion or spray. Blot, do not wipe or rub.",
+              "ru": "Промокните пятно, чтобы убрать лишний крем, лосьон или спрей. Только промокайте, не вытирайте и не трите.",
+              "id": "Serap noda untuk mengangkat sisa krim, lotion, atau semprotan. Cukup ditepuk-tepuk, jangan dilap atau digosok."
+            },
+            "sources": [
+              "s2",
+              "s3"
+            ],
+            "confidence": "documented"
+          },
+          {
+            "text": {
+              "en": "Pretreat the stain with a prewash stain remover.",
+              "ru": "Обработайте пятно средством для предварительной стирки.",
+              "id": "Beri noda penghilang noda pra-cuci."
+            },
+            "sources": [
+              "s7"
+            ],
+            "confidence": "documented"
+          },
+          {
+            "text": {
+              "en": "Oily sunscreen: gently massage liquid dish soap or liquid laundry detergent into the stain.",
+              "ru": "Жирный крем: аккуратно втрите в пятно жидкое средство для посуды или жидкий стиральный гель.",
+              "id": "Krim berminyak: pijat perlahan sabun cuci piring cair atau deterjen cair ke noda."
+            },
+            "sources": [
+              "s4"
+            ],
+            "confidence": "documented"
+          },
+          {
+            "text": {
+              "en": "Alternative: soak for 15 minutes in 1 quart (about 1 litre) of warm water with 1/2 teaspoon liquid dish detergent and 1 tablespoon white vinegar, then rinse.",
+              "ru": "Другой вариант: замочите на 15 минут в литре (1 кварта) тёплой воды с 1/2 чайной ложки жидкого средства для посуды и 1 столовой ложкой белого уксуса, затем прополощите.",
+              "id": "Alternatif: rendam 15 menit dalam 1 liter air hangat (1 kuart) dengan 1/2 sendok teh sabun cuci piring cair dan 1 sendok makan cuka putih, lalu bilas."
+            },
+            "sources": [
+              "s1"
+            ],
+            "confidence": "documented"
+          },
+          {
+            "text": {
+              "en": "Orange or rust-coloured mark: lemon juice with table salt, or a store-bought rust remover, are reported as effective. Never combine a rust remover with bleach.",
+              "ru": "Оранжевый или ржавый след: помогают лимонный сок с поваренной солью или готовое средство от ржавчины. Не смешивайте средство от ржавчины с отбеливателем.",
+              "id": "Bercak oranye atau karat: air jeruk lemon dengan garam dapur, atau penghilang karat dari toko, dilaporkan efektif. Jangan campur penghilang karat dengan pemutih."
+            },
+            "sources": [
+              "s6",
+              "s41"
+            ],
+            "confidence": "documented"
+          }
+        ],
+        "wash": [
+          {
+            "text": {
+              "en": "Launder using the hottest water that is safe for the fabric.",
+              "ru": "Стирайте в самой горячей воде, которую допускает ткань.",
+              "id": "Cuci dengan air terpanas yang masih aman untuk kain."
+            },
+            "sources": [
+              "s7"
+            ],
+            "confidence": "documented"
+          }
+        ],
+        "never": [
+          {
+            "text": {
+              "en": "Do not put the item in the dryer until the stain is gone: heat from the dryer can set it.",
+              "ru": "Не кладите вещь в сушилку, пока пятно не ушло: тепло сушилки его закрепляет.",
+              "id": "Jangan masukkan ke mesin pengering sebelum noda hilang: panas dari pengering bisa mengunci noda."
+            },
+            "sources": [
+              "s8",
+              "s9"
+            ],
+            "confidence": "documented"
+          }
+        ],
+        "pro_when": [
+          {
+            "text": {
+              "en": "Dry-clean-only items: these home methods apply only to washable items.",
+              "ru": "Вещи «только химчистка»: эти домашние способы подходят только для стираемых вещей.",
+              "id": "Pakaian \"dry clean only\": cara rumahan ini hanya untuk pakaian yang boleh dicuci."
+            },
+            "sources": [
+              "s11"
+            ],
+            "confidence": "documented"
+          }
+        ]
+      },
+      "silk_wool": {
+        "never": [
+          {
+            "text": {
+              "en": "Do not bleach silk or wool: the manufacturer does not recommend it.",
+              "ru": "Не отбеливайте шёлк и шерсть: производитель отбеливателя не рекомендует.",
+              "id": "Jangan memutihkan sutra atau wol: produsen pemutih tidak menganjurkannya."
+            },
+            "sources": [
+              "s37"
+            ],
+            "confidence": "documented"
+          }
+        ]
+      }
+    },
+    "reviewed_by_master": null
+  },
+  {
+    "id": "blood",
+    "name": {
+      "en": "Blood",
+      "ru": "Кровь",
+      "id": "Darah"
+    },
+    "aliases": {
+      "en": [
+        "blood stain on clothes",
+        "blood on white sheets",
+        "how to remove dried blood from fabric"
+      ],
+      "ru": [
+        "пятно крови на одежде",
+        "кровь на белой простыне",
+        "как отстирать засохшую кровь"
+      ],
+      "id": [
+        "noda darah di baju",
+        "noda darah di sprei putih",
+        "cara menghilangkan noda darah kering"
+      ]
+    },
+    "group": "protein",
+    "question": {
+      "en": "How do you remove blood stains from clothes and sheets?",
+      "ru": "Как вывести пятно крови с одежды и простыни?",
+      "id": "Bagaimana cara menghilangkan noda darah di baju dan sprei?"
+    },
+    "answer": {
+      "en": "Treat the stain at once with cold water, never hot, because heat sets blood. Rinse it under cold running water, soak in cool water for 30 minutes or more, and work liquid detergent into what remains. If a mark stays, use an enzyme pre-soak, then wash. Do not dry the item until the stain is gone.",
+      "ru": "Обработайте пятно сразу и только холодной водой: горячая вода и тепло закрепляют кровь. Промойте под холодной проточной водой, замочите в прохладной воде на 30 минут и дольше, остатки пятна растирайте жидким средством для стирки. Если след остался, замочите с ферментным средством и постирайте. Не сушите вещь, пока пятно не ушло.",
+      "id": "Tangani noda segera dengan air dingin, jangan air panas, karena panas mengunci darah. Bilas di bawah air mengalir dingin, rendam dalam air sejuk 30 menit atau lebih, lalu gosokkan deterjen cair pada sisa noda. Jika masih ada, rendam dengan perendam enzim lalu cuci. Jangan dikeringkan sebelum noda benar-benar hilang."
+    },
+    "safety": [
+      "hot-water-protein",
+      "dryer-before-gone",
+      "care-label",
+      "pretest",
+      "dry-clean-only"
+    ],
+    "fabrics": {
+      "general": {
+        "first_aid": [
+          {
+            "text": {
+              "en": "Treat immediately. Stains set by heat are difficult to remove.",
+              "ru": "Обрабатывайте сразу. Пятна, закреплённые теплом, выводятся трудно.",
+              "id": "Tangani segera. Noda yang terkunci oleh panas sulit dihilangkan."
+            },
+            "sources": [
+              "s14"
+            ],
+            "confidence": "documented"
+          },
+          {
+            "text": {
+              "en": "Rinse a fresh stain in cold running water.",
+              "ru": "Промойте свежее пятно под холодной проточной водой.",
+              "id": "Bilas noda segar di bawah air dingin mengalir."
+            },
+            "sources": [
+              "s15"
+            ],
+            "confidence": "documented"
+          },
+          {
+            "text": {
+              "en": "Sources disagree on rubbing with bar soap: UGA Extension allows bar soap or liquid detergent, Utah State Extension says never to rub a fresh stain with bar soap because soap can set many stains. Use liquid detergent rather than bar soap.",
+              "ru": "Источники расходятся насчёт кускового мыла: UGA Extension допускает кусковое мыло или жидкий порошок, Utah State Extension советует не тереть свежее пятно кусковым мылом, потому что мыло закрепляет многие пятна. Берите жидкое средство для стирки, а не кусковое мыло.",
+              "id": "Sumber berbeda soal sabun batang: UGA Extension membolehkan sabun batang atau deterjen cair, Utah State Extension melarang menggosok noda segar dengan sabun batang karena sabun bisa mengunci banyak noda. Pakai deterjen cair, bukan sabun batang."
+            },
+            "sources": [
+              "s15",
+              "s10"
+            ],
+            "confidence": "conflict"
+          },
+          {
+            "text": {
+              "en": "Soak freshly stained clothing in cold water for 30 minutes, then rub detergent into the remaining stain.",
+              "ru": "Замочите свежезапачканную вещь в холодной воде на 30 минут, затем втрите средство для стирки в оставшееся пятно.",
+              "id": "Rendam pakaian yang baru ternoda dalam air dingin 30 menit, lalu gosokkan deterjen pada sisa noda."
+            },
+            "sources": [
+              "s19",
+              "s16"
+            ],
+            "confidence": "documented"
+          }
+        ],
+        "wash": [
+          {
+            "text": {
+              "en": "Rinse, then wash.",
+              "ru": "Прополощите и постирайте.",
+              "id": "Bilas, lalu cuci."
+            },
+            "sources": [
+              "s19"
+            ],
+            "confidence": "documented"
+          },
+          {
+            "text": {
+              "en": "If a mark remains, soak 30 minutes or longer in lukewarm water with an enzyme pre-soak, rinse, then wash.",
+              "ru": "Если след остался, замочите на 30 минут и дольше в тёплой (не горячей) воде с ферментным средством, прополощите и постирайте.",
+              "id": "Jika masih ada bekas, rendam 30 menit atau lebih dalam air suam-suam kuku dengan perendam enzim, bilas, lalu cuci."
+            },
+            "sources": [
+              "s17"
+            ],
+            "confidence": "documented"
+          },
+          {
+            "text": {
+              "en": "Still visible: rewash with a bleach that is safe for the fabric. Alternatively, put a few drops of 3 percent hydrogen peroxide on the stain for 1-3 minutes, rinse thoroughly and launder (pretest first).",
+              "ru": "След виден: постирайте ещё раз с отбеливателем, безопасным для ткани. Или нанесите несколько капель 3-процентной перекиси водорода на 1-3 минуты, тщательно прополощите и постирайте (сначала проверьте на незаметном месте).",
+              "id": "Masih terlihat: cuci ulang dengan pemutih yang aman untuk kain. Atau teteskan beberapa tetes hidrogen peroksida 3 persen selama 1-3 menit, bilas tuntas, lalu cuci (uji dulu di tempat tersembunyi)."
+            },
+            "sources": [
+              "s20",
+              "s18",
+              "s13"
+            ],
+            "confidence": "documented"
+          }
+        ],
+        "never": [
+          {
+            "text": {
+              "en": "Do not use hot water or heat on a blood stain: stains set by heat are difficult to remove.",
+              "ru": "Не используйте горячую воду и тепло на пятне крови: закреплённое теплом пятно выводится трудно.",
+              "id": "Jangan pakai air panas atau panas pada noda darah: noda yang terkunci panas sulit dihilangkan."
+            },
+            "sources": [
+              "s14"
+            ],
+            "confidence": "documented"
+          },
+          {
+            "text": {
+              "en": "Do not dry the item until you are sure the stain is gone.",
+              "ru": "Не сушите вещь, пока не убедились, что пятно ушло.",
+              "id": "Jangan dikeringkan sebelum yakin noda sudah hilang."
+            },
+            "sources": [
+              "s8",
+              "s9"
+            ],
+            "confidence": "documented"
+          }
+        ],
+        "pro_when": [
+          {
+            "text": {
+              "en": "Dry-clean-only items: these home methods apply only to washable items.",
+              "ru": "Вещи «только химчистка»: эти домашние способы подходят только для стираемых вещей.",
+              "id": "Pakaian \"dry clean only\": cara rumahan ini hanya untuk pakaian yang boleh dicuci."
+            },
+            "sources": [
+              "s11"
+            ],
+            "confidence": "documented"
+          }
+        ]
+      },
+      "silk_wool": {
+        "never": [
+          {
+            "text": {
+              "en": "Do not bleach silk or wool: the manufacturer does not recommend it.",
+              "ru": "Не отбеливайте шёлк и шерсть: производитель отбеливателя не рекомендует.",
+              "id": "Jangan memutihkan sutra atau wol: produsen pemutih tidak menganjurkannya."
+            },
+            "sources": [
+              "s37"
+            ],
+            "confidence": "documented"
+          }
+        ]
+      }
+    },
+    "reviewed_by_master": null
+  },
+  {
+    "id": "red-wine",
+    "name": {
+      "en": "Red wine",
+      "ru": "Красное вино",
+      "id": "Anggur merah"
+    },
+    "aliases": {
+      "en": [
+        "red wine stain on clothes",
+        "wine stain on white shirt",
+        "wine spill on tablecloth"
+      ],
+      "ru": [
+        "пятно красного вина на одежде",
+        "красное вино на белой рубашке",
+        "как вывести вино с ткани"
+      ],
+      "id": [
+        "noda anggur merah di baju",
+        "noda wine di kemeja putih",
+        "cara hilangkan noda anggur"
+      ]
+    },
+    "group": "tannin",
+    "question": {
+      "en": "How do you remove red wine stains from fabric?",
+      "ru": "Как вывести пятно красного вина с ткани?",
+      "id": "Bagaimana cara menghilangkan noda anggur merah di kain?"
+    },
+    "answer": {
+      "en": "Act at once. Sprinkle a fresh stain with table salt to absorb some of the wine, then sponge it with cool water or club soda and blot. Soak for 15 minutes in warm water with a little detergent and white vinegar, rinse, and wash. If a mark stays, rubbing alcohol can help, but it may remove dye from coloured fabric.",
+      "ru": "Действуйте сразу. Посыпьте свежее пятно поваренной солью, чтобы впитать часть вина, затем промокните прохладной водой или содовой. Замочите на 15 минут в тёплой воде с небольшим количеством средства для стирки и белого уксуса, прополощите и постирайте. Если след остался, поможет спирт, но он может снять краситель с цветной ткани.",
+      "id": "Bertindaklah segera. Taburkan garam dapur pada noda yang masih basah agar sebagian anggur terserap, lalu tepuk dengan air sejuk atau soda. Rendam 15 menit dalam air hangat dengan sedikit deterjen dan cuka putih, bilas, lalu cuci. Jika masih ada bekas, alkohol gosok bisa membantu, tetapi dapat melunturkan warna kain berwarna."
+    },
+    "safety": [
+      "bleach-ammonia-acid",
+      "dryer-before-gone",
+      "care-label",
+      "pretest",
+      "dry-clean-only"
+    ],
+    "fabrics": {
+      "general": {
+        "first_aid": [
+          {
+            "text": {
+              "en": "Treat immediately. Sprinkle a fresh stain with table salt to absorb some of the stain.",
+              "ru": "Обрабатывайте сразу. Посыпьте свежее пятно поваренной солью, чтобы впитать часть вина.",
+              "id": "Tangani segera. Taburkan garam dapur pada noda segar agar sebagian noda terserap."
+            },
+            "sources": [
+              "s21"
+            ],
+            "confidence": "documented"
+          },
+          {
+            "text": {
+              "en": "Sponge the stain promptly with cool water, or with club soda if available, and blot thoroughly.",
+              "ru": "Сразу промокните пятно прохладной водой или содовой, если есть, и хорошо промокните насухо.",
+              "id": "Segera tepuk noda dengan air sejuk, atau soda jika ada, lalu serap hingga tuntas."
+            },
+            "sources": [
+              "s22"
+            ],
+            "confidence": "documented"
+          },
+          {
+            "text": {
+              "en": "Soak the item in cool water and pretreat with a prewash stain remover or liquid laundry detergent.",
+              "ru": "Замочите вещь в прохладной воде и обработайте средством для предварительной стирки или жидким стиральным средством.",
+              "id": "Rendam dalam air sejuk dan beri pra-perawatan dengan penghilang noda atau deterjen cair."
+            },
+            "sources": [
+              "s27"
+            ],
+            "confidence": "documented"
+          }
+        ],
+        "wash": [
+          {
+            "text": {
+              "en": "Soak 15 minutes in 1 quart (about 1 litre) of warm water with 1/2 teaspoon detergent and 1 tablespoon white vinegar, then rinse with water.",
+              "ru": "Замочите на 15 минут в литре (1 кварта) тёплой воды с 1/2 чайной ложки средства для стирки и 1 столовой ложкой белого уксуса, затем прополощите.",
+              "id": "Rendam 15 menit dalam 1 liter air hangat (1 kuart) dengan 1/2 sendok teh deterjen dan 1 sendok makan cuka putih, lalu bilas."
+            },
+            "sources": [
+              "s23"
+            ],
+            "confidence": "documented"
+          },
+          {
+            "text": {
+              "en": "If a stain remains, sponge with rubbing alcohol, rinse thoroughly and launder.",
+              "ru": "Если пятно осталось, протрите спиртом, тщательно прополощите и постирайте.",
+              "id": "Jika noda masih ada, tepuk dengan alkohol gosok, bilas tuntas, lalu cuci."
+            },
+            "sources": [
+              "s24"
+            ],
+            "confidence": "documented"
+          },
+          {
+            "text": {
+              "en": "Launder with chlorine bleach if it is safe for the fabric; if not, use sodium perborate or oxygen bleach. For an older stain, try an enzyme product before washing.",
+              "ru": "Стирайте с хлорным отбеливателем, если он безопасен для ткани; если нет, используйте перборат натрия или кислородный отбеливатель. Для старого пятна перед стиркой можно попробовать ферментное средство.",
+              "id": "Cuci dengan pemutih klorin bila aman untuk kain; jika tidak, pakai natrium perborat atau pemutih oksigen. Untuk noda lama, coba produk enzim sebelum dicuci."
+            },
+            "sources": [
+              "s26",
+              "s28"
+            ],
+            "confidence": "documented"
+          }
+        ],
+        "never": [
+          {
+            "text": {
+              "en": "Do not rub the stain with alcohol on dyed fabric without testing: alcohol may remove fabric dye.",
+              "ru": "Не протирайте спиртом цветную ткань без проверки: спирт может снять краситель.",
+              "id": "Jangan gosok noda dengan alkohol pada kain berwarna tanpa uji: alkohol bisa melunturkan warna kain."
+            },
+            "sources": [
+              "s25",
+              "s13"
+            ],
+            "confidence": "documented"
+          },
+          {
+            "text": {
+              "en": "Do not dry the item until you are sure the stain is gone.",
+              "ru": "Не сушите вещь, пока не убедились, что пятно ушло.",
+              "id": "Jangan dikeringkan sebelum yakin noda sudah hilang."
+            },
+            "sources": [
+              "s8",
+              "s9"
+            ],
+            "confidence": "documented"
+          }
+        ],
+        "pro_when": [
+          {
+            "text": {
+              "en": "Dry-clean-only items: these home methods apply only to washable items.",
+              "ru": "Вещи «только химчистка»: эти домашние способы подходят только для стираемых вещей.",
+              "id": "Pakaian \"dry clean only\": cara rumahan ini hanya untuk pakaian yang boleh dicuci."
+            },
+            "sources": [
+              "s11"
+            ],
+            "confidence": "documented"
+          }
+        ]
+      },
+      "silk_wool": {
+        "never": [
+          {
+            "text": {
+              "en": "Do not bleach silk or wool: the manufacturer does not recommend it.",
+              "ru": "Не отбеливайте шёлк и шерсть: производитель отбеливателя не рекомендует.",
+              "id": "Jangan memutihkan sutra atau wol: produsen pemutih tidak menganjurkannya."
+            },
+            "sources": [
+              "s37"
+            ],
+            "confidence": "documented"
+          }
+        ]
+      },
+      "colored": {
+        "never": [
+          {
+            "text": {
+              "en": "Alcohol may remove fabric dye: test it on a hidden spot first.",
+              "ru": "Спирт может снять краситель с ткани: сначала проверьте на незаметном месте.",
+              "id": "Alkohol bisa melunturkan warna kain: uji dulu di tempat tersembunyi."
+            },
+            "sources": [
+              "s25",
+              "s13"
+            ],
+            "confidence": "documented"
+          }
+        ]
+      }
+    },
+    "reviewed_by_master": null
+  },
+  {
+    "id": "mildew",
+    "name": {
+      "en": "Mildew and mould",
+      "ru": "Плесень",
+      "id": "Jamur"
+    },
+    "aliases": {
+      "en": [
+        "mould on clothes",
+        "mildew stain on towel",
+        "musty black spots on fabric"
+      ],
+      "ru": [
+        "плесень на одежде",
+        "чёрные пятна плесени на ткани",
+        "пятна плесени на полотенце"
+      ],
+      "id": [
+        "noda jamur di baju",
+        "bercak jamur di handuk",
+        "jamur di pakaian lembap"
+      ]
+    },
+    "group": "mold",
+    "question": {
+      "en": "How do you remove mildew and mould stains from clothes?",
+      "ru": "Как вывести плесень с одежды?",
+      "id": "Bagaimana cara menghilangkan noda jamur di baju?"
+    },
+    "answer": {
+      "en": "Brush off the mildew outdoors, then apply detergent to the stain and wash. If a stain remains, soak 10 to 15 minutes in 1/4 cup chlorine bleach (if the fabric allows) with 3/4 cup water. Salt and lemon juice dried in direct sun is an alternative. To prevent it, dry damp items within 24 to 48 hours.",
+      "ru": "Сначала счистите плесень щёткой на улице, затем нанесите на пятно моющее средство и постирайте. Если пятно осталось, замочите на 10-15 минут в растворе из 1/4 стакана хлорного отбеливателя (только если ткань его допускает) и 3/4 стакана воды. Альтернатива: соль с лимонным соком и сушка на прямом солнце. Чтобы плесень не появилась, сушите влажные вещи за 24-48 часов.",
+      "id": "Sikat jamur di luar ruangan, lalu oleskan deterjen pada noda dan cuci. Jika noda masih ada, rendam 10 sampai 15 menit dalam larutan 1/4 cangkir pemutih klorin (hanya bila kainnya aman) dan 3/4 cangkir air. Alternatifnya garam dan air jeruk lemon, lalu jemur di bawah sinar matahari langsung. Cegah dengan mengeringkan barang lembap dalam 24 sampai 48 jam."
+    },
+    "safety": [
+      "bleach-ammonia-acid",
+      "care-label",
+      "pretest",
+      "dry-clean-only"
+    ],
+    "fabrics": {
+      "general": {
+        "first_aid": [
+          {
+            "text": {
+              "en": "Brush off the mildew out of doors.",
+              "ru": "Счистите плесень щёткой на открытом воздухе.",
+              "id": "Sikat jamur di luar ruangan."
+            },
+            "sources": [
+              "s29"
+            ],
+            "confidence": "documented"
+          },
+          {
+            "text": {
+              "en": "To prevent mould, dry damp or wet items within 24-48 hours, and keep indoor humidity below 60 percent (ideally 30-50 percent).",
+              "ru": "Чтобы не было плесени, сушите влажные и мокрые вещи в течение 24-48 часов и держите влажность в помещении ниже 60 процентов (лучше 30-50).",
+              "id": "Untuk mencegah jamur, keringkan barang lembap atau basah dalam 24-48 jam dan jaga kelembapan ruangan di bawah 60 persen (idealnya 30-50 persen)."
+            },
+            "sources": [
+              "s32",
+              "s33"
+            ],
+            "confidence": "documented"
+          }
+        ],
+        "wash": [
+          {
+            "text": {
+              "en": "Apply detergent to the stain and launder.",
+              "ru": "Нанесите на пятно моющее средство и постирайте.",
+              "id": "Oleskan deterjen pada noda lalu cuci."
+            },
+            "sources": [
+              "s29"
+            ],
+            "confidence": "documented"
+          },
+          {
+            "text": {
+              "en": "If the stain remains, soak 10-15 minutes in 1/4 cup chlorine bleach (if safe for the fabric) or sodium perborate bleach with 3/4 cup water, rinse, launder.",
+              "ru": "Если пятно осталось, замочите на 10-15 минут в растворе из 1/4 стакана хлорного отбеливателя (если ткань допускает) или перборатного отбеливателя и 3/4 стакана воды, прополощите и постирайте.",
+              "id": "Jika noda masih ada, rendam 10-15 menit dalam 1/4 cangkir pemutih klorin (bila aman untuk kain) atau pemutih perborat dengan 3/4 cangkir air, bilas, lalu cuci."
+            },
+            "sources": [
+              "s30"
+            ],
+            "confidence": "documented"
+          },
+          {
+            "text": {
+              "en": "Alternative to bleach: treat with salt and lemon juice and dry in direct sunlight.",
+              "ru": "Вместо отбеливателя: обработайте солью и лимонным соком и высушите на прямом солнце.",
+              "id": "Pengganti pemutih: oles garam dan air jeruk lemon lalu jemur di bawah sinar matahari langsung."
+            },
+            "sources": [
+              "s31"
+            ],
+            "confidence": "documented"
+          }
+        ],
+        "never": [
+          {
+            "text": {
+              "en": "Never mix chlorine bleach with ammonia or with acids such as vinegar or rust removers.",
+              "ru": "Никогда не смешивайте хлорный отбеливатель с аммиаком или кислотами, например уксусом или средствами от ржавчины.",
+              "id": "Jangan pernah mencampur pemutih klorin dengan amonia atau asam seperti cuka dan penghilang karat."
+            },
+            "sources": [
+              "s38",
+              "s41"
+            ],
+            "confidence": "documented"
+          }
+        ],
+        "pro_when": [
+          {
+            "text": {
+              "en": "Dry-clean-only items: these home methods apply only to washable items.",
+              "ru": "Вещи «только химчистка»: эти домашние способы подходят только для стираемых вещей.",
+              "id": "Pakaian \"dry clean only\": cara rumahan ini hanya untuk pakaian yang boleh dicuci."
+            },
+            "sources": [
+              "s11"
+            ],
+            "confidence": "documented"
+          }
+        ]
+      },
+      "silk_wool": {
+        "never": [
+          {
+            "text": {
+              "en": "Do not bleach silk or wool: the manufacturer does not recommend it.",
+              "ru": "Не отбеливайте шёлк и шерсть: производитель отбеливателя не рекомендует.",
+              "id": "Jangan memutihkan sutra atau wol: produsen pemutih tidak menganjurkannya."
+            },
+            "sources": [
+              "s37"
+            ],
+            "confidence": "documented"
+          }
+        ]
+      }
+    },
+    "reviewed_by_master": null
+  },
+  {
+    "id": "cooking-oil",
+    "name": {
+      "en": "Cooking oil and grease",
+      "ru": "Растительное масло и жир",
+      "id": "Minyak goreng dan lemak"
+    },
+    "aliases": {
+      "en": [
+        "cooking oil stain on clothes",
+        "coconut oil stain on shirt",
+        "grease stain on fabric"
+      ],
+      "ru": [
+        "пятно от растительного масла на одежде",
+        "пятно от кокосового масла",
+        "жирное пятно на ткани"
+      ],
+      "id": [
+        "noda minyak goreng di baju",
+        "noda minyak kelapa di kemeja",
+        "noda lemak di kain"
+      ]
+    },
+    "group": "oil",
+    "question": {
+      "en": "How do you remove cooking oil and grease stains from clothes?",
+      "ru": "Как вывести жирное пятно от масла с одежды?",
+      "id": "Bagaimana cara menghilangkan noda minyak goreng di baju?"
+    },
+    "answer": {
+      "en": "For a light stain, pretreat with a spray stain remover, liquid laundry detergent or a detergent booster, then wash in the hottest water the fabric allows. For a heavy stain, lay it face down on clean paper towels and apply detergent to the back, changing the towels often. Check the stain is gone before using the dryer.",
+      "ru": "Лёгкое пятно обработайте спреем-пятновыводителем, жидким средством для стирки или усилителем стирки, затем постирайте в самой горячей воде, которую допускает ткань. Сильное пятно положите лицом вниз на чистые бумажные полотенца и нанесите средство с изнанки, часто меняя полотенца. Перед сушилкой убедитесь, что пятна нет.",
+      "id": "Untuk noda ringan, beri pra-perawatan dengan semprotan penghilang noda, deterjen cair, atau penguat deterjen, lalu cuci dengan air terpanas yang aman untuk kainnya. Untuk noda berat, letakkan menghadap ke bawah di atas tisu dapur bersih dan oleskan deterjen dari bagian belakang, ganti tisu sesering mungkin. Pastikan noda hilang sebelum memakai pengering."
+    },
+    "safety": [
+      "dryer-before-gone",
+      "care-label",
+      "pretest",
+      "dry-clean-only",
+      "flammable-solvents"
+    ],
+    "fabrics": {
+      "general": {
+        "first_aid": [
+          {
+            "text": {
+              "en": "Light stains: pretreat with a spray stain remover, liquid laundry detergent or a detergent booster.",
+              "ru": "Лёгкие пятна: обработайте спреем-пятновыводителем, жидким средством для стирки или усилителем стирки.",
+              "id": "Noda ringan: beri pra-perawatan dengan semprotan penghilang noda, deterjen cair, atau penguat deterjen."
+            },
+            "sources": [
+              "s34"
+            ],
+            "confidence": "documented"
+          },
+          {
+            "text": {
+              "en": "Heavy stains: place the stain face down on clean paper towels and apply cleaning detergent to the back of the stain.",
+              "ru": "Сильные пятна: положите пятно лицом вниз на чистые бумажные полотенца и нанесите моющее средство с изнанки.",
+              "id": "Noda berat: letakkan noda menghadap ke bawah di atas tisu dapur bersih dan oleskan deterjen pada bagian belakang noda."
+            },
+            "sources": [
+              "s36"
+            ],
+            "confidence": "documented"
+          }
+        ],
+        "wash": [
+          {
+            "text": {
+              "en": "Wash on the hottest water temperature that is safe for the fabric.",
+              "ru": "Стирайте при самой высокой температуре воды, безопасной для ткани.",
+              "id": "Cuci dengan suhu air tertinggi yang aman untuk kain."
+            },
+            "sources": [
+              "s35"
+            ],
+            "confidence": "documented"
+          }
+        ],
+        "never": [
+          {
+            "text": {
+              "en": "Do not put the item in the dryer until you are sure the stain is gone.",
+              "ru": "Не кладите вещь в сушилку, пока не убедились, что пятно ушло.",
+              "id": "Jangan masukkan ke mesin pengering sebelum yakin noda hilang."
+            },
+            "sources": [
+              "s8",
+              "s9"
+            ],
+            "confidence": "documented"
+          }
+        ],
+        "pro_when": [
+          {
+            "text": {
+              "en": "Dry-clean-only items: these home methods apply only to washable items.",
+              "ru": "Вещи «только химчистка»: эти домашние способы подходят только для стираемых вещей.",
+              "id": "Pakaian \"dry clean only\": cara rumahan ini hanya untuk pakaian yang boleh dicuci."
+            },
+            "sources": [
+              "s11"
+            ],
+            "confidence": "documented"
+          }
+        ]
+      }
+    },
+    "reviewed_by_master": null
+  },
+  {
+    "id": "coffee-tea",
+    "name": {
+      "en": "Coffee and tea",
+      "ru": "Кофе и чай",
+      "id": "Kopi dan teh"
+    },
+    "aliases": {
+      "en": [
+        "coffee stain on clothes",
+        "tea stain on shirt",
+        "coffee spill on white fabric"
+      ],
+      "ru": [
+        "пятно от кофе на одежде",
+        "пятно от чая на рубашке",
+        "кофе на белой ткани"
+      ],
+      "id": [
+        "noda kopi di baju",
+        "noda teh di kemeja",
+        "tumpahan kopi di kain putih"
+      ]
+    },
+    "group": "tannin",
+    "question": {
+      "en": "How do you remove coffee and tea stains from clothes?",
+      "ru": "Как вывести пятно от кофе и чая с одежды?",
+      "id": "Bagaimana cara menghilangkan noda kopi dan teh di baju?"
+    },
+    "answer": {
+      "en": "Rinse or sponge the stain promptly with cool water. Pretreat by soaking in a laundry detergent that contains enzymes, or rub in liquid heavy-duty detergent. Then wash, using chlorine bleach only if the fabric allows it; otherwise use oxygen bleach. A 15-minute soak in warm water with dish detergent and a spoonful of white vinegar is another option.",
+      "ru": "Сразу промойте или промокните пятно прохладной водой. Обработайте замачиванием в стиральном средстве с ферментами или вотрите жидкое средство для стирки. Затем постирайте: хлорный отбеливатель только если ткань его допускает, иначе кислородный. Другой вариант: 15 минут в тёплой воде с средством для посуды и ложкой белого уксуса.",
+      "id": "Segera bilas atau tepuk noda dengan air sejuk. Beri pra-perawatan dengan merendam di deterjen berenzim, atau gosokkan deterjen cair. Lalu cuci; pakai pemutih klorin hanya jika kain mengizinkan, jika tidak pakai pemutih oksigen. Pilihan lain: rendam 15 menit dalam air hangat dengan sabun cuci piring dan satu sendok cuka putih."
+    },
+    "safety": [
+      "bleach-ammonia-acid",
+      "dryer-before-gone",
+      "care-label",
+      "pretest",
+      "dry-clean-only"
+    ],
+    "fabrics": {
+      "general": {
+        "first_aid": [
+          {
+            "text": {
+              "en": "Sponge or rinse the stain promptly in cool water.",
+              "ru": "Сразу промойте или промокните пятно прохладной водой.",
+              "id": "Segera bilas atau tepuk noda dengan air sejuk."
+            },
+            "sources": [
+              "s46"
+            ],
+            "confidence": "documented"
+          },
+          {
+            "text": {
+              "en": "Pretreat by soaking in a laundry detergent containing enzymes, or rub in liquid heavy-duty detergent or a paste of granular detergent and water.",
+              "ru": "Обработайте замачиванием в стиральном средстве с ферментами или вотрите жидкое средство для стирки либо пасту из порошка и воды.",
+              "id": "Beri pra-perawatan dengan merendam di deterjen berenzim, atau gosokkan deterjen cair atau pasta deterjen bubuk dan air."
+            },
+            "sources": [
+              "s47"
+            ],
+            "confidence": "documented"
+          }
+        ],
+        "wash": [
+          {
+            "text": {
+              "en": "Launder with chlorine bleach if safe for the fabric; otherwise use oxygen or sodium perborate bleach.",
+              "ru": "Стирайте с хлорным отбеливателем, если ткань его допускает; иначе используйте кислородный отбеливатель или перборат натрия.",
+              "id": "Cuci dengan pemutih klorin bila aman untuk kain; jika tidak pakai pemutih oksigen atau natrium perborat."
+            },
+            "sources": [
+              "s48"
+            ],
+            "confidence": "documented"
+          },
+          {
+            "text": {
+              "en": "Alternative: soak 15 minutes in 1 quart (about 1 litre) of warm water with 1/2 teaspoon dish detergent and 1 tablespoon white vinegar, rinse, launder.",
+              "ru": "Другой вариант: замочите на 15 минут в литре (1 кварта) тёплой воды с 1/2 чайной ложки средства для посуды и 1 столовой ложкой белого уксуса, прополощите и постирайте.",
+              "id": "Alternatif: rendam 15 menit dalam 1 liter air hangat (1 kuart) dengan 1/2 sendok teh sabun cuci piring dan 1 sendok makan cuka putih, bilas, lalu cuci."
+            },
+            "sources": [
+              "s49"
+            ],
+            "confidence": "documented"
+          }
+        ],
+        "never": [
+          {
+            "text": {
+              "en": "Do not put the item in the dryer until you are sure the stain is gone.",
+              "ru": "Не кладите вещь в сушилку, пока не убедились, что пятно ушло.",
+              "id": "Jangan masukkan ke mesin pengering sebelum yakin noda hilang."
+            },
+            "sources": [
+              "s8",
+              "s9"
+            ],
+            "confidence": "documented"
+          }
+        ],
+        "pro_when": [
+          {
+            "text": {
+              "en": "Dry-clean-only items: these home methods apply only to washable items.",
+              "ru": "Вещи «только химчистка»: эти домашние способы подходят только для стираемых вещей.",
+              "id": "Pakaian \"dry clean only\": cara rumahan ini hanya untuk pakaian yang boleh dicuci."
+            },
+            "sources": [
+              "s11"
+            ],
+            "confidence": "documented"
+          }
+        ]
+      },
+      "silk_wool": {
+        "never": [
+          {
+            "text": {
+              "en": "Do not bleach silk or wool: the manufacturer does not recommend it.",
+              "ru": "Не отбеливайте шёлк и шерсть: производитель отбеливателя не рекомендует.",
+              "id": "Jangan memutihkan sutra atau wol: produsen pemutih tidak menganjurkannya."
+            },
+            "sources": [
+              "s37"
+            ],
+            "confidence": "documented"
+          }
+        ]
+      }
+    },
+    "reviewed_by_master": null
+  },
+  {
+    "id": "chocolate",
+    "name": {
+      "en": "Chocolate and cocoa",
+      "ru": "Шоколад и какао",
+      "id": "Cokelat dan kakao"
+    },
+    "aliases": {
+      "en": [
+        "chocolate stain on clothes",
+        "cocoa stain on shirt",
+        "chocolate ice cream stain"
+      ],
+      "ru": [
+        "пятно от шоколада на одежде",
+        "пятно от какао",
+        "шоколадное мороженое на ткани"
+      ],
+      "id": [
+        "noda cokelat di baju",
+        "noda kakao di kemeja",
+        "noda es krim cokelat"
+      ]
+    },
+    "group": "combination",
+    "question": {
+      "en": "How do you remove chocolate stains from clothes?",
+      "ru": "Как вывести пятно от шоколада с одежды?",
+      "id": "Bagaimana cara menghilangkan noda cokelat di baju?"
+    },
+    "answer": {
+      "en": "Dampen the stain with a prewash stain remover according to its label and rub heavy-duty liquid detergent into it. Alternatively soak the item in cold water first, or pre-wash it in warm water with an enzyme detergent. Then launder with detergent, using bleach only if the fabric allows. Check the stain before drying.",
+      "ru": "Смочите пятно средством для предварительной стирки по инструкции на упаковке и вотрите жидкое моющее средство. Можно сначала замочить вещь в холодной воде или вымочить в тёплой воде с ферментным порошком. Затем постирайте, отбеливатель используйте только если ткань его допускает. Перед сушкой проверьте, что пятна нет.",
+      "id": "Basahi noda dengan penghilang noda pra-cuci sesuai petunjuk di kemasan dan gosokkan deterjen cair. Bisa juga rendam dulu di air dingin, atau pra-cuci dalam air hangat dengan deterjen berenzim. Lalu cuci dengan deterjen; pakai pemutih hanya bila kain mengizinkan. Periksa noda sebelum dikeringkan."
+    },
+    "safety": [
+      "dryer-before-gone",
+      "care-label",
+      "pretest",
+      "dry-clean-only"
+    ],
+    "fabrics": {
+      "general": {
+        "first_aid": [
+          {
+            "text": {
+              "en": "Dampen the stain with a pre-wash spot and stain remover following the label, then rub heavy-duty liquid detergent on the stain.",
+              "ru": "Смочите пятно средством для предварительной стирки по инструкции и вотрите жидкое моющее средство.",
+              "id": "Basahi noda dengan penghilang noda pra-cuci sesuai label, lalu gosokkan deterjen cair."
+            },
+            "sources": [
+              "s50"
+            ],
+            "confidence": "documented"
+          },
+          {
+            "text": {
+              "en": "Alternatively soak in cold water, or pre-wash in warm water with a detergent containing enzymes.",
+              "ru": "Либо замочите в холодной воде, либо вымочите в тёплой воде с ферментным средством.",
+              "id": "Atau rendam dalam air dingin, atau pra-cuci dalam air hangat dengan deterjen berenzim."
+            },
+            "sources": [
+              "s53",
+              "s52"
+            ],
+            "confidence": "documented"
+          }
+        ],
+        "wash": [
+          {
+            "text": {
+              "en": "Launder in warm to hot water with detergent, and bleach if it is safe for the fabric.",
+              "ru": "Стирайте в тёплой или горячей воде со средством для стирки и отбеливателем, если он безопасен для ткани.",
+              "id": "Cuci dengan air hangat hingga panas memakai deterjen, dan pemutih bila aman untuk kain."
+            },
+            "sources": [
+              "s51"
+            ],
+            "confidence": "documented"
+          }
+        ],
+        "never": [
+          {
+            "text": {
+              "en": "Do not put the item in the dryer until you are sure the stain is gone.",
+              "ru": "Не кладите вещь в сушилку, пока не убедились, что пятно ушло.",
+              "id": "Jangan masukkan ke mesin pengering sebelum yakin noda hilang."
+            },
+            "sources": [
+              "s8",
+              "s9"
+            ],
+            "confidence": "documented"
+          }
+        ],
+        "pro_when": [
+          {
+            "text": {
+              "en": "Dry-clean-only items: these home methods apply only to washable items.",
+              "ru": "Вещи «только химчистка»: эти домашние способы подходят только для стираемых вещей.",
+              "id": "Pakaian \"dry clean only\": cara rumahan ini hanya untuk pakaian yang boleh dicuci."
+            },
+            "sources": [
+              "s11"
+            ],
+            "confidence": "documented"
+          }
+        ]
+      }
+    },
+    "reviewed_by_master": null
+  },
+  {
+    "id": "grass",
+    "name": {
+      "en": "Grass and plant stains",
+      "ru": "Трава и растительные пятна",
+      "id": "Rumput dan getah tanaman"
+    },
+    "aliases": {
+      "en": [
+        "grass stain on clothes",
+        "green stain from plants on shirt",
+        "garden stain on white fabric"
+      ],
+      "ru": [
+        "пятно от травы на одежде",
+        "зелёное пятно от растений",
+        "садовое пятно на белой ткани"
+      ],
+      "id": [
+        "noda rumput di baju",
+        "noda hijau tanaman di kemeja",
+        "noda kebun di kain putih"
+      ]
+    },
+    "group": "dye",
+    "question": {
+      "en": "How do you remove grass stains from clothes?",
+      "ru": "Как вывести пятна от травы с одежды?",
+      "id": "Bagaimana cara menghilangkan noda rumput di baju?"
+    },
+    "answer": {
+      "en": "Treat both sides of the stain with a prewash spot and stain remover, wait 2 minutes, and launder with a bleach that is safe for the fabric. You can also pretreat with a stain stick or soak in an enzyme product. If a mark remains, apply a few drops of hydrogen peroxide or dab with diluted rubbing alcohol, testing first.",
+      "ru": "Обработайте обе стороны пятна средством для предварительной стирки, подождите 2 минуты и постирайте с отбеливателем, безопасным для ткани. Можно использовать пятновыводящий карандаш или замочить в ферментном средстве. Если след остался, нанесите несколько капель перекиси водорода или протрите разбавленным спиртом, сначала проверив на незаметном месте.",
+      "id": "Olesi kedua sisi noda dengan penghilang noda pra-cuci, tunggu 2 menit, lalu cuci dengan pemutih yang aman untuk kain. Bisa juga memakai stain stick atau merendam dengan produk enzim. Jika masih ada bekas, teteskan hidrogen peroksida atau tepuk dengan alkohol yang diencerkan, uji dulu di tempat tersembunyi."
+    },
+    "safety": [
+      "dryer-before-gone",
+      "care-label",
+      "pretest",
+      "dry-clean-only"
+    ],
+    "fabrics": {
+      "general": {
+        "first_aid": [
+          {
+            "text": {
+              "en": "Treat the stain on both sides with a commercial pre-wash spot and stain remover, wait 2 minutes.",
+              "ru": "Обработайте пятно с обеих сторон средством для предварительной стирки, подождите 2 минуты.",
+              "id": "Olesi noda di kedua sisi dengan penghilang noda pra-cuci, tunggu 2 menit."
+            },
+            "sources": [
+              "s54"
+            ],
+            "confidence": "documented"
+          },
+          {
+            "text": {
+              "en": "Or pretreat with a stain stick, or soak with an enzyme product.",
+              "ru": "Либо обработайте пятновыводящим карандашом, либо замочите в ферментном средстве.",
+              "id": "Atau beri stain stick, atau rendam dengan produk enzim."
+            },
+            "sources": [
+              "s57"
+            ],
+            "confidence": "documented"
+          }
+        ],
+        "wash": [
+          {
+            "text": {
+              "en": "Launder with a bleach that is safe for the fabric.",
+              "ru": "Стирайте с отбеливателем, безопасным для ткани.",
+              "id": "Cuci dengan pemutih yang aman untuk kain."
+            },
+            "sources": [
+              "s54"
+            ],
+            "confidence": "documented"
+          },
+          {
+            "text": {
+              "en": "If a stain remains, apply a few drops of hydrogen peroxide or sponge with rubbing alcohol.",
+              "ru": "Если пятно осталось, нанесите несколько капель перекиси водорода или протрите спиртом.",
+              "id": "Jika noda masih ada, teteskan hidrogen peroksida atau tepuk dengan alkohol gosok."
+            },
+            "sources": [
+              "s55"
+            ],
+            "confidence": "documented"
+          },
+          {
+            "text": {
+              "en": "Sources disagree on how to dilute the alcohol: UGA Extension gives 1 part alcohol to 1 part water for acetate fabrics; Mississippi State Extension says to dilute the alcohol with 2 parts water. Use the weaker dilution and test on a hidden spot first.",
+              "ru": "Источники расходятся в разведении спирта: UGA Extension для ацетата советует 1 часть спирта на 1 часть воды; Mississippi State Extension советует разбавлять спирт 2 частями воды. Берите более слабый раствор и сначала проверьте на незаметном месте.",
+              "id": "Sumber berbeda soal pengenceran alkohol: UGA Extension menyarankan 1 bagian alkohol dan 1 bagian air untuk kain asetat; Mississippi State Extension menyarankan diencerkan dengan 2 bagian air. Pakai larutan yang lebih lemah dan uji dulu di tempat tersembunyi."
+            },
+            "sources": [
+              "s56",
+              "s58"
+            ],
+            "confidence": "conflict"
+          }
+        ],
+        "never": [
+          {
+            "text": {
+              "en": "Do not put the item in the dryer until you are sure the stain is gone.",
+              "ru": "Не кладите вещь в сушилку, пока не убедились, что пятно ушло.",
+              "id": "Jangan masukkan ke mesin pengering sebelum yakin noda hilang."
+            },
+            "sources": [
+              "s8",
+              "s9"
+            ],
+            "confidence": "documented"
+          }
+        ],
+        "pro_when": [
+          {
+            "text": {
+              "en": "Dry-clean-only items: these home methods apply only to washable items.",
+              "ru": "Вещи «только химчистка»: эти домашние способы подходят только для стираемых вещей.",
+              "id": "Pakaian \"dry clean only\": cara rumahan ini hanya untuk pakaian yang boleh dicuci."
+            },
+            "sources": [
+              "s11"
+            ],
+            "confidence": "documented"
+          }
+        ]
+      },
+      "silk_wool": {
+        "never": [
+          {
+            "text": {
+              "en": "Do not bleach silk or wool: the manufacturer does not recommend it.",
+              "ru": "Не отбеливайте шёлк и шерсть: производитель отбеливателя не рекомендует.",
+              "id": "Jangan memutihkan sutra atau wol: produsen pemutih tidak menganjurkannya."
+            },
+            "sources": [
+              "s37"
+            ],
+            "confidence": "documented"
+          }
+        ]
+      }
+    },
+    "reviewed_by_master": null
+  },
+  {
+    "id": "chewing-gum",
+    "name": {
+      "en": "Chewing gum",
+      "ru": "Жвачка",
+      "id": "Permen karet"
+    },
+    "aliases": {
+      "en": [
+        "chewing gum on clothes",
+        "gum stuck on fabric",
+        "how to remove gum from trousers"
+      ],
+      "ru": [
+        "жвачка на одежде",
+        "как убрать жвачку с ткани",
+        "жвачка на брюках"
+      ],
+      "id": [
+        "permen karet menempel di baju",
+        "cara melepas permen karet dari kain",
+        "permen karet di celana"
+      ]
+    },
+    "group": "other",
+    "question": {
+      "en": "How do you remove chewing gum from clothes?",
+      "ru": "Как убрать жвачку с одежды?",
+      "id": "Bagaimana cara melepas permen karet dari baju?"
+    },
+    "answer": {
+      "en": "Harden the gum with ice, then crack it off or scrape away the excess with a dull knife. Saturate what remains with a prewash stain remover, rub in heavy-duty liquid detergent, and launder, repeating the treatment if a mark stays. Check the item before it goes in the dryer.",
+      "ru": "Приложите к жвачке лёд, чтобы она затвердела, затем отломайте её или соскребите излишки тупым ножом. Остатки пропитайте средством для предварительной стирки, вотрите жидкое моющее средство и постирайте; если след остался, повторите обработку. Перед сушилкой обязательно осмотрите вещь и убедитесь, что липких остатков не осталось.",
+      "id": "Tempelkan es pada permen karet agar mengeras, lalu patahkan atau kerok kelebihannya dengan pisau tumpul. Basahi sisanya dengan penghilang noda pra-cuci, gosokkan deterjen cair, lalu cuci; ulangi perawatan bila masih ada bekas. Periksa pakaian dengan teliti sebelum masuk ke mesin pengering."
+    },
+    "safety": [
+      "dryer-before-gone",
+      "care-label",
+      "pretest",
+      "dry-clean-only"
+    ],
+    "fabrics": {
+      "general": {
+        "first_aid": [
+          {
+            "text": {
+              "en": "Apply ice to harden the gum, then crack it off or scrape off the excess with a dull knife.",
+              "ru": "Приложите лёд, чтобы жвачка затвердела, затем отломайте её или соскребите излишки тупым ножом.",
+              "id": "Tempelkan es agar permen karet mengeras, lalu patahkan atau kerok kelebihannya dengan pisau tumpul."
+            },
+            "sources": [
+              "s59",
+              "s60"
+            ],
+            "confidence": "documented"
+          },
+          {
+            "text": {
+              "en": "Saturate the area with a prewash stain remover and rub in heavy-duty liquid detergent.",
+              "ru": "Пропитайте место средством для предварительной стирки и вотрите жидкое моющее средство.",
+              "id": "Basahi area dengan penghilang noda pra-cuci dan gosokkan deterjen cair."
+            },
+            "sources": [
+              "s61"
+            ],
+            "confidence": "documented"
+          }
+        ],
+        "wash": [
+          {
+            "text": {
+              "en": "Launder, inspect the stain and repeat the treatment if it remains.",
+              "ru": "Постирайте, осмотрите пятно и повторите обработку, если оно осталось.",
+              "id": "Cuci, periksa noda, dan ulangi perawatan jika masih ada."
+            },
+            "sources": [
+              "s62"
+            ],
+            "confidence": "documented"
+          }
+        ],
+        "never": [
+          {
+            "text": {
+              "en": "Do not put the item in the dryer until you are sure the stain is gone.",
+              "ru": "Не кладите вещь в сушилку, пока не убедились, что пятно ушло.",
+              "id": "Jangan masukkan ke mesin pengering sebelum yakin noda hilang."
+            },
+            "sources": [
+              "s8",
+              "s9"
+            ],
+            "confidence": "documented"
+          }
+        ],
+        "pro_when": [
+          {
+            "text": {
+              "en": "Dry-clean-only items: these home methods apply only to washable items.",
+              "ru": "Вещи «только химчистка»: эти домашние способы подходят только для стираемых вещей.",
+              "id": "Pakaian \"dry clean only\": cara rumahan ini hanya untuk pakaian yang boleh dicuci."
+            },
+            "sources": [
+              "s11"
+            ],
+            "confidence": "documented"
+          }
+        ]
+      }
+    },
+    "reviewed_by_master": null
+  },
+  {
+    "id": "candle-wax",
+    "name": {
+      "en": "Candle wax",
+      "ru": "Свечной воск",
+      "id": "Lilin"
+    },
+    "aliases": {
+      "en": [
+        "candle wax on clothes",
+        "wax stain on tablecloth",
+        "how to get wax out of fabric"
+      ],
+      "ru": [
+        "свечной воск на одежде",
+        "пятно от воска на скатерти",
+        "как убрать воск с ткани"
+      ],
+      "id": [
+        "lilin menempel di baju",
+        "noda lilin di taplak meja",
+        "cara membersihkan lilin dari kain"
+      ]
+    },
+    "group": "other",
+    "question": {
+      "en": "How do you remove candle wax from fabric?",
+      "ru": "Как убрать свечной воск с ткани?",
+      "id": "Bagaimana cara membersihkan lilin dari kain?"
+    },
+    "answer": {
+      "en": "Scrape off the excess wax with a dull knife, then apply detergent to the stain and launder in hot water, using chlorine bleach only if the fabric allows it. Sources disagree on ironing the wax out between paper towels: Utah State Extension warns it can push the stain deeper. Leftover dye: sponge with diluted alcohol.",
+      "ru": "Соскребите лишний воск тупым ножом, затем нанесите на пятно моющее средство и постирайте в горячей воде; хлорный отбеливатель только если ткань его допускает. Источники расходятся насчёт глажки воска через бумажные полотенца: Utah State Extension предупреждает, что так пятно уходит глубже. Если остался след красителя из воска, протрите разбавленным спиртом.",
+      "id": "Kerok kelebihan lilin dengan pisau tumpul, lalu oleskan deterjen pada noda dan cuci dengan air panas; pakai pemutih klorin hanya bila kain mengizinkan. Sumber berbeda soal menyetrika lilin di antara tisu: Utah State Extension memperingatkan noda bisa masuk lebih dalam. Jika sisa pewarna dari lilin masih ada, tepuk dengan alkohol yang diencerkan."
+    },
+    "safety": [
+      "bleach-ammonia-acid",
+      "dryer-before-gone",
+      "care-label",
+      "pretest",
+      "dry-clean-only"
+    ],
+    "fabrics": {
+      "general": {
+        "first_aid": [
+          {
+            "text": {
+              "en": "Scrape off the excess wax with a dull knife.",
+              "ru": "Соскребите лишний воск тупым ножом.",
+              "id": "Kerok kelebihan lilin dengan pisau tumpul."
+            },
+            "sources": [
+              "s63"
+            ],
+            "confidence": "documented"
+          },
+          {
+            "text": {
+              "en": "Sources disagree on ironing: UGA Extension says to place the fabric between white paper towels and press with a warm iron from the back; Utah State Extension says ironing wax between blotting paper can drive the stain deeper. If you try it, test on a hidden spot and keep the iron warm, not hot.",
+              "ru": "Источники расходятся насчёт глажки: UGA Extension советует положить ткань между белыми бумажными полотенцами и прогладить тёплым утюгом с изнанки; Utah State Extension предупреждает, что глажка воска через бумагу может загнать пятно глубже. Если пробуете, сначала проверьте на незаметном месте и берите тёплый, а не горячий утюг.",
+              "id": "Sumber berbeda soal menyetrika: UGA Extension menyarankan menaruh kain di antara tisu putih dan menyetrika hangat dari bagian belakang; Utah State Extension menyatakan menyetrika lilin di antara kertas bisa mendorong noda lebih dalam. Jika mencoba, uji di tempat tersembunyi dan pakai setrika hangat, bukan panas."
+            },
+            "sources": [
+              "s64",
+              "s65"
+            ],
+            "confidence": "conflict"
+          }
+        ],
+        "wash": [
+          {
+            "text": {
+              "en": "Apply detergent to the stain and launder using hot water, with chlorine bleach if safe for the fabric.",
+              "ru": "Нанесите на пятно моющее средство и постирайте в горячей воде, с хлорным отбеливателем, если ткань его допускает.",
+              "id": "Oleskan deterjen pada noda dan cuci dengan air panas, dengan pemutih klorin bila aman untuk kain."
+            },
+            "sources": [
+              "s66"
+            ],
+            "confidence": "documented"
+          },
+          {
+            "text": {
+              "en": "If a dye stain from the wax remains, sponge it with alcohol diluted with 2 parts water, then rinse.",
+              "ru": "Если остался след красителя из воска, протрите спиртом, разбавленным 2 частями воды, и прополощите.",
+              "id": "Jika sisa pewarna dari lilin masih ada, tepuk dengan alkohol yang diencerkan 2 bagian air, lalu bilas."
+            },
+            "sources": [
+              "s67"
+            ],
+            "confidence": "documented"
+          }
+        ],
+        "never": [
+          {
+            "text": {
+              "en": "Do not put the item in the dryer until you are sure the stain is gone.",
+              "ru": "Не кладите вещь в сушилку, пока не убедились, что пятно ушло.",
+              "id": "Jangan masukkan ke mesin pengering sebelum yakin noda hilang."
+            },
+            "sources": [
+              "s8",
+              "s9"
+            ],
+            "confidence": "documented"
+          }
+        ],
+        "pro_when": [
+          {
+            "text": {
+              "en": "Dry-clean-only items: these home methods apply only to washable items.",
+              "ru": "Вещи «только химчистка»: эти домашние способы подходят только для стираемых вещей.",
+              "id": "Pakaian \"dry clean only\": cara rumahan ini hanya untuk pakaian yang boleh dicuci."
+            },
+            "sources": [
+              "s11"
+            ],
+            "confidence": "documented"
+          }
+        ]
+      }
+    },
+    "reviewed_by_master": null
+  },
+  {
+    "id": "sweat",
+    "name": {
+      "en": "Sweat",
+      "ru": "Пот",
+      "id": "Keringat"
+    },
+    "aliases": {
+      "en": [
+        "sweat stain on shirt",
+        "yellow sweat stains on white clothes",
+        "sweat smell that stays after washing"
+      ],
+      "ru": [
+        "пятна от пота на рубашке",
+        "жёлтые пятна от пота на белой одежде",
+        "запах пота остаётся после стирки"
+      ],
+      "id": [
+        "noda keringat di kemeja",
+        "noda kuning keringat di baju putih",
+        "bau keringat tidak hilang setelah dicuci"
+      ]
+    },
+    "group": "protein",
+    "question": {
+      "en": "How do you remove sweat stains and sweat smell from clothes?",
+      "ru": "Как вывести пятна от пота и запах пота с одежды?",
+      "id": "Bagaimana cara menghilangkan noda dan bau keringat di baju?"
+    },
+    "answer": {
+      "en": "Soak the garment for 15 to 30 minutes in warm water with sodium perborate bleach, then launder in the hottest water and bleach the fabric allows. For lingering odour, soak overnight in warm water with 3 or 4 tablespoons of salt per quart, rinse, pretreat with liquid detergent for 30 minutes, and wash again.",
+      "ru": "Замочите вещь на 15-30 минут в тёплой воде с перборатным отбеливателем, затем постирайте в самой горячей воде и с отбеливателем, которые допускает ткань. Если запах держится, замочите на ночь в тёплой воде с 3-4 столовыми ложками соли на кварту (около литра), прополощите, на 30 минут нанесите жидкое средство и постирайте снова.",
+      "id": "Rendam pakaian 15 sampai 30 menit dalam air hangat dengan pemutih perborat, lalu cuci dengan air terpanas dan pemutih yang boleh dipakai kainnya. Untuk bau yang menetap, rendam semalaman dalam air hangat dengan 3 atau 4 sendok makan garam per kuart (sekitar 1 liter), bilas, beri deterjen cair 30 menit, lalu cuci lagi."
+    },
+    "safety": [
+      "bleach-ammonia-acid",
+      "dryer-before-gone",
+      "care-label",
+      "pretest",
+      "dry-clean-only"
+    ],
+    "fabrics": {
+      "general": {
+        "first_aid": [
+          {
+            "text": {
+              "en": "Soak in warm water with sodium perborate bleach for 15 to 30 minutes.",
+              "ru": "Замочите в тёплой воде с перборатным отбеливателем на 15-30 минут.",
+              "id": "Rendam dalam air hangat dengan pemutih perborat selama 15 sampai 30 menit."
+            },
+            "sources": [
+              "s68"
+            ],
+            "confidence": "documented"
+          }
+        ],
+        "wash": [
+          {
+            "text": {
+              "en": "Launder using the hottest water and a bleach that is safe for the garment.",
+              "ru": "Стирайте в самой горячей воде и с отбеливателем, безопасным для вещи.",
+              "id": "Cuci dengan air terpanas dan pemutih yang aman untuk pakaian."
+            },
+            "sources": [
+              "s68"
+            ],
+            "confidence": "documented"
+          },
+          {
+            "text": {
+              "en": "Lingering odour: soak overnight in warm water with 3 or 4 tablespoons of salt per quart of water, rinse thoroughly, pretreat with liquid detergent for 30 minutes.",
+              "ru": "Стойкий запах: замочите на ночь в тёплой воде с 3-4 столовыми ложками соли на кварту воды (около литра), тщательно прополощите, на 30 минут нанесите жидкое средство.",
+              "id": "Bau yang menetap: rendam semalaman dalam air hangat dengan 3 atau 4 sendok makan garam per kuart air (sekitar 1 liter), bilas tuntas, beri deterjen cair selama 30 menit."
+            },
+            "sources": [
+              "s69",
+              "s70"
+            ],
+            "confidence": "documented"
+          },
+          {
+            "text": {
+              "en": "Persistent odour: 3 percent hydrogen peroxide for 15-20 minutes if it will not harm the colour; it may take 2 or 3 applications. Old colour change from sweat: a few drops of white vinegar.",
+              "ru": "Упорный запах: 3-процентная перекись водорода на 15-20 минут, если она не повредит цвет; может потребоваться 2-3 раза. Изменение цвета от старого пота: несколько капель белого уксуса.",
+              "id": "Bau yang membandel: hidrogen peroksida 3 persen selama 15-20 menit jika tidak merusak warna; mungkin perlu 2 atau 3 kali. Perubahan warna dari keringat lama: beberapa tetes cuka putih."
+            },
+            "sources": [
+              "s71",
+              "s72"
+            ],
+            "confidence": "documented"
+          }
+        ],
+        "never": [
+          {
+            "text": {
+              "en": "Do not put the item in the dryer until you are sure the stain is gone.",
+              "ru": "Не кладите вещь в сушилку, пока не убедились, что пятно ушло.",
+              "id": "Jangan masukkan ke mesin pengering sebelum yakin noda hilang."
+            },
+            "sources": [
+              "s8",
+              "s9"
+            ],
+            "confidence": "documented"
+          }
+        ],
+        "pro_when": [
+          {
+            "text": {
+              "en": "Dry-clean-only items: these home methods apply only to washable items.",
+              "ru": "Вещи «только химчистка»: эти домашние способы подходят только для стираемых вещей.",
+              "id": "Pakaian \"dry clean only\": cara rumahan ini hanya untuk pakaian yang boleh dicuci."
+            },
+            "sources": [
+              "s11"
+            ],
+            "confidence": "documented"
+          }
+        ]
+      },
+      "silk_wool": {
+        "never": [
+          {
+            "text": {
+              "en": "Do not bleach silk or wool: the manufacturer does not recommend it.",
+              "ru": "Не отбеливайте шёлк и шерсть: производитель отбеливателя не рекомендует.",
+              "id": "Jangan memutihkan sutra atau wol: produsen pemutih tidak menganjurkannya."
+            },
+            "sources": [
+              "s37"
+            ],
+            "confidence": "documented"
+          }
+        ]
+      }
+    },
+    "reviewed_by_master": null
+  },
+  {
+    "id": "deodorant",
+    "name": {
+      "en": "Deodorant and antiperspirant",
+      "ru": "Дезодорант и антиперспирант",
+      "id": "Deodoran dan antiperspiran"
+    },
+    "aliases": {
+      "en": [
+        "deodorant stain on clothes",
+        "white marks from deodorant on black shirt",
+        "antiperspirant yellow stain underarm"
+      ],
+      "ru": [
+        "пятна от дезодоранта на одежде",
+        "белые следы дезодоранта на чёрной рубашке",
+        "жёлтые пятна от антиперспиранта под мышками"
+      ],
+      "id": [
+        "noda deodoran di baju",
+        "bekas deodoran putih di kemeja hitam",
+        "noda kuning antiperspiran di ketiak"
+      ]
+    },
+    "group": "combination",
+    "question": {
+      "en": "How do you remove deodorant stains from clothes?",
+      "ru": "Как вывести пятна от дезодоранта с одежды?",
+      "id": "Bagaimana cara menghilangkan noda deodoran di baju?"
+    },
+    "answer": {
+      "en": "Rub undiluted dish detergent into the stain and launder. If it remains, try a bleach the fabric allows or hydrogen peroxide. Never iron or apply heat to a deodorant stain: the chemical and heat together ruin most fabrics. Deodorants with aluminium chloride are acidic and may change the colour of some dyes.",
+      "ru": "Вотрите в пятно неразбавленное средство для мытья посуды и постирайте. Если след остался, попробуйте отбеливатель, который допускает ткань, или перекись водорода. Не гладьте и не нагревайте пятно от дезодоранта: химия вместе с теплом портит большинство тканей. Дезодоранты с хлоридом алюминия кислотные и могут менять цвет некоторых красителей.",
+      "id": "Gosokkan sabun cuci piring tanpa diencerkan pada noda lalu cuci. Jika masih ada, coba pemutih yang boleh dipakai kain atau hidrogen peroksida. Jangan menyetrika atau memanaskan noda deodoran: bahan kimia dan panas bersama-sama merusak sebagian besar kain. Deodoran dengan aluminium klorida bersifat asam dan dapat mengubah warna beberapa pewarna."
+    },
+    "safety": [
+      "bleach-ammonia-acid",
+      "dryer-before-gone",
+      "care-label",
+      "pretest",
+      "dry-clean-only"
+    ],
+    "fabrics": {
+      "general": {
+        "first_aid": [
+          {
+            "text": {
+              "en": "Rub in undiluted dish detergent.",
+              "ru": "Вотрите неразбавленное средство для мытья посуды.",
+              "id": "Gosokkan sabun cuci piring tanpa diencerkan."
+            },
+            "sources": [
+              "s74"
+            ],
+            "confidence": "documented"
+          }
+        ],
+        "wash": [
+          {
+            "text": {
+              "en": "Launder. If a stain remains, use chlorine or sodium perborate bleach, or hydrogen peroxide.",
+              "ru": "Постирайте. Если пятно осталось, используйте хлорный или перборатный отбеливатель либо перекись водорода.",
+              "id": "Cuci. Jika noda masih ada, pakai pemutih klorin atau perborat, atau hidrogen peroksida."
+            },
+            "sources": [
+              "s74"
+            ],
+            "confidence": "documented"
+          },
+          {
+            "text": {
+              "en": "If the colour has changed, remember that aluminium-based deodorants are acidic and may change the colour of some dyes.",
+              "ru": "Если цвет изменился, учтите: дезодоранты на основе алюминия кислотные и могут менять цвет некоторых красителей.",
+              "id": "Jika warna berubah, ingat bahwa deodoran berbahan aluminium bersifat asam dan dapat mengubah warna beberapa pewarna."
+            },
+            "sources": [
+              "s75"
+            ],
+            "confidence": "documented"
+          }
+        ],
+        "never": [
+          {
+            "text": {
+              "en": "Never iron or apply heat to a deodorant stain: chemical and heat together will ruin most fabrics.",
+              "ru": "Не гладьте и не нагревайте пятно от дезодоранта: химия вместе с теплом портит большинство тканей.",
+              "id": "Jangan menyetrika atau memanaskan noda deodoran: bahan kimia dan panas bersama-sama merusak sebagian besar kain."
+            },
+            "sources": [
+              "s73"
+            ],
+            "confidence": "documented"
+          },
+          {
+            "text": {
+              "en": "Do not put the item in the dryer until you are sure the stain is gone.",
+              "ru": "Не кладите вещь в сушилку, пока не убедились, что пятно ушло.",
+              "id": "Jangan masukkan ke mesin pengering sebelum yakin noda hilang."
+            },
+            "sources": [
+              "s8",
+              "s9"
+            ],
+            "confidence": "documented"
+          }
+        ],
+        "pro_when": [
+          {
+            "text": {
+              "en": "Dry-clean-only items: these home methods apply only to washable items.",
+              "ru": "Вещи «только химчистка»: эти домашние способы подходят только для стираемых вещей.",
+              "id": "Pakaian \"dry clean only\": cara rumahan ini hanya untuk pakaian yang boleh dicuci."
+            },
+            "sources": [
+              "s11"
+            ],
+            "confidence": "documented"
+          }
+        ]
+      },
+      "silk_wool": {
+        "never": [
+          {
+            "text": {
+              "en": "Do not bleach silk or wool: the manufacturer does not recommend it.",
+              "ru": "Не отбеливайте шёлк и шерсть: производитель отбеливателя не рекомендует.",
+              "id": "Jangan memutihkan sutra atau wol: produsen pemutih tidak menganjurkannya."
+            },
+            "sources": [
+              "s37"
+            ],
+            "confidence": "documented"
+          }
+        ]
+      }
+    },
+    "reviewed_by_master": null
+  },
+  {
+    "id": "rust",
+    "name": {
+      "en": "Rust",
+      "ru": "Ржавчина",
+      "id": "Karat"
+    },
+    "aliases": {
+      "en": [
+        "rust stain on clothes",
+        "orange rust marks on white fabric",
+        "how to remove rust from towels"
+      ],
+      "ru": [
+        "пятно ржавчины на одежде",
+        "ржавые пятна на белой ткани",
+        "как вывести ржавчину с полотенца"
+      ],
+      "id": [
+        "noda karat di baju",
+        "bercak karat oranye di kain putih",
+        "cara hilangkan karat dari handuk"
+      ]
+    },
+    "group": "mineral",
+    "question": {
+      "en": "How do you remove rust stains from clothes?",
+      "ru": "Как вывести ржавчину с одежды?",
+      "id": "Bagaimana cara menghilangkan noda karat di baju?"
+    },
+    "answer": {
+      "en": "Never use chlorine bleach on rust: it sets the stain. Sprinkle salt on the stain, squeeze lemon juice over it and dry it in the sun, then rinse thoroughly and repeat if needed. Or apply a commercial rust remover exactly as the manufacturer directs. Rust stains can be very hard to remove.",
+      "ru": "Не используйте на ржавчине хлорный отбеливатель: он закрепляет пятно. Посыпьте пятно солью, выжмите на него лимонный сок и высушите на солнце, затем тщательно прополощите и при необходимости повторите. Или нанесите готовое средство от ржавчины строго по инструкции производителя. Ржавчина часто выводится очень трудно.",
+      "id": "Jangan pakai pemutih klorin pada karat: noda justru terkunci. Taburkan garam pada noda, peras air jeruk lemon di atasnya dan jemur di bawah matahari, lalu bilas tuntas dan ulangi bila perlu. Atau oleskan penghilang karat sesuai petunjuk produsen. Noda karat bisa sangat sulit dihilangkan."
+    },
+    "safety": [
+      "bleach-ammonia-acid",
+      "care-label",
+      "pretest",
+      "dry-clean-only"
+    ],
+    "fabrics": {
+      "general": {
+        "first_aid": [
+          {
+            "text": {
+              "en": "Sprinkle salt on the stain, squeeze lemon juice on it and spread in the sun to dry; rinse thoroughly and repeat if necessary.",
+              "ru": "Посыпьте пятно солью, выжмите лимонный сок и высушите на солнце; тщательно прополощите и при необходимости повторите.",
+              "id": "Taburkan garam pada noda, peras air jeruk lemon dan jemur di bawah matahari; bilas tuntas dan ulangi bila perlu."
+            },
+            "sources": [
+              "s77"
+            ],
+            "confidence": "documented"
+          },
+          {
+            "text": {
+              "en": "Or apply a commercial rust remover carefully, following the manufacturer's directions. Never mix a rust remover with bleach.",
+              "ru": "Или аккуратно нанесите готовое средство от ржавчины по инструкции производителя. Не смешивайте средство от ржавчины с отбеливателем.",
+              "id": "Atau oleskan penghilang karat dengan hati-hati sesuai petunjuk produsen. Jangan campur penghilang karat dengan pemutih."
+            },
+            "sources": [
+              "s78",
+              "s41"
+            ],
+            "confidence": "documented"
+          }
+        ],
+        "never": [
+          {
+            "text": {
+              "en": "Do not use chlorine bleach on rust: it will set the stain.",
+              "ru": "Не используйте хлорный отбеливатель на ржавчине: он закрепит пятно.",
+              "id": "Jangan pakai pemutih klorin pada karat: noda akan terkunci."
+            },
+            "sources": [
+              "s76"
+            ],
+            "confidence": "documented"
+          }
+        ],
+        "pro_when": [
+          {
+            "text": {
+              "en": "Rust stains may be very difficult to remove.",
+              "ru": "Ржавчина может выводиться очень трудно.",
+              "id": "Noda karat bisa sangat sulit dihilangkan."
+            },
+            "sources": [
+              "s76"
+            ],
+            "confidence": "documented"
+          },
+          {
+            "text": {
+              "en": "Dry-clean-only items: these home methods apply only to washable items.",
+              "ru": "Вещи «только химчистка»: эти домашние способы подходят только для стираемых вещей.",
+              "id": "Pakaian \"dry clean only\": cara rumahan ini hanya untuk pakaian yang boleh dicuci."
+            },
+            "sources": [
+              "s11"
+            ],
+            "confidence": "documented"
+          }
+        ]
+      }
+    },
+    "reviewed_by_master": null
+  },
+  {
+    "id": "fruit-juice",
+    "name": {
+      "en": "Fruit and fruit juice",
+      "ru": "Фрукты и фруктовый сок",
+      "id": "Buah dan jus buah"
+    },
+    "aliases": {
+      "en": [
+        "fruit stain on clothes",
+        "mango stain on shirt",
+        "fruit juice stain on white fabric"
+      ],
+      "ru": [
+        "пятно от фруктов на одежде",
+        "пятно от манго на рубашке",
+        "пятно от фруктового сока на белой ткани"
+      ],
+      "id": [
+        "noda buah di baju",
+        "noda mangga di kemeja",
+        "noda jus buah di kain putih"
+      ]
+    },
+    "group": "tannin",
+    "question": {
+      "en": "How do you remove fruit and juice stains from clothes?",
+      "ru": "Как вывести пятна от фруктов и сока с одежды?",
+      "id": "Bagaimana cara menghilangkan noda buah dan jus di baju?"
+    },
+    "answer": {
+      "en": "Treat fruit stains immediately: remove any fruit and rinse the stain with cool water. Do not use soap, because it sets the stain. Rub in laundry detergent, then launder as soon as possible in the warmest water the fabric allows, or soak 15 to 30 minutes in warm water with sodium perborate bleach first.",
+      "ru": "Обрабатывайте фруктовые пятна сразу: уберите мякоть и промойте пятно прохладной водой. Не используйте мыло: оно закрепляет пятно. Вотрите стиральное средство и как можно скорее постирайте в самой тёплой воде, которую допускает ткань, или сначала замочите на 15-30 минут в тёплой воде с перборатным отбеливателем.",
+      "id": "Tangani noda buah segera: buang sisa buah dan bilas noda dengan air sejuk. Jangan pakai sabun karena mengunci noda. Gosokkan deterjen, lalu cuci secepatnya dengan air terhangat yang aman untuk kain, atau rendam dulu 15 sampai 30 menit dalam air hangat dengan pemutih perborat."
+    },
+    "safety": [
+      "dryer-before-gone",
+      "care-label",
+      "pretest",
+      "dry-clean-only"
+    ],
+    "fabrics": {
+      "general": {
+        "first_aid": [
+          {
+            "text": {
+              "en": "Remove any fruit and rinse a fresh stain promptly with cool or cold water.",
+              "ru": "Уберите мякоть и сразу промойте свежее пятно прохладной или холодной водой.",
+              "id": "Buang sisa buah dan segera bilas noda segar dengan air sejuk atau dingin."
+            },
+            "sources": [
+              "s79",
+              "s81"
+            ],
+            "confidence": "documented"
+          },
+          {
+            "text": {
+              "en": "Rub the stain with laundry detergent and rinse.",
+              "ru": "Вотрите в пятно стиральное средство и прополощите.",
+              "id": "Gosokkan deterjen pada noda dan bilas."
+            },
+            "sources": [
+              "s81"
+            ],
+            "confidence": "documented"
+          }
+        ],
+        "wash": [
+          {
+            "text": {
+              "en": "Launder as soon as possible using the warmest water that is safe for the fabric.",
+              "ru": "Постирайте как можно скорее в самой тёплой воде, которую допускает ткань.",
+              "id": "Cuci secepatnya dengan air terhangat yang aman untuk kain."
+            },
+            "sources": [
+              "s82"
+            ],
+            "confidence": "documented"
+          },
+          {
+            "text": {
+              "en": "Alternatively soak in warm water with sodium perborate bleach for 15-30 minutes, then launder with heavy-duty detergent.",
+              "ru": "Либо замочите на 15-30 минут в тёплой воде с перборатным отбеливателем, затем постирайте с сильным моющим средством.",
+              "id": "Atau rendam 15-30 menit dalam air hangat dengan pemutih perborat, lalu cuci dengan deterjen kuat."
+            },
+            "sources": [
+              "s80"
+            ],
+            "confidence": "documented"
+          }
+        ],
+        "never": [
+          {
+            "text": {
+              "en": "Do not use soap on fruit stains: it will set the stain.",
+              "ru": "Не используйте мыло на фруктовых пятнах: оно закрепит пятно.",
+              "id": "Jangan pakai sabun pada noda buah: noda akan terkunci."
+            },
+            "sources": [
+              "s79"
+            ],
+            "confidence": "documented"
+          },
+          {
+            "text": {
+              "en": "Do not put the item in the dryer until you are sure the stain is gone.",
+              "ru": "Не кладите вещь в сушилку, пока не убедились, что пятно ушло.",
+              "id": "Jangan masukkan ke mesin pengering sebelum yakin noda hilang."
+            },
+            "sources": [
+              "s8",
+              "s9"
+            ],
+            "confidence": "documented"
+          }
+        ],
+        "pro_when": [
+          {
+            "text": {
+              "en": "Dry-clean-only items: these home methods apply only to washable items.",
+              "ru": "Вещи «только химчистка»: эти домашние способы подходят только для стираемых вещей.",
+              "id": "Pakaian \"dry clean only\": cara rumahan ini hanya untuk pakaian yang boleh dicuci."
+            },
+            "sources": [
+              "s11"
+            ],
+            "confidence": "documented"
+          }
+        ]
+      }
+    },
+    "reviewed_by_master": null
+  },
+  {
+    "id": "tomato-sauce",
+    "name": {
+      "en": "Ketchup and tomato sauce",
+      "ru": "Кетчуп и томатный соус",
+      "id": "Saus tomat"
+    },
+    "aliases": {
+      "en": [
+        "ketchup stain on clothes",
+        "tomato sauce stain on shirt",
+        "pasta sauce stain on white fabric"
+      ],
+      "ru": [
+        "пятно от кетчупа на одежде",
+        "пятно от томатного соуса на рубашке",
+        "соус для пасты на белой ткани"
+      ],
+      "id": [
+        "noda saus tomat di baju",
+        "noda saus pasta di kemeja",
+        "noda kecap tomat di kain putih"
+      ]
+    },
+    "group": "combination",
+    "question": {
+      "en": "How do you remove ketchup and tomato sauce stains from clothes?",
+      "ru": "Как вывести пятно от кетчупа и томатного соуса с одежды?",
+      "id": "Bagaimana cara menghilangkan noda saus tomat di baju?"
+    },
+    "answer": {
+      "en": "Apply a prewash spot and stain remover to the stain, following the manufacturer's directions, then launder with a heavy-duty liquid detergent. Check that the stain is gone before the item goes in the dryer, and read the care label first. Dry-clean-only items need a professional, because these home steps are for washable items only.",
+      "ru": "Нанесите на пятно средство для предварительной стирки по инструкции производителя, затем постирайте с сильным жидким моющим средством. Перед сушилкой убедитесь, что пятна нет, и сначала прочитайте ярлык по уходу. Вещам «только химчистка» нужен специалист: эти домашние шаги годятся только для стираемых вещей.",
+      "id": "Oleskan penghilang noda pra-cuci pada noda sesuai petunjuk produsen, lalu cuci dengan deterjen cair yang kuat. Pastikan noda hilang sebelum masuk pengering, dan baca label perawatan lebih dulu. Pakaian dry clean only perlu ditangani profesional karena langkah rumahan ini hanya untuk pakaian yang boleh dicuci."
+    },
+    "safety": [
+      "dryer-before-gone",
+      "care-label",
+      "pretest",
+      "dry-clean-only"
+    ],
+    "fabrics": {
+      "general": {
+        "first_aid": [
+          {
+            "text": {
+              "en": "Apply a commercial pre-wash spot and stain remover to the stain according to the manufacturer's directions.",
+              "ru": "Нанесите на пятно средство для предварительной стирки по инструкции производителя.",
+              "id": "Oleskan penghilang noda pra-cuci pada noda sesuai petunjuk produsen."
+            },
+            "sources": [
+              "s83"
+            ],
+            "confidence": "documented"
+          }
+        ],
+        "wash": [
+          {
+            "text": {
+              "en": "Launder with a heavy-duty liquid detergent.",
+              "ru": "Постирайте с сильным жидким моющим средством.",
+              "id": "Cuci dengan deterjen cair yang kuat."
+            },
+            "sources": [
+              "s83"
+            ],
+            "confidence": "documented"
+          }
+        ],
+        "never": [
+          {
+            "text": {
+              "en": "Do not put the item in the dryer until you are sure the stain is gone.",
+              "ru": "Не кладите вещь в сушилку, пока не убедились, что пятно ушло.",
+              "id": "Jangan masukkan ke mesin pengering sebelum yakin noda hilang."
+            },
+            "sources": [
+              "s8",
+              "s9"
+            ],
+            "confidence": "documented"
+          }
+        ],
+        "pro_when": [
+          {
+            "text": {
+              "en": "Dry-clean-only items: these home methods apply only to washable items.",
+              "ru": "Вещи «только химчистка»: эти домашние способы подходят только для стираемых вещей.",
+              "id": "Pakaian \"dry clean only\": cara rumahan ini hanya untuk pakaian yang boleh dicuci."
+            },
+            "sources": [
+              "s11"
+            ],
+            "confidence": "documented"
+          }
+        ]
+      }
+    },
+    "reviewed_by_master": null
+  },
+  {
+    "id": "soy-sauce",
+    "name": {
+      "en": "Soy sauce",
+      "ru": "Соевый соус",
+      "id": "Kecap asin"
+    },
+    "aliases": {
+      "en": [
+        "soy sauce stain on clothes",
+        "soy sauce on white shirt",
+        "how to remove soy sauce from fabric"
+      ],
+      "ru": [
+        "пятно от соевого соуса на одежде",
+        "соевый соус на белой рубашке",
+        "как вывести соевый соус с ткани"
+      ],
+      "id": [
+        "noda kecap asin di baju",
+        "kecap asin di kemeja putih",
+        "cara hilangkan noda kecap asin dari kain"
+      ]
+    },
+    "group": "combination",
+    "question": {
+      "en": "How do you remove soy sauce stains from clothes?",
+      "ru": "Как вывести пятно от соевого соуса с одежды?",
+      "id": "Bagaimana cara menghilangkan noda kecap asin di baju?"
+    },
+    "answer": {
+      "en": "Soak the item in warm water with sodium perborate bleach for 15 to 30 minutes. Then apply a commercial prewash spot and stain remover to the stain and wash with a heavy-duty detergent and a bleach that is safe for the fabric. Read the care label first, and keep the item out of the dryer until the stain is gone.",
+      "ru": "Замочите вещь на 15-30 минут в тёплой воде с перборатным отбеливателем. Затем нанесите на пятно средство для предварительной стирки и постирайте с сильным моющим средством и отбеливателем, безопасным для ткани. Сначала прочитайте ярлык и не сушите вещь, пока пятно не ушло.",
+      "id": "Rendam pakaian 15 sampai 30 menit dalam air hangat dengan pemutih perborat. Lalu oleskan penghilang noda pra-cuci pada noda dan cuci dengan deterjen kuat serta pemutih yang aman untuk kain. Baca label perawatan lebih dulu dan jangan dikeringkan sebelum noda hilang."
+    },
+    "safety": [
+      "bleach-ammonia-acid",
+      "dryer-before-gone",
+      "care-label",
+      "pretest",
+      "dry-clean-only"
+    ],
+    "fabrics": {
+      "general": {
+        "first_aid": [
+          {
+            "text": {
+              "en": "Soak in warm water with sodium perborate bleach for 15-30 minutes.",
+              "ru": "Замочите на 15-30 минут в тёплой воде с перборатным отбеливателем.",
+              "id": "Rendam 15-30 menit dalam air hangat dengan pemutih perborat."
+            },
+            "sources": [
+              "s84"
+            ],
+            "confidence": "documented"
+          },
+          {
+            "text": {
+              "en": "Apply a commercial pre-wash spot and stain remover to the stain.",
+              "ru": "Нанесите на пятно средство для предварительной стирки.",
+              "id": "Oleskan penghilang noda pra-cuci pada noda."
+            },
+            "sources": [
+              "s85"
+            ],
+            "confidence": "documented"
+          }
+        ],
+        "wash": [
+          {
+            "text": {
+              "en": "Wash with a heavy-duty detergent and a bleach that is safe for the fabric.",
+              "ru": "Стирайте с сильным моющим средством и отбеливателем, безопасным для ткани.",
+              "id": "Cuci dengan deterjen kuat dan pemutih yang aman untuk kain."
+            },
+            "sources": [
+              "s85"
+            ],
+            "confidence": "documented"
+          }
+        ],
+        "never": [
+          {
+            "text": {
+              "en": "Do not put the item in the dryer until you are sure the stain is gone.",
+              "ru": "Не кладите вещь в сушилку, пока не убедились, что пятно ушло.",
+              "id": "Jangan masukkan ke mesin pengering sebelum yakin noda hilang."
+            },
+            "sources": [
+              "s8",
+              "s9"
+            ],
+            "confidence": "documented"
+          }
+        ],
+        "pro_when": [
+          {
+            "text": {
+              "en": "Dry-clean-only items: these home methods apply only to washable items.",
+              "ru": "Вещи «только химчистка»: эти домашние способы подходят только для стираемых вещей.",
+              "id": "Pakaian \"dry clean only\": cara rumahan ini hanya untuk pakaian yang boleh dicuci."
+            },
+            "sources": [
+              "s11"
+            ],
+            "confidence": "documented"
+          }
+        ]
+      },
+      "silk_wool": {
+        "never": [
+          {
+            "text": {
+              "en": "Do not bleach silk or wool: the manufacturer does not recommend it.",
+              "ru": "Не отбеливайте шёлк и шерсть: производитель отбеливателя не рекомендует.",
+              "id": "Jangan memutihkan sutra atau wol: produsen pemutih tidak menganjurkannya."
+            },
+            "sources": [
+              "s37"
+            ],
+            "confidence": "documented"
+          }
+        ]
+      }
+    },
+    "reviewed_by_master": null
+  },
+  {
+    "id": "urine",
+    "name": {
+      "en": "Urine",
+      "ru": "Моча",
+      "id": "Urine"
+    },
+    "aliases": {
+      "en": [
+        "urine stain on clothes",
+        "baby urine on sheets",
+        "pet urine on fabric"
+      ],
+      "ru": [
+        "пятно от мочи на одежде",
+        "детская моча на простыне",
+        "моча животных на ткани"
+      ],
+      "id": [
+        "noda urine di baju",
+        "ompol bayi di sprei",
+        "urine hewan di kain"
+      ]
+    },
+    "group": "protein",
+    "question": {
+      "en": "How do you remove urine stains from clothes and sheets?",
+      "ru": "Как вывести пятно от мочи с одежды и простыни?",
+      "id": "Bagaimana cara menghilangkan noda urine di baju dan sprei?"
+    },
+    "answer": {
+      "en": "Rinse with cool water, soak in cool water with a heavy-duty liquid detergent, then launder in hot water if the fabric allows. If a stain remains, sponge it with white vinegar and launder again. Read the care label first and keep the item out of the dryer until the stain is gone.",
+      "ru": "Промойте прохладной водой, замочите в прохладной воде с сильным жидким моющим средством и постирайте в горячей воде, если ткань позволяет. Если пятно осталось, протрите белым уксусом и постирайте ещё раз. Сначала прочитайте ярлык и не сушите вещь, пока пятно не ушло.",
+      "id": "Bilas dengan air sejuk, rendam dalam air sejuk dengan deterjen cair yang kuat, lalu cuci dengan air panas jika kain mengizinkan. Jika noda masih ada, tepuk dengan cuka putih dan cuci lagi. Baca label perawatan lebih dulu dan jangan dikeringkan sebelum noda hilang."
+    },
+    "safety": [
+      "dryer-before-gone",
+      "care-label",
+      "pretest",
+      "dry-clean-only"
+    ],
+    "fabrics": {
+      "general": {
+        "first_aid": [
+          {
+            "text": {
+              "en": "Rinse with cool water, then soak in cool water with a heavy-duty liquid detergent.",
+              "ru": "Промойте прохладной водой, затем замочите в прохладной воде с сильным жидким моющим средством.",
+              "id": "Bilas dengan air sejuk, lalu rendam dalam air sejuk dengan deterjen cair yang kuat."
+            },
+            "sources": [
+              "s86"
+            ],
+            "confidence": "documented"
+          }
+        ],
+        "wash": [
+          {
+            "text": {
+              "en": "Launder in hot water (if the fabric allows).",
+              "ru": "Постирайте в горячей воде (если ткань позволяет).",
+              "id": "Cuci dengan air panas (jika kain mengizinkan)."
+            },
+            "sources": [
+              "s86"
+            ],
+            "confidence": "documented"
+          },
+          {
+            "text": {
+              "en": "If the stain remains, sponge it with white vinegar and launder again.",
+              "ru": "Если пятно осталось, протрите белым уксусом и постирайте ещё раз.",
+              "id": "Jika noda masih ada, tepuk dengan cuka putih lalu cuci lagi."
+            },
+            "sources": [
+              "s87"
+            ],
+            "confidence": "documented"
+          }
+        ],
+        "never": [
+          {
+            "text": {
+              "en": "Do not put the item in the dryer until you are sure the stain is gone.",
+              "ru": "Не кладите вещь в сушилку, пока не убедились, что пятно ушло.",
+              "id": "Jangan masukkan ke mesin pengering sebelum yakin noda hilang."
+            },
+            "sources": [
+              "s8",
+              "s9"
+            ],
+            "confidence": "documented"
+          }
+        ],
+        "pro_when": [
+          {
+            "text": {
+              "en": "Dry-clean-only items: these home methods apply only to washable items.",
+              "ru": "Вещи «только химчистка»: эти домашние способы подходят только для стираемых вещей.",
+              "id": "Pakaian \"dry clean only\": cara rumahan ini hanya untuk pakaian yang boleh dicuci."
+            },
+            "sources": [
+              "s11"
+            ],
+            "confidence": "documented"
+          }
+        ]
+      }
+    },
+    "reviewed_by_master": null
+  },
+  {
+    "id": "acne-cream",
+    "name": {
+      "en": "Acne cream (benzoyl peroxide)",
+      "ru": "Крем от прыщей (бензоилпероксид)",
+      "id": "Krim jerawat (benzoyl peroxide)"
+    },
+    "aliases": {
+      "en": [
+        "acne cream bleached towel",
+        "white spots on towels from acne cream",
+        "benzoyl peroxide stain on sheets"
+      ],
+      "ru": [
+        "крем от прыщей обесцветил полотенце",
+        "белые пятна на полотенце от крема от прыщей",
+        "пятно бензоилпероксида на простыне"
+      ],
+      "id": [
+        "krim jerawat memutihkan handuk",
+        "bercak putih di handuk karena krim jerawat",
+        "noda benzoyl peroxide di sprei"
+      ]
+    },
+    "group": "other",
+    "question": {
+      "en": "Can acne cream spots on towels and sheets be removed?",
+      "ru": "Можно ли вывести пятна от крема от прыщей с полотенец и простыней?",
+      "id": "Apakah noda krim jerawat di handuk dan sprei bisa dihilangkan?"
+    },
+    "answer": {
+      "en": "Usually not. Many acne medications contain benzoyl peroxide, a strong oxidizing and bleaching agent that can destroy most dyes. Spots may not show for hours, days or even months, and a stain can look washed out when it is not. Once a textile has been chemically stained, nothing can restore its original colour.",
+      "ru": "Как правило, нет. Во многих средствах от прыщей есть бензоилпероксид, сильный окислитель и отбеливатель, способный разрушить большинство красителей. Пятна могут проявиться через часы, дни и даже месяцы, а пятно может выглядеть отстиранным, хотя это не так. Если ткань химически обесцвечена, вернуть исходный цвет нельзя.",
+      "id": "Biasanya tidak. Banyak obat jerawat mengandung benzoyl peroxide, zat pengoksidasi dan pemutih kuat yang dapat merusak sebagian besar pewarna. Bercak bisa muncul setelah berjam-jam, berhari-hari, bahkan berbulan-bulan, dan noda bisa tampak hilang padahal belum. Setelah tekstil terkena noda kimia, warna aslinya tidak bisa dipulihkan."
+    },
+    "safety": [
+      "care-label",
+      "dry-clean-only"
+    ],
+    "fabrics": {
+      "general": {
+        "first_aid": [],
+        "wash": [],
+        "never": [],
+        "pro_when": [
+          {
+            "text": {
+              "en": "Acne products with benzoyl peroxide can destroy most dyes; spots may not appear for hours, days or months, and a stain may seem washed off when it is not.",
+              "ru": "Средства с бензоилпероксидом разрушают большинство красителей; пятна могут проявиться через часы, дни или месяцы, а пятно может выглядеть отстиранным, хотя это не так.",
+              "id": "Produk jerawat dengan benzoyl peroxide dapat merusak sebagian besar pewarna; bercak bisa muncul setelah berjam-jam, berhari-hari, atau berbulan-bulan, dan noda bisa tampak hilang padahal belum."
+            },
+            "sources": [
+              "s88",
+              "s89"
+            ],
+            "confidence": "documented"
+          },
+          {
+            "text": {
+              "en": "Once a textile has been chemically stained, nothing can restore its original colour or condition. For a valuable item, show it to a professional cleaner and accept that the colour may not return.",
+              "ru": "Если ткань химически обесцвечена, вернуть исходный цвет и состояние нельзя. Ценную вещь покажите профессиональной химчистке и учитывайте, что цвет может не вернуться.",
+              "id": "Setelah tekstil terkena noda kimia, warna dan kondisi aslinya tidak bisa dipulihkan. Untuk barang berharga, tunjukkan ke penatu profesional dan terima bahwa warnanya mungkin tidak kembali."
+            },
+            "sources": [
+              "s90"
+            ],
+            "confidence": "documented"
+          }
+        ]
+      }
+    },
+    "reviewed_by_master": null
+  },
+  {
+    "id": "egg",
+    "name": {
+      "en": "Egg",
+      "ru": "Яйцо",
+      "id": "Telur"
+    },
+    "aliases": {
+      "en": [
+        "egg stain on clothes",
+        "egg yolk on shirt",
+        "how to remove egg from fabric"
+      ],
+      "ru": [
+        "пятно от яйца на одежде",
+        "яичный желток на рубашке",
+        "как вывести яйцо с ткани"
+      ],
+      "id": [
+        "noda telur di baju",
+        "kuning telur di kemeja",
+        "cara hilangkan noda telur dari kain"
+      ]
+    },
+    "group": "protein",
+    "question": {
+      "en": "How do you remove egg stains from clothes?",
+      "ru": "Как вывести пятно от яйца с одежды?",
+      "id": "Bagaimana cara menghilangkan noda telur di baju?"
+    },
+    "answer": {
+      "en": "Never use hot water on an egg stain: it sets it. Scrape off the excess with the dull side of a table knife, then soak in cool water with a laundry detergent that contains enzymes for at least 30 minutes and rinse thoroughly. Let it dry, and treat any greasy mark that remains before washing as usual.",
+      "ru": "Никогда не используйте горячую воду на пятне от яйца: она его закрепляет. Снимите излишки тупой стороной столового ножа, затем замочите минимум на 30 минут в прохладной воде со стиральным средством с ферментами и тщательно прополощите. Дайте высохнуть, жирный след обработайте до обычной стирки.",
+      "id": "Jangan pernah memakai air panas pada noda telur: noda akan terkunci. Kerok kelebihannya dengan sisi tumpul pisau makan, lalu rendam dalam air sejuk dengan deterjen berenzim minimal 30 menit dan bilas tuntas. Biarkan kering, dan tangani sisa noda berminyak sebelum mencuci seperti biasa."
+    },
+    "safety": [
+      "hot-water-protein",
+      "dryer-before-gone",
+      "care-label",
+      "pretest",
+      "dry-clean-only"
+    ],
+    "fabrics": {
+      "general": {
+        "first_aid": [
+          {
+            "text": {
+              "en": "Scrape off the excess with the dull side of a table knife.",
+              "ru": "Снимите излишки тупой стороной столового ножа.",
+              "id": "Kerok kelebihannya dengan sisi tumpul pisau makan."
+            },
+            "sources": [
+              "s92"
+            ],
+            "confidence": "documented"
+          },
+          {
+            "text": {
+              "en": "Soak in cool water with a laundry detergent containing enzymes for at least 30 minutes, then rinse thoroughly.",
+              "ru": "Замочите минимум на 30 минут в прохладной воде со стиральным средством с ферментами, затем тщательно прополощите.",
+              "id": "Rendam dalam air sejuk dengan deterjen berenzim minimal 30 menit, lalu bilas tuntas."
+            },
+            "sources": [
+              "s92"
+            ],
+            "confidence": "documented"
+          }
+        ],
+        "wash": [],
+        "never": [
+          {
+            "text": {
+              "en": "Never use hot water on an egg stain: it will set it.",
+              "ru": "Никогда не используйте горячую воду на пятне от яйца: она его закрепит.",
+              "id": "Jangan pernah pakai air panas pada noda telur: noda akan terkunci."
+            },
+            "sources": [
+              "s91"
+            ],
+            "confidence": "documented"
+          },
+          {
+            "text": {
+              "en": "Do not put the item in the dryer until you are sure the stain is gone.",
+              "ru": "Не кладите вещь в сушилку, пока не убедились, что пятно ушло.",
+              "id": "Jangan masukkan ke mesin pengering sebelum yakin noda hilang."
+            },
+            "sources": [
+              "s8",
+              "s9"
+            ],
+            "confidence": "documented"
+          }
+        ],
+        "pro_when": [
+          {
+            "text": {
+              "en": "Dry-clean-only items: these home methods apply only to washable items.",
+              "ru": "Вещи «только химчистка»: эти домашние способы подходят только для стираемых вещей.",
+              "id": "Pakaian \"dry clean only\": cara rumahan ini hanya untuk pakaian yang boleh dicuci."
+            },
+            "sources": [
+              "s11"
+            ],
+            "confidence": "documented"
+          }
+        ]
+      }
+    },
+    "reviewed_by_master": null
+  },
+  {
+    "id": "milk-dairy",
+    "name": {
+      "en": "Milk and dairy",
+      "ru": "Молоко и молочные продукты",
+      "id": "Susu dan produk susu"
+    },
+    "aliases": {
+      "en": [
+        "milk stain on clothes",
+        "dairy stain on shirt",
+        "baby milk spit up on clothes"
+      ],
+      "ru": [
+        "пятно от молока на одежде",
+        "пятно от молочных продуктов на рубашке",
+        "срыгнувшее детское молоко на одежде"
+      ],
+      "id": [
+        "noda susu di baju",
+        "noda produk susu di kemeja",
+        "muntahan susu bayi di baju"
+      ]
+    },
+    "group": "protein",
+    "question": {
+      "en": "How do you remove milk and dairy stains from clothes?",
+      "ru": "Как вывести пятно от молока и молочных продуктов с одежды?",
+      "id": "Bagaimana cara menghilangkan noda susu di baju?"
+    },
+    "answer": {
+      "en": "Pretreat the stain with a stain stick or soak it in an enzyme presoak product: 30 minutes for a new stain, several hours for an older one. Then wash as usual. Read the care label first, and keep the item out of the dryer until you are sure the stain is gone.",
+      "ru": "Обработайте пятно пятновыводящим карандашом или замочите в ферментном средстве: на 30 минут, если пятно свежее, и на несколько часов, если оно старое. Затем постирайте как обычно. Сначала прочитайте ярлык по уходу и не сушите вещь в сушилке, пока не убедились, что пятна нет.",
+      "id": "Beri pra-perawatan dengan stain stick atau rendam dengan produk enzim: 30 menit untuk noda baru, beberapa jam untuk noda lama. Lalu cuci seperti biasa. Baca label perawatan pada pakaian lebih dulu, dan jangan memasukkannya ke mesin pengering sebelum Anda yakin noda benar-benar hilang."
+    },
+    "safety": [
+      "dryer-before-gone",
+      "care-label",
+      "pretest",
+      "dry-clean-only"
+    ],
+    "fabrics": {
+      "general": {
+        "first_aid": [
+          {
+            "text": {
+              "en": "Pretreat with a stain stick, or soak in an enzyme presoak product for 30 minutes if the stain is new, or several hours if it is older.",
+              "ru": "Обработайте пятновыводящим карандашом или замочите в ферментном средстве: на 30 минут, если пятно новое, и на несколько часов, если старое.",
+              "id": "Beri stain stick, atau rendam dengan produk enzim 30 menit bila noda baru, atau beberapa jam bila lebih lama."
+            },
+            "sources": [
+              "s93"
+            ],
+            "confidence": "documented"
+          }
+        ],
+        "wash": [
+          {
+            "text": {
+              "en": "Follow by washing the item.",
+              "ru": "После этого постирайте вещь.",
+              "id": "Setelah itu cuci pakaian."
+            },
+            "sources": [
+              "s93"
+            ],
+            "confidence": "documented"
+          }
+        ],
+        "never": [
+          {
+            "text": {
+              "en": "Do not put the item in the dryer until you are sure the stain is gone.",
+              "ru": "Не кладите вещь в сушилку, пока не убедились, что пятно ушло.",
+              "id": "Jangan masukkan ke mesin pengering sebelum yakin noda hilang."
+            },
+            "sources": [
+              "s8",
+              "s9"
+            ],
+            "confidence": "documented"
+          }
+        ],
+        "pro_when": [
+          {
+            "text": {
+              "en": "Dry-clean-only items: these home methods apply only to washable items.",
+              "ru": "Вещи «только химчистка»: эти домашние способы подходят только для стираемых вещей.",
+              "id": "Pakaian \"dry clean only\": cara rumahan ini hanya untuk pakaian yang boleh dicuci."
+            },
+            "sources": [
+              "s11"
+            ],
+            "confidence": "documented"
+          }
+        ]
+      }
+    },
+    "reviewed_by_master": null
+  },
+  {
+    "id": "paint-water-based",
+    "name": {
+      "en": "Water-based (latex) paint",
+      "ru": "Краска на водной основе (латекс)",
+      "id": "Cat berbasis air (lateks)"
+    },
+    "aliases": {
+      "en": [
+        "latex paint stain on clothes",
+        "wall paint on clothes",
+        "water based paint stain"
+      ],
+      "ru": [
+        "пятно латексной краски на одежде",
+        "краска для стен на одежде",
+        "пятно водоэмульсионной краски"
+      ],
+      "id": [
+        "noda cat lateks di baju",
+        "cat tembok di pakaian",
+        "noda cat air"
+      ]
+    },
+    "group": "other",
+    "question": {
+      "en": "How do you remove water-based (latex) paint from clothes?",
+      "ru": "Как вывести краску на водной основе (латекс) с одежды?",
+      "id": "Bagaimana cara menghilangkan cat berbasis air (lateks) dari baju?"
+    },
+    "answer": {
+      "en": "Act while the paint is wet. Sponge with water, rub in detergent and rinse, or rinse the item in warm water. Then treat the mark with a prewash spot and stain remover and wash with a heavy-duty liquid detergent. If the paint dries, the stain may become permanent. This applies to water-based paint only.",
+      "ru": "Действуйте, пока краска не высохла. Промокните водой, вотрите моющее средство и прополощите, либо прополощите вещь в тёплой воде. Затем обработайте след средством для предварительной стирки и постирайте с сильным жидким моющим средством. Если краска высохнет, пятно может остаться навсегда. Это относится только к краске на водной основе.",
+      "id": "Bertindaklah selagi cat masih basah. Tepuk dengan air, gosokkan deterjen dan bilas, atau bilas pakaian dengan air hangat. Lalu beri penghilang noda pra-cuci dan cuci dengan deterjen cair yang kuat. Jika cat mengering, noda bisa menjadi permanen. Ini hanya berlaku untuk cat berbasis air."
+    },
+    "safety": [
+      "care-label",
+      "pretest",
+      "dry-clean-only"
+    ],
+    "fabrics": {
+      "general": {
+        "first_aid": [
+          {
+            "text": {
+              "en": "As soon as possible, sponge with water, rub in detergent and rinse; or rinse the item in warm water while the paint is still wet.",
+              "ru": "Как можно скорее промокните водой, вотрите моющее средство и прополощите; либо прополощите вещь в тёплой воде, пока краска не высохла.",
+              "id": "Secepatnya tepuk dengan air, gosokkan deterjen dan bilas; atau bilas pakaian dengan air hangat selagi cat masih basah."
+            },
+            "sources": [
+              "s94",
+              "s96"
+            ],
+            "confidence": "documented"
+          },
+          {
+            "text": {
+              "en": "Treat the stain with a commercial pre-wash spot and stain remover.",
+              "ru": "Обработайте пятно средством для предварительной стирки.",
+              "id": "Beri noda penghilang noda pra-cuci."
+            },
+            "sources": [
+              "s97"
+            ],
+            "confidence": "documented"
+          }
+        ],
+        "wash": [
+          {
+            "text": {
+              "en": "Wash with a heavy-duty liquid detergent.",
+              "ru": "Постирайте с сильным жидким моющим средством.",
+              "id": "Cuci dengan deterjen cair yang kuat."
+            },
+            "sources": [
+              "s97"
+            ],
+            "confidence": "documented"
+          }
+        ],
+        "never": [
+          {
+            "text": {
+              "en": "Do not wait: if the paint is allowed to dry, the stain may become permanent.",
+              "ru": "Не ждите: если краска высохнет, пятно может остаться навсегда.",
+              "id": "Jangan menunda: jika cat dibiarkan mengering, noda bisa menjadi permanen."
+            },
+            "sources": [
+              "s95"
+            ],
+            "confidence": "documented"
+          }
+        ],
+        "pro_when": [
+          {
+            "text": {
+              "en": "Dry-clean-only items: these home methods apply only to washable items.",
+              "ru": "Вещи «только химчистка»: эти домашние способы подходят только для стираемых вещей.",
+              "id": "Pakaian \"dry clean only\": cara rumahan ini hanya untuk pakaian yang boleh dicuci."
+            },
+            "sources": [
+              "s11"
+            ],
+            "confidence": "documented"
+          }
+        ]
+      }
+    },
+    "reviewed_by_master": null
+  },
+  {
+    "id": "smoke-odor",
+    "name": {
+      "en": "Smoke smell and soot",
+      "ru": "Запах дыма и копоть",
+      "id": "Bau asap dan jelaga"
+    },
+    "aliases": {
+      "en": [
+        "smoke smell in clothes",
+        "incense smoke smell on clothes",
+        "soot on fabric"
+      ],
+      "ru": [
+        "запах дыма в одежде",
+        "запах благовоний в одежде",
+        "копоть на ткани"
+      ],
+      "id": [
+        "bau asap di baju",
+        "bau dupa di pakaian",
+        "jelaga di kain"
+      ]
+    },
+    "group": "other",
+    "question": {
+      "en": "How do you remove smoke smell from clothes?",
+      "ru": "Как избавиться от запаха дыма в одежде?",
+      "id": "Bagaimana cara menghilangkan bau asap dari baju?"
+    },
+    "answer": {
+      "en": "Wash a small load so the fabrics move freely, using a liquid laundry detergent or one made to remove odours, and repeat the wash three to five times. Do not use fabric softener until the smoke odour is gone. Do not machine-dry between washes. Or send the clothes to a dry cleaner that offers a deodorizing service such as ozone.",
+      "ru": "Стирайте небольшую загрузку, чтобы вещам хватало места, жидким средством или средством против запахов, и повторите стирку 3-5 раз. Не используйте кондиционер для белья, пока запах не исчезнет. Не сушите в машине между стирками. Либо отдайте вещи в химчистку с услугой дезодорации, например озонированием.",
+      "id": "Cuci dalam jumlah kecil agar kain bebas bergerak, pakai deterjen cair atau deterjen penghilang bau, dan ulangi pencucian tiga sampai lima kali. Jangan pakai pelembut pakaian sebelum bau asap hilang. Jangan dikeringkan dengan mesin di antara pencucian. Atau kirim ke penatu yang menyediakan layanan penghilang bau seperti ozon."
+    },
+    "safety": [
+      "care-label",
+      "dry-clean-only"
+    ],
+    "fabrics": {
+      "general": {
+        "first_aid": [],
+        "wash": [
+          {
+            "text": {
+              "en": "Keep the load small so fabrics have room to move; use a liquid laundry detergent or one formulated to remove odours; repeat the washing 3-5 times.",
+              "ru": "Стирайте небольшую загрузку, чтобы вещам хватало места; используйте жидкое средство или средство против запахов; повторите стирку 3-5 раз.",
+              "id": "Cuci dalam jumlah kecil agar kain bebas bergerak; pakai deterjen cair atau deterjen penghilang bau; ulangi pencucian 3-5 kali."
+            },
+            "sources": [
+              "s98"
+            ],
+            "confidence": "documented"
+          }
+        ],
+        "never": [
+          {
+            "text": {
+              "en": "Do not use fabric softener until the smoke damage or odour is removed.",
+              "ru": "Не используйте кондиционер для белья, пока запах дыма не исчез.",
+              "id": "Jangan pakai pelembut pakaian sebelum bau asap hilang."
+            },
+            "sources": [
+              "s99"
+            ],
+            "confidence": "documented"
+          }
+        ],
+        "pro_when": [
+          {
+            "text": {
+              "en": "Alternatively send the clothes to a dry cleaner that offers a deodorizing service such as ozone.",
+              "ru": "Либо отдайте вещи в химчистку с услугой дезодорации, например озонированием.",
+              "id": "Atau kirim ke penatu yang menyediakan layanan penghilang bau seperti ozon."
+            },
+            "sources": [
+              "s100"
+            ],
+            "confidence": "documented"
+          },
+          {
+            "text": {
+              "en": "Dry-clean-only items: these home methods apply only to washable items.",
+              "ru": "Вещи «только химчистка»: эти домашние способы подходят только для стираемых вещей.",
+              "id": "Pakaian \"dry clean only\": cara rumahan ini hanya untuk pakaian yang boleh dicuci."
+            },
+            "sources": [
+              "s11"
+            ],
+            "confidence": "documented"
+          }
+        ]
+      }
+    },
+    "reviewed_by_master": null
+  },
+  {
+    "id": "crayon",
+    "name": {
+      "en": "Crayon",
+      "ru": "Восковые мелки",
+      "id": "Krayon"
+    },
+    "aliases": {
+      "en": [
+        "crayon stain on clothes",
+        "crayon went through the dryer",
+        "wax crayon on fabric"
+      ],
+      "ru": [
+        "пятно от мелка на одежде",
+        "мелок попал в сушилку",
+        "восковой мелок на ткани"
+      ],
+      "id": [
+        "noda krayon di baju",
+        "krayon masuk mesin pengering",
+        "krayon lilin di kain"
+      ]
+    },
+    "group": "other",
+    "question": {
+      "en": "How do you remove crayon from clothes?",
+      "ru": "Как вывести пятно от восковых мелков с одежды?",
+      "id": "Bagaimana cara menghilangkan noda krayon di baju?"
+    },
+    "answer": {
+      "en": "Place the fabric face down on white paper towels, treat it with a prewash spot and stain remover, wait 2 minutes, then turn it over and repeat. Work liquid dish detergent into the stain and wash in hot or warm water with heavy-duty liquid detergent and sodium perborate bleach. For a whole load marked with crayon, use a dry-cleaning service.",
+      "ru": "Положите ткань лицом вниз на белые бумажные полотенца, обработайте средством для предварительной стирки, подождите 2 минуты, затем переверните и повторите. Вотрите в пятно жидкое средство для посуды и постирайте в горячей или тёплой воде с сильным жидким средством и перборатным отбеливателем. Если мелки испачкали целую загрузку, воспользуйтесь химчисткой.",
+      "id": "Letakkan kain menghadap ke bawah di atas tisu putih, beri penghilang noda pra-cuci, tunggu 2 menit, lalu balik dan ulangi. Gosokkan sabun cuci piring cair pada noda dan cuci dengan air panas atau hangat memakai deterjen cair kuat dan pemutih perborat. Untuk satu mesin cucian yang penuh noda krayon, pakai jasa dry cleaning."
+    },
+    "safety": [
+      "bleach-ammonia-acid",
+      "dryer-before-gone",
+      "care-label",
+      "pretest",
+      "dry-clean-only"
+    ],
+    "fabrics": {
+      "general": {
+        "first_aid": [
+          {
+            "text": {
+              "en": "Place the fabric face down on white paper towels, treat with a pre-wash spot and stain remover, wait 2 minutes, then turn over and repeat.",
+              "ru": "Положите ткань лицом вниз на белые бумажные полотенца, обработайте средством для предварительной стирки, подождите 2 минуты, затем переверните и повторите.",
+              "id": "Letakkan kain menghadap ke bawah di atas tisu putih, beri penghilang noda pra-cuci, tunggu 2 menit, lalu balik dan ulangi."
+            },
+            "sources": [
+              "s101"
+            ],
+            "confidence": "documented"
+          }
+        ],
+        "wash": [
+          {
+            "text": {
+              "en": "Work liquid dish detergent into the stain, then wash in hot or warm water with heavy-duty liquid detergent and sodium perborate bleach.",
+              "ru": "Вотрите в пятно жидкое средство для посуды, затем постирайте в горячей или тёплой воде с сильным жидким средством и перборатным отбеливателем.",
+              "id": "Gosokkan sabun cuci piring cair pada noda, lalu cuci dengan air panas atau hangat memakai deterjen cair kuat dan pemutih perborat."
+            },
+            "sources": [
+              "s102"
+            ],
+            "confidence": "documented"
+          }
+        ],
+        "never": [
+          {
+            "text": {
+              "en": "Do not put the item in the dryer until you are sure the stain is gone.",
+              "ru": "Не кладите вещь в сушилку, пока не убедились, что пятно ушло.",
+              "id": "Jangan masukkan ke mesin pengering sebelum yakin noda hilang."
+            },
+            "sources": [
+              "s8",
+              "s9"
+            ],
+            "confidence": "documented"
+          }
+        ],
+        "pro_when": [
+          {
+            "text": {
+              "en": "For a whole washer or dryer load of crayon-marked clothes, use a coin-operated dry-cleaning machine or take it to a commercial dry-cleaner.",
+              "ru": "Если мелки испачкали целую загрузку в стиральной или сушильной машине, воспользуйтесь самообслуживаемой химчисткой или отдайте вещи в профессиональную химчистку.",
+              "id": "Jika satu mesin penuh pakaian terkena krayon, pakai mesin dry-cleaning koin atau bawa ke penatu profesional."
+            },
+            "sources": [
+              "s103"
+            ],
+            "confidence": "documented"
+          },
+          {
+            "text": {
+              "en": "Dry-clean-only items: these home methods apply only to washable items.",
+              "ru": "Вещи «только химчистка»: эти домашние способы подходят только для стираемых вещей.",
+              "id": "Pakaian \"dry clean only\": cara rumahan ini hanya untuk pakaian yang boleh dicuci."
+            },
+            "sources": [
+              "s11"
+            ],
+            "confidence": "documented"
+          }
+        ]
+      }
+    },
+    "reviewed_by_master": null
+  },
+  {
+    "id": "nail-polish",
+    "name": {
+      "en": "Nail polish",
+      "ru": "Лак для ногтей",
+      "id": "Kutek"
+    },
+    "aliases": {
+      "en": [
+        "nail polish stain on clothes",
+        "nail polish on fabric",
+        "how to get nail varnish out of clothes"
+      ],
+      "ru": [
+        "пятно лака для ногтей на одежде",
+        "лак для ногтей на ткани",
+        "как вывести лак для ногтей с одежды"
+      ],
+      "id": [
+        "noda kutek di baju",
+        "kutek menempel di kain",
+        "cara hilangkan kutek dari pakaian"
+      ]
+    },
+    "group": "other",
+    "question": {
+      "en": "How do you remove nail polish from clothes?",
+      "ru": "Как вывести лак для ногтей с одежды?",
+      "id": "Bagaimana cara menghilangkan kutek dari baju?"
+    },
+    "answer": {
+      "en": "Nail polish stains may be impossible to remove. Place the stain face down on clean white paper towels and apply non-oily nail polish remover to the back with a cotton swab, blotting and replacing the towels often. Then rinse in cool water, apply detergent and launder. Never use remover on acetate or triacetate: the acetone destroys them.",
+      "ru": "Пятна лака могут не выводиться совсем. Положите пятно лицом вниз на чистые белые бумажные полотенца и нанесите ватной палочкой жидкость для снятия лака без масел с изнанки, промокая и часто меняя полотенца. Затем прополощите в прохладной воде, нанесите моющее средство и постирайте. Не используйте жидкость на ацетате и триацетате: ацетон их разрушает.",
+      "id": "Noda kutek mungkin tidak bisa dihilangkan. Letakkan noda menghadap ke bawah di atas tisu putih bersih dan oleskan penghapus kutek tanpa minyak ke bagian belakang dengan cotton bud, sambil ditepuk dan ganti tisu sesering mungkin. Lalu bilas dengan air sejuk, beri deterjen, dan cuci. Jangan pakai penghapus kutek pada asetat atau triasetat: aseton merusaknya."
+    },
+    "safety": [
+      "flammable-solvents",
+      "care-label",
+      "pretest",
+      "dry-clean-only"
+    ],
+    "fabrics": {
+      "general": {
+        "first_aid": [
+          {
+            "text": {
+              "en": "Non-oily nail polish remover may be used except on acetate, triacetate or modacrylic fabrics. Place the stain face down on clean white paper towels, apply the remover to the back with a cotton swab, blot (do not rub) and replace the towels often.",
+              "ru": "Можно использовать жидкость для снятия лака без масел, кроме ацетатных, триацетатных и модакриловых тканей. Положите пятно лицом вниз на чистые белые бумажные полотенца, нанесите жидкость ватной палочкой с изнанки, промокайте (не трите) и часто меняйте полотенца.",
+              "id": "Boleh pakai penghapus kutek tanpa minyak, kecuali pada kain asetat, triasetat, atau modakrilik. Letakkan noda menghadap ke bawah di atas tisu putih bersih, oleskan penghapus ke bagian belakang dengan cotton bud, tepuk (jangan gosok) dan ganti tisu sesering mungkin."
+            },
+            "sources": [
+              "s104",
+              "s107"
+            ],
+            "confidence": "documented"
+          }
+        ],
+        "wash": [
+          {
+            "text": {
+              "en": "Then sponge or soak the stain in cool water, apply detergent and launder.",
+              "ru": "Затем промокните или замочите пятно в прохладной воде, нанесите моющее средство и постирайте.",
+              "id": "Lalu tepuk atau rendam noda dalam air sejuk, beri deterjen, dan cuci."
+            },
+            "sources": [
+              "s104"
+            ],
+            "confidence": "documented"
+          }
+        ],
+        "never": [
+          {
+            "text": {
+              "en": "Do not use nail polish remover on acetate or triacetate fabrics: the acetone will destroy them.",
+              "ru": "Не используйте жидкость для снятия лака на ацетате и триацетате: ацетон разрушит ткань.",
+              "id": "Jangan pakai penghapus kutek pada kain asetat atau triasetat: aseton akan merusaknya."
+            },
+            "sources": [
+              "s106"
+            ],
+            "confidence": "documented"
+          }
+        ],
+        "pro_when": [
+          {
+            "text": {
+              "en": "Nail polish stains may be impossible to remove.",
+              "ru": "Пятна лака для ногтей могут не выводиться совсем.",
+              "id": "Noda kutek mungkin tidak bisa dihilangkan."
+            },
+            "sources": [
+              "s105"
+            ],
+            "confidence": "documented"
+          },
+          {
+            "text": {
+              "en": "Dry-clean-only items: these home methods apply only to washable items.",
+              "ru": "Вещи «только химчистка»: эти домашние способы подходят только для стираемых вещей.",
+              "id": "Pakaian \"dry clean only\": cara rumahan ini hanya untuk pakaian yang boleh dicuci."
+            },
+            "sources": [
+              "s11"
+            ],
+            "confidence": "documented"
+          }
+        ]
+      }
+    },
+    "reviewed_by_master": null
+  },
+  {
+    "id": "soft-drink",
+    "name": {
+      "en": "Soft drinks and juice",
+      "ru": "Газировка и напитки",
+      "id": "Minuman bersoda"
+    },
+    "aliases": {
+      "en": [
+        "soda stain on clothes",
+        "cola stain on shirt",
+        "soft drink spill on fabric"
+      ],
+      "ru": [
+        "пятно от газировки на одежде",
+        "пятно от колы на рубашке",
+        "газировка пролита на ткань"
+      ],
+      "id": [
+        "noda soda di baju",
+        "noda cola di kemeja",
+        "tumpahan minuman bersoda di kain"
+      ]
+    },
+    "group": "tannin",
+    "question": {
+      "en": "How do you remove soft drink stains from clothes?",
+      "ru": "Как вывести пятно от газировки с одежды?",
+      "id": "Bagaimana cara menghilangkan noda minuman bersoda di baju?"
+    },
+    "answer": {
+      "en": "Sponge or rinse the stain promptly in cool water, then rub in liquid laundry detergent or a paste of granular detergent and water. A 15-minute soak in warm water with a little detergent and white vinegar also helps. Launder with chlorine bleach if the fabric allows. Check the stain before drying.",
+      "ru": "Сразу промокните или промойте пятно прохладной водой, затем вотрите жидкое стиральное средство или пасту из порошка и воды. Поможет и замачивание на 15 минут в тёплой воде с небольшим количеством средства и белого уксуса. Постирайте с хлорным отбеливателем, если ткань позволяет. Перед сушкой проверьте пятно.",
+      "id": "Segera tepuk atau bilas noda dengan air sejuk, lalu gosokkan deterjen cair atau pasta deterjen bubuk dan air. Rendam 15 menit dalam air hangat dengan sedikit deterjen dan cuka putih juga membantu. Cuci dengan pemutih klorin bila kain mengizinkan. Periksa noda sebelum dikeringkan."
+    },
+    "safety": [
+      "bleach-ammonia-acid",
+      "dryer-before-gone",
+      "care-label",
+      "pretest",
+      "dry-clean-only"
+    ],
+    "fabrics": {
+      "general": {
+        "first_aid": [
+          {
+            "text": {
+              "en": "Sponge or rinse the stain promptly in cool water.",
+              "ru": "Сразу промокните или промойте пятно прохладной водой.",
+              "id": "Segera tepuk atau bilas noda dengan air sejuk."
+            },
+            "sources": [
+              "s108"
+            ],
+            "confidence": "documented"
+          },
+          {
+            "text": {
+              "en": "Rub with a liquid laundry detergent or a paste of granular laundry detergent and water.",
+              "ru": "Вотрите жидкое стиральное средство или пасту из порошка и воды.",
+              "id": "Gosokkan deterjen cair atau pasta deterjen bubuk dan air."
+            },
+            "sources": [
+              "s109"
+            ],
+            "confidence": "documented"
+          }
+        ],
+        "wash": [
+          {
+            "text": {
+              "en": "Alternative: soak 15 minutes in 1 quart (about 1 litre) of warm water with 1/2 teaspoon detergent and 1 tablespoon white vinegar, rinse; if a stain remains, sponge with rubbing alcohol, rinse and launder.",
+              "ru": "Другой вариант: замочите на 15 минут в литре (1 кварта) тёплой воды с 1/2 чайной ложки средства и 1 столовой ложкой белого уксуса, прополощите; если пятно осталось, протрите спиртом, прополощите и постирайте.",
+              "id": "Alternatif: rendam 15 menit dalam 1 liter air hangat (1 kuart) dengan 1/2 sendok teh deterjen dan 1 sendok makan cuka putih, bilas; jika noda masih ada, tepuk dengan alkohol gosok, bilas, lalu cuci."
+            },
+            "sources": [
+              "s110"
+            ],
+            "confidence": "documented"
+          }
+        ],
+        "never": [
+          {
+            "text": {
+              "en": "Do not put the item in the dryer until you are sure the stain is gone.",
+              "ru": "Не кладите вещь в сушилку, пока не убедились, что пятно ушло.",
+              "id": "Jangan masukkan ke mesin pengering sebelum yakin noda hilang."
+            },
+            "sources": [
+              "s8",
+              "s9"
+            ],
+            "confidence": "documented"
+          }
+        ],
+        "pro_when": [
+          {
+            "text": {
+              "en": "Dry-clean-only items: these home methods apply only to washable items.",
+              "ru": "Вещи «только химчистка»: эти домашние способы подходят только для стираемых вещей.",
+              "id": "Pakaian \"dry clean only\": cara rumahan ini hanya untuk pakaian yang boleh dicuci."
+            },
+            "sources": [
+              "s11"
+            ],
+            "confidence": "documented"
+          }
+        ]
+      }
+    },
+    "reviewed_by_master": null
+  },
+  {
+    "id": "mustard",
+    "name": {
+      "en": "Mustard",
+      "ru": "Горчица",
+      "id": "Mustard (saus mustar)"
+    },
+    "aliases": {
+      "en": [
+        "mustard stain on clothes",
+        "yellow mustard on white shirt",
+        "how to remove mustard from fabric"
+      ],
+      "ru": [
+        "пятно от горчицы на одежде",
+        "горчица на белой рубашке",
+        "как вывести горчицу с ткани"
+      ],
+      "id": [
+        "noda mustard di baju",
+        "saus mustar kuning di kemeja putih",
+        "cara hilangkan noda mustard dari kain"
+      ]
+    },
+    "group": "dye",
+    "question": {
+      "en": "How do you remove mustard stains from clothes?",
+      "ru": "Как вывести пятно от горчицы с одежды?",
+      "id": "Bagaimana cara menghilangkan noda mustard di baju?"
+    },
+    "answer": {
+      "en": "Treat mustard immediately. Scrape off the excess, then work a light-duty liquid detergent and a few drops of vinegar into the stain and rinse well. If a mark remains, apply 3 percent hydrogen peroxide, rinse, and launder, testing first on a hidden spot. Read the care label, and keep the item out of the dryer until the stain is gone.",
+      "ru": "Обрабатывайте горчицу сразу. Снимите излишки, затем вотрите в пятно слабое жидкое моющее средство с несколькими каплями уксуса и хорошо прополощите. Если след остался, нанесите 3-процентную перекись водорода, прополощите и постирайте, сначала проверив на незаметном месте. Прочитайте ярлык и не сушите вещь, пока пятно не ушло.",
+      "id": "Tangani mustard segera. Kerok kelebihannya, lalu gosokkan deterjen cair ringan dengan beberapa tetes cuka pada noda dan bilas tuntas. Jika masih ada bekas, oleskan hidrogen peroksida 3 persen, bilas, lalu cuci, uji dulu di tempat tersembunyi. Baca label perawatan dan jangan dikeringkan sebelum noda hilang."
+    },
+    "safety": [
+      "dryer-before-gone",
+      "care-label",
+      "pretest",
+      "dry-clean-only"
+    ],
+    "fabrics": {
+      "general": {
+        "first_aid": [
+          {
+            "text": {
+              "en": "Treat immediately and scrape off the excess mustard.",
+              "ru": "Обрабатывайте сразу и снимите излишки горчицы.",
+              "id": "Tangani segera dan kerok kelebihan mustard."
+            },
+            "sources": [
+              "s111",
+              "s113"
+            ],
+            "confidence": "documented"
+          }
+        ],
+        "wash": [
+          {
+            "text": {
+              "en": "Work a light-duty liquid detergent and a few drops of vinegar into the stain and rinse well. If the stain remains, apply 3 percent hydrogen peroxide, rinse and launder.",
+              "ru": "Вотрите в пятно слабое жидкое моющее средство с несколькими каплями уксуса и хорошо прополощите. Если пятно осталось, нанесите 3-процентную перекись водорода, прополощите и постирайте.",
+              "id": "Gosokkan deterjen cair ringan dengan beberapa tetes cuka pada noda dan bilas tuntas. Jika noda masih ada, oleskan hidrogen peroksida 3 persen, bilas, lalu cuci."
+            },
+            "sources": [
+              "s112"
+            ],
+            "confidence": "documented"
+          }
+        ],
+        "never": [
+          {
+            "text": {
+              "en": "Do not put the item in the dryer until you are sure the stain is gone.",
+              "ru": "Не кладите вещь в сушилку, пока не убедились, что пятно ушло.",
+              "id": "Jangan masukkan ke mesin pengering sebelum yakin noda hilang."
+            },
+            "sources": [
+              "s8",
+              "s9"
+            ],
+            "confidence": "documented"
+          }
+        ],
+        "pro_when": [
+          {
+            "text": {
+              "en": "Dry-clean-only items: these home methods apply only to washable items.",
+              "ru": "Вещи «только химчистка»: эти домашние способы подходят только для стираемых вещей.",
+              "id": "Pakaian \"dry clean only\": cara rumahan ini hanya untuk pakaian yang boleh dicuci."
+            },
+            "sources": [
+              "s11"
+            ],
+            "confidence": "documented"
+          }
+        ]
+      }
+    },
+    "reviewed_by_master": null
+  },
+  {
+    "id": "makeup",
+    "name": {
+      "en": "Makeup and lipstick",
+      "ru": "Косметика и помада",
+      "id": "Makeup dan lipstik"
+    },
+    "aliases": {
+      "en": [
+        "makeup stain on clothes",
+        "lipstick stain on shirt",
+        "foundation on white collar"
+      ],
+      "ru": [
+        "пятно косметики на одежде",
+        "пятно помады на рубашке",
+        "тональный крем на белом воротнике"
+      ],
+      "id": [
+        "noda makeup di baju",
+        "noda lipstik di kemeja",
+        "foundation di kerah putih"
+      ]
+    },
+    "group": "combination",
+    "question": {
+      "en": "How do you remove makeup and lipstick stains from clothes?",
+      "ru": "Как вывести пятна косметики и помады с одежды?",
+      "id": "Bagaimana cara menghilangkan noda makeup dan lipstik di baju?"
+    },
+    "answer": {
+      "en": "For water-based makeup, pretreat with liquid heavy-duty laundry detergent or a paste of granular detergent and water, then launder. For oil-based makeup, use a waterless hand cleaner, rinse, apply detergent and launder. For lipstick, rub light-duty liquid detergent into the stain until the outline is gone and launder, repeating if needed. Sources differ on bar soap.",
+      "ru": "Косметику на водной основе обработайте жидким сильным стиральным средством или пастой из порошка и воды, затем постирайте. Косметику на масляной основе обработайте очищающим средством для рук без воды, прополощите, нанесите моющее средство и постирайте. Помаду втирайте слабым жидким средством, пока не исчезнет контур, и стирайте, при необходимости повторяя. Источники расходятся насчёт кускового мыла.",
+      "id": "Untuk makeup berbasis air, beri pra-perawatan dengan deterjen cair kuat atau pasta deterjen bubuk dan air, lalu cuci. Untuk makeup berbasis minyak, pakai pembersih tangan tanpa air, bilas, beri deterjen, lalu cuci. Untuk lipstik, gosokkan deterjen cair ringan hingga garis tepi noda hilang lalu cuci, ulangi bila perlu. Sumber berbeda soal sabun batang."
+    },
+    "safety": [
+      "dryer-before-gone",
+      "care-label",
+      "pretest",
+      "dry-clean-only"
+    ],
+    "fabrics": {
+      "general": {
+        "first_aid": [
+          {
+            "text": {
+              "en": "Water-based makeup: pretreat with liquid heavy-duty laundry detergent, or a paste of granular detergent and water.",
+              "ru": "Косметика на водной основе: обработайте жидким сильным стиральным средством или пастой из порошка и воды.",
+              "id": "Makeup berbasis air: beri pra-perawatan dengan deterjen cair kuat atau pasta deterjen bubuk dan air."
+            },
+            "sources": [
+              "s114"
+            ],
+            "confidence": "documented"
+          },
+          {
+            "text": {
+              "en": "Sources disagree on bar soap for water-based makeup: UGA Extension allows rubbing the dampened stain with bar soap, Utah State Extension says never to rub a fresh stain with bar soap because soap can set many stains. Use liquid detergent instead.",
+              "ru": "Источники расходятся насчёт кускового мыла для косметики на водной основе: UGA Extension допускает тереть смоченное пятно кусковым мылом, Utah State Extension советует не тереть свежее пятно кусковым мылом, так как мыло закрепляет многие пятна. Берите жидкое средство.",
+              "id": "Sumber berbeda soal sabun batang untuk makeup berbasis air: UGA Extension membolehkan menggosok noda yang dibasahi dengan sabun batang, Utah State Extension melarang menggosok noda segar dengan sabun batang karena sabun bisa mengunci banyak noda. Pakai deterjen cair."
+            },
+            "sources": [
+              "s114",
+              "s10"
+            ],
+            "confidence": "conflict"
+          },
+          {
+            "text": {
+              "en": "Oil-based makeup: sponge with a waterless hand cleaner, rinse with water, air dry, apply detergent.",
+              "ru": "Косметика на масляной основе: протрите очищающим средством для рук без воды, прополощите, высушите на воздухе, нанесите моющее средство.",
+              "id": "Makeup berbasis minyak: tepuk dengan pembersih tangan tanpa air, bilas dengan air, angin-anginkan, beri deterjen."
+            },
+            "sources": [
+              "s115"
+            ],
+            "confidence": "documented"
+          },
+          {
+            "text": {
+              "en": "Lipstick: rub light-duty liquid detergent into the stain until the outline is gone.",
+              "ru": "Помада: втирайте слабое жидкое моющее средство, пока не исчезнет контур пятна.",
+              "id": "Lipstik: gosokkan deterjen cair ringan pada noda sampai garis tepinya hilang."
+            },
+            "sources": [
+              "s116"
+            ],
+            "confidence": "documented"
+          }
+        ],
+        "wash": [
+          {
+            "text": {
+              "en": "Launder, and repeat the treatment if necessary.",
+              "ru": "Постирайте и при необходимости повторите обработку.",
+              "id": "Cuci, dan ulangi perawatan bila perlu."
+            },
+            "sources": [
+              "s114",
+              "s116"
+            ],
+            "confidence": "documented"
+          }
+        ],
+        "never": [
+          {
+            "text": {
+              "en": "Do not put the item in the dryer until you are sure the stain is gone.",
+              "ru": "Не кладите вещь в сушилку, пока не убедились, что пятно ушло.",
+              "id": "Jangan masukkan ke mesin pengering sebelum yakin noda hilang."
+            },
+            "sources": [
+              "s8",
+              "s9"
+            ],
+            "confidence": "documented"
+          }
+        ],
+        "pro_when": [
+          {
+            "text": {
+              "en": "Dry-clean-only items: these home methods apply only to washable items.",
+              "ru": "Вещи «только химчистка»: эти домашние способы подходят только для стираемых вещей.",
+              "id": "Pakaian \"dry clean only\": cara rumahan ini hanya untuk pakaian yang boleh dicuci."
+            },
+            "sources": [
+              "s11"
+            ],
+            "confidence": "documented"
+          }
+        ]
+      }
+    },
+    "reviewed_by_master": null
+  },
+  {
+    "id": "baby-food",
+    "name": {
+      "en": "Baby food and formula",
+      "ru": "Детское питание и смесь",
+      "id": "Makanan bayi dan susu formula"
+    },
+    "aliases": {
+      "en": [
+        "baby food stain on clothes",
+        "formula milk stain on baby clothes",
+        "baby puree stain on bib"
+      ],
+      "ru": [
+        "пятно от детского питания на одежде",
+        "пятно от детской смеси на одежде малыша",
+        "пятно от пюре на слюнявчике"
+      ],
+      "id": [
+        "noda makanan bayi di baju",
+        "noda susu formula di baju bayi",
+        "noda bubur bayi di celemek"
+      ]
+    },
+    "group": "combination",
+    "question": {
+      "en": "How do you remove baby food and formula stains from clothes?",
+      "ru": "Как вывести пятна от детского питания и смеси с одежды?",
+      "id": "Bagaimana cara menghilangkan noda makanan bayi dan susu formula di baju?"
+    },
+    "answer": {
+      "en": "Spray the stain with a prewash spot and stain remover, following the label, rub detergent into it, and launder in warm to hot water with sodium perborate or oxygen bleach. Another route: soak in cold water, rub in detergent and launder in hot water, using chlorine bleach only if the fabric allows. Read the care label first.",
+      "ru": "Обработайте пятно спреем для предварительной стирки по инструкции на упаковке, вотрите стиральное средство и постирайте в тёплой или горячей воде с перборатным или кислородным отбеливателем. Другой путь: замочите в холодной воде, вотрите стиральное средство и постирайте в горячей воде, хлорный отбеливатель только если ткань его допускает. Сначала прочитайте ярлык.",
+      "id": "Semprot noda dengan penghilang noda pra-cuci sesuai label, gosokkan deterjen, lalu cuci dengan air hangat hingga panas memakai pemutih perborat atau oksigen. Cara lain: rendam dalam air dingin, gosokkan deterjen dan cuci dengan air panas; pakai pemutih klorin hanya bila kain mengizinkan. Baca label perawatan lebih dulu."
+    },
+    "safety": [
+      "bleach-ammonia-acid",
+      "dryer-before-gone",
+      "care-label",
+      "pretest",
+      "dry-clean-only"
+    ],
+    "fabrics": {
+      "general": {
+        "first_aid": [
+          {
+            "text": {
+              "en": "Spray the stained area with a pre-wash spot and stain remover according to the label, then rub detergent into the stain.",
+              "ru": "Обработайте пятно спреем для предварительной стирки по инструкции и вотрите стиральное средство.",
+              "id": "Semprot area noda dengan penghilang noda pra-cuci sesuai label, lalu gosokkan deterjen pada noda."
+            },
+            "sources": [
+              "s117"
+            ],
+            "confidence": "documented"
+          },
+          {
+            "text": {
+              "en": "Alternative: soak in cold water, then rub detergent into the stain.",
+              "ru": "Другой вариант: замочите в холодной воде, затем вотрите стиральное средство.",
+              "id": "Alternatif: rendam dalam air dingin, lalu gosokkan deterjen pada noda."
+            },
+            "sources": [
+              "s118"
+            ],
+            "confidence": "documented"
+          }
+        ],
+        "wash": [
+          {
+            "text": {
+              "en": "Launder in warm to hot water using sodium perborate or oxygen bleach.",
+              "ru": "Постирайте в тёплой или горячей воде с перборатным или кислородным отбеливателем.",
+              "id": "Cuci dengan air hangat hingga panas memakai pemutih perborat atau oksigen."
+            },
+            "sources": [
+              "s117"
+            ],
+            "confidence": "documented"
+          },
+          {
+            "text": {
+              "en": "Alternative: launder in hot water using chlorine bleach, if safe for the fabric.",
+              "ru": "Другой вариант: постирайте в горячей воде с хлорным отбеливателем, если он безопасен для ткани.",
+              "id": "Alternatif: cuci dengan air panas memakai pemutih klorin, bila aman untuk kain."
+            },
+            "sources": [
+              "s118"
+            ],
+            "confidence": "documented"
+          }
+        ],
+        "never": [
+          {
+            "text": {
+              "en": "Do not put the item in the dryer until you are sure the stain is gone.",
+              "ru": "Не кладите вещь в сушилку, пока не убедились, что пятно ушло.",
+              "id": "Jangan masukkan ke mesin pengering sebelum yakin noda hilang."
+            },
+            "sources": [
+              "s8",
+              "s9"
+            ],
+            "confidence": "documented"
+          }
+        ],
+        "pro_when": [
+          {
+            "text": {
+              "en": "Dry-clean-only items: these home methods apply only to washable items.",
+              "ru": "Вещи «только химчистка»: эти домашние способы подходят только для стираемых вещей.",
+              "id": "Pakaian \"dry clean only\": cara rumahan ini hanya untuk pakaian yang boleh dicuci."
+            },
+            "sources": [
+              "s11"
+            ],
+            "confidence": "documented"
+          }
+        ]
+      }
+    },
+    "reviewed_by_master": null
+  },
+  {
+    "id": "perfume",
+    "name": {
+      "en": "Perfume and cologne",
+      "ru": "Духи и одеколон",
+      "id": "Parfum dan cologne"
+    },
+    "aliases": {
+      "en": [
+        "perfume stain on clothes",
+        "cologne stain on white shirt",
+        "perfume spill on fabric"
+      ],
+      "ru": [
+        "пятно от духов на одежде",
+        "одеколон на белой рубашке",
+        "духи пролиты на ткань"
+      ],
+      "id": [
+        "noda parfum di baju",
+        "noda cologne di kemeja putih",
+        "parfum tumpah di kain"
+      ]
+    },
+    "group": "other",
+    "question": {
+      "en": "How do you remove perfume and cologne stains from clothes?",
+      "ru": "Как вывести пятна от духов и одеколона с одежды?",
+      "id": "Bagaimana cara menghilangkan noda parfum dan cologne di baju?"
+    },
+    "answer": {
+      "en": "Sponge or soak the stain in cool water, apply detergent and launder. If it remains, soak for 15 minutes in a quart (about a litre) of warm water with 1/2 teaspoon detergent and 1 tablespoon white vinegar, rinse, and sponge with rubbing alcohol if needed, testing coloured fabric first. Rinse and launder; no dryer until the mark is gone.",
+      "ru": "Промокните пятно или замочите в прохладной воде, нанесите моющее средство и постирайте. Если след остался, замочите на 15 минут в литре (кварте) тёплой воды с 1/2 чайной ложки средства и 1 столовой ложкой белого уксуса, прополощите и при необходимости протрите спиртом, сначала проверив цветную ткань. Тщательно прополощите и постирайте; не сушите вещь, пока след не ушёл.",
+      "id": "Tepuk atau rendam noda dalam air sejuk, beri deterjen, lalu cuci. Jika masih ada, rendam 15 menit dalam satu kuart (sekitar satu liter) air hangat dengan 1/2 sendok teh deterjen dan 1 sendok makan cuka putih, bilas, dan tepuk dengan alkohol gosok bila perlu, uji dulu pada kain berwarna. Bilas tuntas dan cuci; jangan dikeringkan sebelum bekas hilang."
+    },
+    "safety": [
+      "bleach-ammonia-acid",
+      "dryer-before-gone",
+      "care-label",
+      "pretest",
+      "dry-clean-only"
+    ],
+    "fabrics": {
+      "general": {
+        "first_aid": [
+          {
+            "text": {
+              "en": "Sponge or soak the stain in cool water, apply detergent and launder.",
+              "ru": "Промокните пятно или замочите в прохладной воде, нанесите моющее средство и постирайте.",
+              "id": "Tepuk atau rendam noda dalam air sejuk, beri deterjen, lalu cuci."
+            },
+            "sources": [
+              "s119"
+            ],
+            "confidence": "documented"
+          }
+        ],
+        "wash": [
+          {
+            "text": {
+              "en": "If it remains: soak 15 minutes in 1 quart (about 1 litre) of warm water with 1/2 teaspoon detergent and 1 tablespoon white vinegar, rinse; if a stain remains, sponge with rubbing alcohol, rinse thoroughly and launder.",
+              "ru": "Если след остался: замочите на 15 минут в литре (кварте) тёплой воды с 1/2 чайной ложки средства и 1 столовой ложкой белого уксуса, прополощите; если пятно осталось, протрите спиртом, тщательно прополощите и постирайте.",
+              "id": "Jika masih ada: rendam 15 menit dalam 1 liter (1 kuart) air hangat dengan 1/2 sendok teh deterjen dan 1 sendok makan cuka putih, bilas; jika noda masih ada, tepuk dengan alkohol gosok, bilas tuntas, lalu cuci."
+            },
+            "sources": [
+              "s120"
+            ],
+            "confidence": "documented"
+          }
+        ],
+        "never": [
+          {
+            "text": {
+              "en": "Do not rub alcohol into dyed fabric without testing: alcohol may remove fabric dye.",
+              "ru": "Не втирайте спирт в цветную ткань без проверки: спирт может снять краситель.",
+              "id": "Jangan gosokkan alkohol pada kain berwarna tanpa uji: alkohol bisa melunturkan warna."
+            },
+            "sources": [
+              "s25",
+              "s13"
+            ],
+            "confidence": "documented"
+          },
+          {
+            "text": {
+              "en": "Do not put the item in the dryer until you are sure the stain is gone.",
+              "ru": "Не кладите вещь в сушилку, пока не убедились, что пятно ушло.",
+              "id": "Jangan masukkan ke mesin pengering sebelum yakin noda hilang."
+            },
+            "sources": [
+              "s8",
+              "s9"
+            ],
+            "confidence": "documented"
+          }
+        ],
+        "pro_when": [
+          {
+            "text": {
+              "en": "Dry-clean-only items: these home methods apply only to washable items.",
+              "ru": "Вещи «только химчистка»: эти домашние способы подходят только для стираемых вещей.",
+              "id": "Pakaian \"dry clean only\": cara rumahan ini hanya untuk pakaian yang boleh dicuci."
+            },
+            "sources": [
+              "s11"
+            ],
+            "confidence": "documented"
+          }
+        ]
+      }
+    },
+    "reviewed_by_master": null
+  },
+  {
+    "id": "shoe-polish",
+    "name": {
+      "en": "Shoe polish",
+      "ru": "Крем для обуви",
+      "id": "Semir sepatu"
+    },
+    "aliases": {
+      "en": [
+        "shoe polish stain on clothes",
+        "shoe polish on trousers",
+        "how to remove shoe polish from fabric"
+      ],
+      "ru": [
+        "пятно от крема для обуви на одежде",
+        "крем для обуви на брюках",
+        "как вывести крем для обуви с ткани"
+      ],
+      "id": [
+        "noda semir sepatu di baju",
+        "semir sepatu di celana",
+        "cara hilangkan semir sepatu dari kain"
+      ]
+    },
+    "group": "combination",
+    "question": {
+      "en": "How do you remove shoe polish from clothes?",
+      "ru": "Как вывести крем для обуви с одежды?",
+      "id": "Bagaimana cara menghilangkan semir sepatu dari baju?"
+    },
+    "answer": {
+      "en": "For coloured polish, rub detergent into the dampened stain and launder. If a stain remains, sponge with rubbing alcohol, rinse and launder again; if it still remains, use chlorine bleach only if the fabric is safe for it. Test alcohol and bleach on a hidden spot first and keep the item out of the dryer until the stain is gone.",
+      "ru": "Цветной крем для обуви: вотрите моющее средство во влажное пятно и постирайте. Если пятно осталось, протрите спиртом, прополощите и постирайте снова; если всё ещё осталось, используйте хлорный отбеливатель, только если ткань его допускает. Спирт и отбеливатель сначала проверьте на незаметном месте, прочитайте ярлык и не сушите вещь, пока пятно не ушло.",
+      "id": "Untuk semir berwarna, gosokkan deterjen pada noda yang dibasahi lalu cuci. Jika noda masih ada, tepuk dengan alkohol gosok, bilas, dan cuci lagi; jika masih ada, pakai pemutih klorin hanya bila kain aman. Uji alkohol dan pemutih dulu di tempat tersembunyi, baca label perawatan, dan jangan dikeringkan sebelum noda hilang."
+    },
+    "safety": [
+      "bleach-ammonia-acid",
+      "dryer-before-gone",
+      "care-label",
+      "pretest",
+      "dry-clean-only"
+    ],
+    "fabrics": {
+      "general": {
+        "first_aid": [
+          {
+            "text": {
+              "en": "Rub detergent into the dampened stain.",
+              "ru": "Вотрите моющее средство во влажное пятно.",
+              "id": "Gosokkan deterjen pada noda yang dibasahi."
+            },
+            "sources": [
+              "s121"
+            ],
+            "confidence": "documented"
+          }
+        ],
+        "wash": [
+          {
+            "text": {
+              "en": "Launder. If a stain remains, sponge with rubbing alcohol, rinse, launder; if it still remains, use chlorine bleach if safe for the fabric.",
+              "ru": "Постирайте. Если пятно осталось, протрите спиртом, прополощите и постирайте; если всё ещё осталось, используйте хлорный отбеливатель, если ткань его допускает.",
+              "id": "Cuci. Jika noda masih ada, tepuk dengan alkohol gosok, bilas, lalu cuci; jika masih ada, pakai pemutih klorin bila aman untuk kain."
+            },
+            "sources": [
+              "s121"
+            ],
+            "confidence": "documented"
+          }
+        ],
+        "never": [
+          {
+            "text": {
+              "en": "Do not put the item in the dryer until you are sure the stain is gone.",
+              "ru": "Не кладите вещь в сушилку, пока не убедились, что пятно ушло.",
+              "id": "Jangan masukkan ke mesin pengering sebelum yakin noda hilang."
+            },
+            "sources": [
+              "s8",
+              "s9"
+            ],
+            "confidence": "documented"
+          }
+        ],
+        "pro_when": [
+          {
+            "text": {
+              "en": "Dry-clean-only items: these home methods apply only to washable items.",
+              "ru": "Вещи «только химчистка»: эти домашние способы подходят только для стираемых вещей.",
+              "id": "Pakaian \"dry clean only\": cara rumahan ini hanya untuk pakaian yang boleh dicuci."
+            },
+            "sources": [
+              "s11"
+            ],
+            "confidence": "documented"
+          }
+        ]
+      },
+      "silk_wool": {
+        "never": [
+          {
+            "text": {
+              "en": "Do not bleach silk or wool: the manufacturer does not recommend it.",
+              "ru": "Не отбеливайте шёлк и шерсть: производитель отбеливателя не рекомендует.",
+              "id": "Jangan memutihkan sutra atau wol: produsen pemutih tidak menganjurkannya."
+            },
+            "sources": [
+              "s37"
+            ],
+            "confidence": "documented"
+          }
+        ]
+      }
+    },
+    "reviewed_by_master": null
+  }
+]
