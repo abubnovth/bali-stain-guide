@@ -130,7 +130,7 @@ The advice comes from these publishers. Each page was opened and quoted, and the
 Where two of them disagree, the tip says so and gives both views.
 
 <!-- guide:start -->
-[Choosing a laundry in Bali: what to ask for each problem](https://abubnovth.github.io/bali-stain-guide/choosing-a-laundry-in-bali/): Most laundries in Bali will get a T-shirt clean once. The differences show up with stains, whites, delicate fabrics, shoes and lost items. Match your problem below, ask the question in a chat before the first order, and judge the answer.
+[Choosing a laundry in Bali: what to ask for each problem](https://abubnovth.github.io/bali-stain-guide/choosing-a-laundry-in-bali/): Washing T-shirts is the easy part. A stain, a silk top, white sneakers or a pickup from your villa are worth a few questions first. Find your problem in the table, ask in a chat before the first order, and judge the answer.
 <!-- guide:end -->
 
 ## Run it locally

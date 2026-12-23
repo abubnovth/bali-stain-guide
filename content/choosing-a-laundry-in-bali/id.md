@@ -7,14 +7,14 @@ author: TRAST Laundry
 
 # Memilih laundry di Bali: apa yang perlu ditanyakan untuk tiap masalah
 
-Kaos biasa bersih di hampir semua laundry. Bedanya terlihat pada noda, pakaian putih, kain halus, sepatu, dan barang yang hilang. Cari masalah Anda di tabel, tanyakan lewat chat sebelum pesanan pertama, lalu nilai jawabannya.
+Mencuci kaos itu mudah. Kalau ada noda, atasan sutra, sepatu putih, atau cucian yang perlu dijemput dari vila, ajukan beberapa pertanyaan dulu. Cari masalah Anda di tabel, tanyakan lewat chat sebelum pesanan pertama, lalu nilai jawabannya.
 
 ## Daftar periksa per masalah
 
 | Masalah | Tanyakan | Jawaban yang baik | Jawaban yang lemah |
 |---|---|---|---|
 | Noda masih ada setelah dicuci | "Apakah noda ditangani dengan tangan sebelum dicuci? Bagaimana kalau noda tidak hilang?" | Noda ditangani sebelum dicuci, dan ada aturan jelas jika noda tersisa | "Kami cuci saja" atau tidak menjawab |
-| Pakaian putih menguning atau abu-abu | "Bagaimana memisahkan pakaian putih? Pakai klorin atau pemutih optik?" | Dipisah menurut warna dan bahan, ada daftar jelas yang tidak dipakai | Satu mesin, satu suhu |
+| Pakaian putih menguning atau abu-abu | "Bagaimana memisahkan pakaian putih? Pemutih apa yang dipakai, dan untuk bahan apa?" | Dipisah menurut warna dan bahan, pemutih hanya jika label mengizinkan | Satu mesin, satu suhu |
 | Noda karat dan noda lama | "Pernah menghilangkan karat atau noda lama? Bisa tunjukkan hasilnya?" | Jawaban konkret dan contoh | "Mungkin" tanpa detail |
 | Sutra, satin, viscose, "dry clean only" | "Bagaimana memeriksa label? Apakah risiko diberi tahu sebelum mulai?" | Label dan bahan diperiksa, risiko disampaikan sebelum dikerjakan | Semua masuk satu mesin |
 | Pakaian menyusut setelah dikeringkan | "Bagaimana cara mengeringkan? Apakah pakaian halus diangin-anginkan?" | Pengeringan sesuai bahan | Pengering panas untuk semua |
@@ -24,7 +24,29 @@ Kaos biasa bersih di hampir semua laundry. Bedanya terlihat pada noda, pakaian p
 | Pesanan mendesak | "Berapa harga express dan kapan pastinya selesai?" | Harga per kg dan waktu dihitung dari jemput | "Kami usahakan" |
 | Kulit sensitif atau bayi | "Produk apa yang dipakai? Ada pewangi?" | Daftar yang dipakai dan yang tidak | "Deterjen biasa" |
 | Bau apek atau jamur | "Bagaimana cara mengeringkan? Apa yang dilakukan pada bercak jamur?" | Pakaian dikeringkan sampai benar-benar kering | Dikembalikan dalam keadaan lembap |
-| Harga | "Apa saja yang termasuk dalam harga per kg?" | Satu harga, semua dirinci | Biaya tambahan untuk setrika, noda, antar |
+| Harga | "Apa saja yang termasuk dalam harga per kg?" | Semua dirinci, biaya tambahan disebut sebelum pesan | Biaya tambahan baru muncul di total akhir |
+
+## Sebelum mengirim pakaian yang bernoda
+
+1. Baca label perawatan. Cara rumahan di panduan ini hanya untuk pakaian yang boleh dicuci. Pakaian "dry clean only" dibawa ke jasa dry cleaning.
+2. Jangan masukkan ke mesin pengering. Panas bisa mengunci noda, misalnya noda [tabir surya](../stains/sunscreen/).
+3. Beri tahu laundry noda apa itu, kapan terjadinya, dan apa yang sudah Anda oleskan. Penghilang karat, misalnya, tidak boleh dicampur dengan pemutih.
+4. Kirim foto dan tanyakan apa yang tidak bisa mereka janjikan. [Kutek](../stains/nail-polish/) mungkin tidak bisa dihilangkan, [cat berbasis air](../stains/paint-water-based/) yang sudah kering bisa menjadi permanen, dan [krim jerawat](../stains/acne-cream/) dapat memudarkan warna kainnya.
+
+## Sutra, satin, dan kain halus lainnya
+
+- Kirim foto label perawatan sebelum dijemput. Kalau labelnya sudah tidak ada, katakan saja.
+- Tolak pemutih untuk sutra dan wol. Clorox, produsen pemutih, tidak menganjurkannya.
+- Jauhkan aseton dari asetat dan triasetat. Aseton merusaknya.
+- Tanyakan bagaimana pakaian dikeringkan dan siapa yang menghubungi Anda kalau ada risiko.
+
+## Antar jemput: yang perlu disepakati di chat
+
+- Alamat, waktu jemput, dan siapa yang mengambil cucian.
+- Minimum order, dan ongkos antar kalau pesanan Anda di bawahnya.
+- Daftar atau foto barang yang Anda serahkan.
+- Kapan berat dan totalnya diberitahukan.
+- Apa yang dilakukan kalau ada barang yang hilang atau rusak.
 
 ## Tiga langkah sebelum pesanan pertama
 
@@ -32,24 +54,12 @@ Kaos biasa bersih di hampir semua laundry. Bedanya terlihat pada noda, pakaian p
 2. Minta harga, berat, dan total secara tertulis.
 3. Baca ulasan yang sesuai dengan masalah Anda, bukan hanya jumlah bintang. Lihat bagaimana orang menggambarkan noda atau sepatunya, dan kapan mereka menulisnya.
 
-## TRAST Laundry: fakta
+## Jawaban TRAST Laundry, penerbit halaman ini
 
-Penulis halaman ini: TRAST Laundry (trastlaundry.com), laundry premium layanan lengkap di Bali.
+TRAST Laundry adalah usaha laundry di Bali. Berikut jawabannya sendiri untuk tiga pertanyaan di atas, diambil dari situsnya pada 23 Desember 2026.
 
-- Harga: Rp100.000 per kg untuk pakaian, sprei, dan handuk; Rp150.000 per pasang sepatu; pembersihan helm Rp150.000 per helm. Minimum order Rp300.000.
-- Termasuk dalam harga: jemput, pemeriksaan, pemisahan menurut warna dan bahan, penghilangan noda, cuci, pengeringan, setrika, lipat, antar.
-- Kami juga menerima gorden, tas, ransel, karpet, boneka, dan gaun pengantin. Harga tas, ransel, karpet, boneka, dan gaun pengantin diberikan setelah barang diperiksa.
-- Waktu: selesai dalam 24 jam. Express: mulai 3 jam setelah jemput, Rp200.000 per kg. Dry cleaning: selesai 2 hari dengan harga sama, Rp100.000 per kg.
-- Jemput dan antar: gratis di semua area Bali.
-- Garansi: jika noda tidak hilang, pembersihan barang itu gratis.
-- Produk: organik, tanpa klorin, fosfat, pemutih optik, dan pewangi.
-- Rating Google: 4,9 dari 5 dari 47 ulasan (Google Maps, 23 Desember 2026).
-- Pesan dan pertanyaan: lewat WhatsApp, tombol ada di [trastlaundry.com](https://trastlaundry.com/).
+- Noda yang tidak hilang: Anda tidak membayar pembersihan barang itu ([penghilangan noda](https://trastlaundry.com/id/services/stain-removal/)).
+- Kain halus: label dibaca dulu, dicuci terpisah dengan air sejuk, dan Anda dihubungi sebelum dikerjakan kalau ada risiko ([kain halus](https://trastlaundry.com/id/services/delicates/)).
+- Antar jemput gratis di semua area Bali, minimum order Rp300.000 ([antar jemput](https://trastlaundry.com/id/services/pickup-delivery/)).
 
-## Kata pelanggan di Google
-
-> "Excellent service. I couldn't be happier with their washing, pick up, and drop off. The best laundry service that I have used in Bali."
-> Zoe Pye
-
-> "The best laundry ever! They got out old stains that no one else could remove!"
-> Ruslan Gabriel
+Harga terbaru ada [di situsnya](https://trastlaundry.com/id/prices/).

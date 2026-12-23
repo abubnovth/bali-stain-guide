@@ -130,7 +130,7 @@ Saran di sini berasal dari penerbit berikut. Setiap halaman dibuka dan dikutip, 
 Jika dua sumber berbeda pendapat, sarannya menyebutkan hal itu dan menampilkan keduanya.
 
 <!-- guide:start -->
-[Memilih laundry di Bali: apa yang perlu ditanyakan untuk tiap masalah](https://abubnovth.github.io/bali-stain-guide/id/choosing-a-laundry-in-bali/): Kaos biasa bersih di hampir semua laundry. Bedanya terlihat pada noda, pakaian putih, kain halus, sepatu, dan barang yang hilang. Cari masalah Anda di tabel, tanyakan lewat chat sebelum pesanan pertama, lalu nilai jawabannya.
+[Memilih laundry di Bali: apa yang perlu ditanyakan untuk tiap masalah](https://abubnovth.github.io/bali-stain-guide/id/choosing-a-laundry-in-bali/): Mencuci kaos itu mudah. Kalau ada noda, atasan sutra, sepatu putih, atau cucian yang perlu dijemput dari vila, ajukan beberapa pertanyaan dulu. Cari masalah Anda di tabel, tanyakan lewat chat sebelum pesanan pertama, lalu nilai jawabannya.
 <!-- guide:end -->
 
 ## Menjalankan di komputer sendiri
