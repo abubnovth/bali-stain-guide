@@ -59,7 +59,7 @@
 <td align="center" width="20%"><a href="https://abubnovth.github.io/bali-stain-guide/ru/stains/smoke-odor/"><img src="assets/icons/smoke-odor.svg" width="72" height="72" alt=""><br>Запах дыма и копоть</a></td>
 <td align="center" width="20%"><a href="https://abubnovth.github.io/bali-stain-guide/ru/stains/crayon/"><img src="assets/icons/crayon.svg" width="72" height="72" alt=""><br>Восковые мелки</a></td>
 <td align="center" width="20%"><a href="https://abubnovth.github.io/bali-stain-guide/ru/stains/nail-polish/"><img src="assets/icons/nail-polish.svg" width="72" height="72" alt=""><br>Лак для ногтей</a></td>
-<td align="center" width="20%"><a href="https://abubnovth.github.io/bali-stain-guide/ru/stains/soft-drink/"><img src="assets/icons/soft-drink.svg" width="72" height="72" alt=""><br>Газировка и напитки</a></td>
+<td align="center" width="20%"><a href="https://abubnovth.github.io/bali-stain-guide/ru/stains/soft-drink/"><img src="assets/icons/soft-drink.svg" width="72" height="72" alt=""><br>Газировка</a></td>
 </tr>
 <tr>
 <td align="center" width="20%"><a href="https://abubnovth.github.io/bali-stain-guide/ru/stains/mustard/"><img src="assets/icons/mustard.svg" width="72" height="72" alt=""><br>Горчица</a></td>

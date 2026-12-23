@@ -33,7 +33,7 @@
     "answer": {
       "en": "Blot off the excess cream without rubbing, then pretreat the stain with a prewash stain remover, or soak the item for 15 minutes in warm water with a little dish detergent and white vinegar. Wash in the hottest water the fabric allows. Check that the stain is gone before drying, because dryer heat can set it.",
       "ru": "Сначала промокните лишний крем, не растирая. Затем обработайте пятно средством для предварительной стирки или замочите вещь на 15 минут в тёплой воде с каплей средства для посуды и белым уксусом. Стирайте в самой горячей воде, которую допускает ткань. Перед сушкой убедитесь, что пятна нет: тепло сушилки закрепляет его.",
-      "id": "Serap kelebihan krim tanpa digosok, lalu beri pra-perawatan dengan penghilang noda sebelum cuci, atau rendam 15 menit dalam air hangat dengan sedikit sabun cuci piring dan cuka putih. Cuci dengan air terpanas yang masih aman untuk kainnya. Pastikan noda hilang sebelum dijemur di mesin pengering, karena panas bisa mengunci noda."
+      "id": "Serap kelebihan krim tanpa digosok, lalu beri pra-perawatan dengan penghilang noda sebelum cuci, atau rendam 15 menit dalam air hangat dengan sedikit sabun cuci piring dan cuka putih. Cuci dengan air terpanas yang masih aman untuk kainnya. Pastikan noda hilang sebelum dikeringkan di mesin pengering, karena panas bisa mengunci noda."
     },
     "why": [
       {
@@ -74,7 +74,7 @@
             "text": {
               "en": "Pretreat the stain with a prewash stain remover.",
               "ru": "Обработайте пятно средством для предварительной стирки.",
-              "id": "Beri noda penghilang noda pra-cuci."
+              "id": "Oleskan penghilang noda pra-cuci pada noda."
             },
             "sources": [
               "s7"
@@ -106,7 +106,7 @@
           {
             "text": {
               "en": "Orange or rust-coloured mark: lemon juice with table salt, or a store-bought rust remover, are reported as effective. Never combine a rust remover with bleach.",
-              "ru": "Оранжевый или ржавый след: помогают лимонный сок с поваренной солью или готовое средство от ржавчины. Не смешивайте средство от ржавчины с отбеливателем.",
+              "ru": "Оранжевый или ржавый след: источник называет действенными лимонный сок с поваренной солью и готовое средство от ржавчины. Не смешивайте средство от ржавчины с отбеливателем.",
               "id": "Bercak oranye atau karat: air jeruk lemon dengan garam dapur, atau penghilang karat dari toko, dilaporkan efektif. Jangan campur penghilang karat dengan pemutih."
             },
             "sources": [
@@ -245,7 +245,7 @@
           {
             "text": {
               "en": "Sources disagree on rubbing with bar soap: UGA Extension allows bar soap or liquid detergent, Utah State Extension says never to rub a fresh stain with bar soap because soap can set many stains. Use liquid detergent rather than bar soap.",
-              "ru": "Источники расходятся насчёт кускового мыла: UGA Extension допускает кусковое мыло или жидкий порошок, Utah State Extension советует не тереть свежее пятно кусковым мылом, потому что мыло закрепляет многие пятна. Берите жидкое средство для стирки, а не кусковое мыло.",
+              "ru": "Источники расходятся насчёт кускового мыла: UGA Extension допускает кусковое мыло или жидкое средство для стирки, Utah State Extension советует не тереть свежее пятно кусковым мылом, потому что мыло закрепляет многие пятна. Берите жидкое средство для стирки, а не кусковое мыло.",
               "id": "Sumber berbeda soal sabun batang: UGA Extension membolehkan sabun batang atau deterjen cair, Utah State Extension melarang menggosok noda segar dengan sabun batang karena sabun bisa mengunci banyak noda. Pakai deterjen cair, bukan sabun batang."
             },
             "sources": [
@@ -981,7 +981,7 @@
     },
     "answer": {
       "en": "Dampen the stain with a prewash stain remover according to its label and rub heavy-duty liquid detergent into it. Alternatively soak the item in cold water first, or pre-wash it in warm water with an enzyme detergent. Then launder with detergent, using bleach only if the fabric allows. Check the stain before drying.",
-      "ru": "Смочите пятно средством для предварительной стирки по инструкции на упаковке и вотрите жидкое моющее средство. Можно сначала замочить вещь в холодной воде или вымочить в тёплой воде с ферментным порошком. Затем постирайте, отбеливатель используйте только если ткань его допускает. Перед сушкой проверьте, что пятна нет.",
+      "ru": "Смочите пятно средством для предварительной стирки по инструкции на упаковке и вотрите жидкое моющее средство. Можно сначала замочить вещь в холодной воде или предварительно постирать в тёплой воде со средством с ферментами. Затем постирайте, отбеливатель используйте только если ткань его допускает. Перед сушкой проверьте, что пятна нет.",
       "id": "Basahi noda dengan penghilang noda pra-cuci sesuai petunjuk di kemasan dan gosokkan deterjen cair. Bisa juga rendam dulu di air dingin, atau pra-cuci dalam air hangat dengan deterjen berenzim. Lalu cuci dengan deterjen; pakai pemutih hanya bila kain mengizinkan. Periksa noda sebelum dikeringkan."
     },
     "safety": [
@@ -1007,7 +1007,7 @@
           {
             "text": {
               "en": "Alternatively soak in cold water, or pre-wash in warm water with a detergent containing enzymes.",
-              "ru": "Либо замочите в холодной воде, либо вымочите в тёплой воде с ферментным средством.",
+              "ru": "Либо замочите в холодной воде, либо предварительно постирайте в тёплой воде со средством с ферментами.",
               "id": "Atau rendam dalam air dingin, atau pra-cuci dalam air hangat dengan deterjen berenzim."
             },
             "sources": [
@@ -1053,6 +1053,21 @@
             },
             "sources": [
               "s11"
+            ],
+            "confidence": "documented"
+          }
+        ]
+      },
+      "silk_wool": {
+        "never": [
+          {
+            "text": {
+              "en": "Do not bleach silk or wool: the manufacturer does not recommend it.",
+              "ru": "Не отбеливайте шёлк и шерсть: производитель отбеливателя не рекомендует.",
+              "id": "Jangan memutihkan sutra atau wol: produsen pemutih tidak menganjurkannya."
+            },
+            "sources": [
+              "s37"
             ],
             "confidence": "documented"
           }
@@ -1438,6 +1453,21 @@
             },
             "sources": [
               "s11"
+            ],
+            "confidence": "documented"
+          }
+        ]
+      },
+      "silk_wool": {
+        "never": [
+          {
+            "text": {
+              "en": "Do not bleach silk or wool: the manufacturer does not recommend it.",
+              "ru": "Не отбеливайте шёлк и шерсть: производитель отбеливателя не рекомендует.",
+              "id": "Jangan memutihkan sutra atau wol: produsen pemutih tidak menganjurkannya."
+            },
+            "sources": [
+              "s37"
             ],
             "confidence": "documented"
           }
@@ -1959,6 +1989,21 @@
             },
             "sources": [
               "s11"
+            ],
+            "confidence": "documented"
+          }
+        ]
+      },
+      "silk_wool": {
+        "never": [
+          {
+            "text": {
+              "en": "Do not bleach silk or wool: the manufacturer does not recommend it.",
+              "ru": "Не отбеливайте шёлк и шерсть: производитель отбеливателя не рекомендует.",
+              "id": "Jangan memutihkan sutra atau wol: produsen pemutih tidak menganjurkannya."
+            },
+            "sources": [
+              "s37"
             ],
             "confidence": "documented"
           }
@@ -2648,7 +2693,7 @@
             "text": {
               "en": "Treat the stain with a commercial pre-wash spot and stain remover.",
               "ru": "Обработайте пятно средством для предварительной стирки.",
-              "id": "Beri noda penghilang noda pra-cuci."
+              "id": "Oleskan penghilang noda pra-cuci pada noda."
             },
             "sources": [
               "s97"
@@ -2732,7 +2777,7 @@
     "answer": {
       "en": "Wash a small load so the fabrics move freely, using a liquid laundry detergent or one made to remove odours, and repeat the wash three to five times. Do not use fabric softener until the smoke odour is gone. Do not machine-dry between washes. Or send the clothes to a dry cleaner that offers a deodorizing service such as ozone.",
       "ru": "Стирайте небольшую загрузку, чтобы вещам хватало места, жидким средством или средством против запахов, и повторите стирку 3-5 раз. Не используйте кондиционер для белья, пока запах не исчезнет. Не сушите в машине между стирками. Либо отдайте вещи в химчистку с услугой дезодорации, например озонированием.",
-      "id": "Cuci dalam jumlah kecil agar kain bebas bergerak, pakai deterjen cair atau deterjen penghilang bau, dan ulangi pencucian tiga sampai lima kali. Jangan pakai pelembut pakaian sebelum bau asap hilang. Jangan dikeringkan dengan mesin di antara pencucian. Atau kirim ke penatu yang menyediakan layanan penghilang bau seperti ozon."
+      "id": "Cuci dalam jumlah kecil agar kain bebas bergerak, pakai deterjen cair atau deterjen penghilang bau, dan ulangi pencucian tiga sampai lima kali. Jangan pakai pelembut pakaian sebelum bau asap hilang. Jangan dikeringkan dengan mesin di antara pencucian. Atau kirim ke jasa dry cleaning yang menyediakan layanan penghilang bau seperti ozon."
     },
     "safety": [
       "care-label",
@@ -2772,7 +2817,7 @@
             "text": {
               "en": "Alternatively send the clothes to a dry cleaner that offers a deodorizing service such as ozone.",
               "ru": "Либо отдайте вещи в химчистку с услугой дезодорации, например озонированием.",
-              "id": "Atau kirim ke penatu yang menyediakan layanan penghilang bau seperti ozon."
+              "id": "Atau kirim ke jasa dry cleaning yang menyediakan layanan penghilang bau seperti ozon."
             },
             "sources": [
               "s100"
@@ -2884,7 +2929,7 @@
             "text": {
               "en": "For a whole washer or dryer load of crayon-marked clothes, use a coin-operated dry-cleaning machine or take it to a commercial dry-cleaner.",
               "ru": "Если мелки испачкали целую загрузку в стиральной или сушильной машине, воспользуйтесь самообслуживаемой химчисткой или отдайте вещи в профессиональную химчистку.",
-              "id": "Jika satu mesin penuh pakaian terkena krayon, pakai mesin dry-cleaning koin atau bawa ke penatu profesional."
+              "id": "Jika satu mesin penuh pakaian terkena krayon, pakai mesin dry-cleaning koin atau bawa ke jasa dry cleaning."
             },
             "sources": [
               "s103"
@@ -2899,6 +2944,21 @@
             },
             "sources": [
               "s11"
+            ],
+            "confidence": "documented"
+          }
+        ]
+      },
+      "silk_wool": {
+        "never": [
+          {
+            "text": {
+              "en": "Do not bleach silk or wool: the manufacturer does not recommend it.",
+              "ru": "Не отбеливайте шёлк и шерсть: производитель отбеливателя не рекомендует.",
+              "id": "Jangan memutihkan sutra atau wol: produsen pemutih tidak menganjurkannya."
+            },
+            "sources": [
+              "s37"
             ],
             "confidence": "documented"
           }
@@ -2959,6 +3019,7 @@
             },
             "sources": [
               "s104",
+              "s105",
               "s107"
             ],
             "confidence": "documented"
@@ -3021,8 +3082,8 @@
   {
     "id": "soft-drink",
     "name": {
-      "en": "Soft drinks and juice",
-      "ru": "Газировка и напитки",
+      "en": "Soft drinks",
+      "ru": "Газировка",
       "id": "Minuman bersoda"
     },
     "aliases": {
@@ -3089,6 +3150,17 @@
         "wash": [
           {
             "text": {
+              "en": "Launder using chlorine bleach if it is safe for the fabric, or a sodium perborate bleach.",
+              "ru": "Постирайте с хлорным отбеливателем, если он безопасен для ткани, или с перборатным отбеливателем.",
+              "id": "Cuci dengan pemutih klorin bila aman untuk kain, atau dengan pemutih perborat."
+            },
+            "sources": [
+              "s122"
+            ],
+            "confidence": "documented"
+          },
+          {
+            "text": {
               "en": "Alternative: soak 15 minutes in 1 quart (about 1 litre) of warm water with 1/2 teaspoon detergent and 1 tablespoon white vinegar, rinse; if a stain remains, sponge with rubbing alcohol, rinse and launder.",
               "ru": "Другой вариант: замочите на 15 минут в литре (1 кварта) тёплой воды с 1/2 чайной ложки средства и 1 столовой ложкой белого уксуса, прополощите; если пятно осталось, протрите спиртом, прополощите и постирайте.",
               "id": "Alternatif: rendam 15 menit dalam 1 liter air hangat (1 kuart) dengan 1/2 sendok teh deterjen dan 1 sendok makan cuka putih, bilas; jika noda masih ada, tepuk dengan alkohol gosok, bilas, lalu cuci."
@@ -3122,6 +3194,21 @@
             },
             "sources": [
               "s11"
+            ],
+            "confidence": "documented"
+          }
+        ]
+      },
+      "silk_wool": {
+        "never": [
+          {
+            "text": {
+              "en": "Do not bleach silk or wool: the manufacturer does not recommend it.",
+              "ru": "Не отбеливайте шёлк и шерсть: производитель отбеливателя не рекомендует.",
+              "id": "Jangan memutihkan sutra atau wol: produsen pemutih tidak menganjurkannya."
+            },
+            "sources": [
+              "s37"
             ],
             "confidence": "documented"
           }
@@ -3485,6 +3572,21 @@
             "confidence": "documented"
           }
         ]
+      },
+      "silk_wool": {
+        "never": [
+          {
+            "text": {
+              "en": "Do not bleach silk or wool: the manufacturer does not recommend it.",
+              "ru": "Не отбеливайте шёлк и шерсть: производитель отбеливателя не рекомендует.",
+              "id": "Jangan memutihkan sutra atau wol: produsen pemutih tidak menganjurkannya."
+            },
+            "sources": [
+              "s37"
+            ],
+            "confidence": "documented"
+          }
+        ]
       }
     },
     "reviewed_by_master": null
@@ -3649,9 +3751,9 @@
         "first_aid": [
           {
             "text": {
-              "en": "Rub detergent into the dampened stain.",
-              "ru": "Вотрите моющее средство во влажное пятно.",
-              "id": "Gosokkan deterjen pada noda yang dibasahi."
+              "en": "Coloured polish (not white): rub detergent into the dampened stain.",
+              "ru": "Цветной крем (не белый): вотрите моющее средство во влажное пятно.",
+              "id": "Semir berwarna (bukan putih): gosokkan deterjen pada noda yang dibasahi."
             },
             "sources": [
               "s121"

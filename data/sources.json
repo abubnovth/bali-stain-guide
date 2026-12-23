@@ -285,7 +285,7 @@
     "publisher": "Mississippi State University Extension",
     "url": "https://extension.msstate.edu/blogs/extension-for-real-life/how-remove-pesky-stains",
     "checked": "2026-12-23",
-    "quote": "For heavy stains, place the stain face down on clean paper towels. Apply cleaning detergent to the back of the stain."
+    "quote": "For heavy stains, place the stain face down on clean paper towels. Apply cleaning detergent to the back of the stain. Let the area air dry, replacing the paper towels frequently."
   },
   {
     "id": "s37",
@@ -565,7 +565,7 @@
     "publisher": "University of Georgia Extension, Textiles",
     "url": "https://site.extension.uga.edu/textiles/care/stain-removal/remove-stains-from-perspiration/",
     "checked": "2026-12-23",
-    "quote": "For persistent odor, apply hydrogen peroxide in a 3 percent volume (if it will not harm color) and let it remain on fabric 15 – 20 minutes."
+    "quote": "For persistent odor, apply hydrogen peroxide in a 3 percent volume (if it will not harm color) and let it remain on fabric 15 – 20 minutes. It may take 2 or 3 applications to remove stain which contributes to the odor."
   },
   {
     "id": "s72",
@@ -709,7 +709,7 @@
     "publisher": "University of Georgia Extension, Textiles",
     "url": "https://site.extension.uga.edu/textiles/care/stain-removal/remove-stains-from-medicine-acne-mercurochrome-cough-syrup-iodine/",
     "checked": "2026-12-23",
-    "quote": "Spots may not appear for hours, days or months."
+    "quote": "Spots may not appear for hours, days or months. Compounds containing benzoyl peroxide are not water soluble so are difficult to wash off. A stain may appear to have been washed off when it really has not."
   },
   {
     "id": "s90",
@@ -733,7 +733,7 @@
     "publisher": "University of Georgia Extension, Textiles",
     "url": "https://site.extension.uga.edu/textiles/care/stain-removal/remove-stains-from-oil-based-foods/",
     "checked": "2026-12-23",
-    "quote": "Scrape off excess with dull side of a table knife. Soak in cool water with laundry detergent containing enzymes at least 30 minutes. Rinse thoroughly."
+    "quote": "Scrape off excess with dull side of a table knife. Soak in cool water with laundry detergent containing enzymes at least 30 minutes. Rinse thoroughly. Let dry. If greasy stain remains, sponge with a commercial cleaner’ or apply a pre-wash soil and stain remover."
   },
   {
     "id": "s93",
@@ -781,7 +781,7 @@
     "publisher": "University of Georgia Extension, Textiles",
     "url": "https://site.extension.uga.edu/textiles/care/stain-removal/remove-stains-from-smoke-soot/",
     "checked": "2026-12-23",
-    "quote": "Launder, keep load small so fabrics have room to move easily. Use a liquid laundry detergent, or a detergent formulated to remove odors. Repeat the washing 3 – 5 times."
+    "quote": "Launder, keep load small so fabrics have room to move easily. Use a liquid laundry detergent, or a detergent formulated to remove odors. Repeat the washing 3 – 5 times. Do not dry between launderings or air-dry, only if fabric must be dried."
   },
   {
     "id": "s99",
@@ -837,7 +837,7 @@
     "publisher": "Utah State University Extension",
     "url": "https://extension.usu.edu/archive/tricks-for-removing-halloween-treat-stains",
     "checked": "2026-12-23",
-    "quote": "Nail polish. These stains may be impossible to remove."
+    "quote": "Nail polish. These stains may be impossible to remove. Place stain face down on a pad of clean, white paper towels. Apply nail polish remover to the back of the stain using a cotton ball or cotton swab."
   },
   {
     "id": "s106",
@@ -853,7 +853,7 @@
     "publisher": "Utah State University Extension",
     "url": "https://extension.usu.edu/archive/tricks-for-removing-halloween-treat-stains",
     "checked": "2026-12-23",
-    "quote": "Blot the stain, do not rub."
+    "quote": "Blot the stain, do not rub. Replace the paper towels frequently."
   },
   {
     "id": "s108",
@@ -877,7 +877,7 @@
     "publisher": "University of Georgia Extension, Textiles",
     "url": "https://site.extension.uga.edu/textiles/care/stain-removal/remove-stains-from-soft-drinks/",
     "checked": "2026-12-23",
-    "quote": "Soak in a solution of 1 quart warm water, 1/2 teaspoon detergent and 1 tablespoon white vinegar for 15 minutes."
+    "quote": "Soak in a solution of 1 quart warm water, 1/2 teaspoon detergent and 1 tablespoon white vinegar for 15 minutes. Rinse with water. If stain remains, sponge with rubbing alcohol, rinse thoroughly and launder."
   },
   {
     "id": "s111",
@@ -966,5 +966,13 @@
     "url": "https://site.extension.uga.edu/textiles/care/stain-removal/remove-stains-from-shoe-polish-white-other/",
     "checked": "2026-12-23",
     "quote": "Rub detergent into dampened stain. Launder. If stain remains, sponge with rubbing alcohol. Rinse. Launder. If stain remains, use chlorine bleach if safe for fabric."
+  },
+  {
+    "id": "s122",
+    "title": "Remove Stains From Soft Drinks",
+    "publisher": "University of Georgia Extension, Textiles",
+    "url": "https://site.extension.uga.edu/textiles/care/stain-removal/remove-stains-from-soft-drinks/",
+    "checked": "2026-12-23",
+    "quote": "Launder using chlorine bleach, if safe for fabric, or use a sodium perborate bleach."
   }
 ]

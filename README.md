@@ -59,7 +59,7 @@ Click one to open its page.
 <td align="center" width="20%"><a href="https://abubnovth.github.io/bali-stain-guide/stains/smoke-odor/"><img src="assets/icons/smoke-odor.svg" width="72" height="72" alt=""><br>Smoke smell and soot</a></td>
 <td align="center" width="20%"><a href="https://abubnovth.github.io/bali-stain-guide/stains/crayon/"><img src="assets/icons/crayon.svg" width="72" height="72" alt=""><br>Crayon</a></td>
 <td align="center" width="20%"><a href="https://abubnovth.github.io/bali-stain-guide/stains/nail-polish/"><img src="assets/icons/nail-polish.svg" width="72" height="72" alt=""><br>Nail polish</a></td>
-<td align="center" width="20%"><a href="https://abubnovth.github.io/bali-stain-guide/stains/soft-drink/"><img src="assets/icons/soft-drink.svg" width="72" height="72" alt=""><br>Soft drinks and juice</a></td>
+<td align="center" width="20%"><a href="https://abubnovth.github.io/bali-stain-guide/stains/soft-drink/"><img src="assets/icons/soft-drink.svg" width="72" height="72" alt=""><br>Soft drinks</a></td>
 </tr>
 <tr>
 <td align="center" width="20%"><a href="https://abubnovth.github.io/bali-stain-guide/stains/mustard/"><img src="assets/icons/mustard.svg" width="72" height="72" alt=""><br>Mustard</a></td>
